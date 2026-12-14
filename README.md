@@ -21,6 +21,10 @@ An exploratory paper and planning outline in the **history and philosophy of bio
 5. **Inverting the Causal Arrow of Speciation:** Plasticity-First Radiation and the 1947 Finch Model
 6. **Conclusion:** Toward an Architecture-First Historiography of Evolution
 
+### Targeted Refutations
+
+* **[Refutation: *Evolution 101*'s "Evolutionary Fitness" (`refutations/fitness_and_the_two_halves_myth.md`)](./refutations/fitness_and_the_two_halves_myth.md)** — Demonstrates why offspring counting and the "survival vs. sexual selection" split invert evolutionary causality, illustrated with a custom beetle plasticity diagram.
+
 ## License
 
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** unless noted otherwise (see `LICENSE`).
