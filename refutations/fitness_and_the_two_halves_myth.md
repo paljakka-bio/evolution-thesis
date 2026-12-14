@@ -12,7 +12,7 @@ In UC Berkeley's *Evolution 101* module on [**Evolutionary fitness**](https://ev
 
 By the grounds of this project's thesis, that presentation is oversimplified to the point of falsehood. It mistakes a **post-hoc demographic tally** for a **generative biological mechanism**, and splits organismal biology along an artificial seam.
 
-![Inverting the Fitness Myth: Adaptability vs. Static Tallying](../assets/images/inverted_fitness_beetles.png)
+![Inverting the Fitness Myth: Adaptability vs. Static Tallying](../assets/images/inverted_fitness_beetles.jpeg)
 
 ## 1. Accounting for Offspring Is Not Explaining Adaptability
 
