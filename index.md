@@ -11,3 +11,7 @@ An exploratory paper and planning outline in the history and philosophy of biolo
 * Read the [Full Paper (`beyond_beanbag_gradualism.md`)](./beyond_beanbag_gradualism_draft_manuscript.md)
 * View the [Planning Outline (`evolution_paper_plan.md`)](./history_of_biology_paper_planning_document.md)
 * Read the [Repository Overview (`README.md`)](./README.md)
+
+## Targeted Refutations
+
+* [Refutation: *Evolution 101*'s "Evolutionary Fitness" and the Two-Halves Myth](./refutations/fitness_and_the_two_halves_myth.md) — Critiques the beetle offspring-tally model and the artificial split between survival and sexual selection.
