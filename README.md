@@ -10,7 +10,7 @@ An exploratory paper and planning outline in the **history and philosophy of bio
 ## Files in This Repository
 
 * **[Full Paper (`beyond_beanbag_gradualism.md`)](./beyond_beanbag_gradualism_draft_manuscript.md)** — Complete six-section draft covering the Modern Synthesis historiography, the non-coding genome and experimental deletions, four deep-time tiers of evolvability, architectural constraints and coordinated pleiotropy, plasticity-first radiation and the mathematical disproof of David Lack's 1947 finch model, and conclusions.
-* **[Paper Plan & Outline (`evolution_paper_plan.md`)](./evolution_paper_plan.md)** — Working abstract, section-by-section blueprint, core models, and reference roadmap.
+* **[Paper Plan & Outline (`evolution_paper_plan.md`)](./history_of_biology_paper_planning_document.md)** — Working abstract, section-by-section blueprint, core models, and reference roadmap.
 
 ## Table of Contents (Full Paper)
 
