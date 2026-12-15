@@ -1,31 +1,49 @@
-# evolution-thesis
-Self published paper on evolution and speciation
+# Evolution Beyond Beanbag Gradualism
 
-# Beyond Beanbag Gradualism
+### Why Life Radiates Outward Instead of Waiting on Lucky Mutations
 
-An exploratory paper and planning outline in the **history and philosophy of biology** examining stratified developmental frameworks, categorical plasticity, non-coding regulatory architecture, and plasticity-first speciation.
+> **Core Thesis:** Textbook evolutionary theory gets causality backwards by treating evolution as a passive process in which random genetic mutations generate isolated traits and external environmental pressure carves organisms into pre-existing niches. In reality, life diversifies through **stacked, error-buffering regulatory frameworks** that generate **categorical plasticity**—allowing organisms to pioneer and define ecological niches *first*, with genetic accommodation and stabilization following behind.
 
-> **Note on Process & Status:** This is a self-published, exploratory research project developed iteratively with AI assistance outside traditional academic publishing—not a peer-reviewed journal submission.
+---
 
-## Files in This Repository
+## What This Project Argues
 
-* **[Full Paper (`beyond_beanbag_gradualism.md`)](./beyond_beanbag_gradualism_draft_manuscript.md)** — Complete six-section draft covering the Modern Synthesis historiography, the non-coding genome and experimental deletions, four deep-time tiers of evolvability, architectural constraints and coordinated pleiotropy, plasticity-first radiation and the mathematical disproof of David Lack's 1947 finch model, and conclusions.
-* **[Paper Plan & Outline (`evolution_paper_plan.md`)](./history_of_biology_paper_planning_document.md)** — Working abstract, section-by-section blueprint, core models, and reference roadmap.
+1. **Layering and Retention:** Biological complexity grows not by discarding old machinery or bloating protein-coding gene counts, but by retaining reliable lower layers (from catalytic RNA and folded proteins to archival DNA, dynamic cytoskeletons, mitochondria, and locked body plans) and stacking faster, higher-level control systems on top.
+2. **Constraint as Reliability:** Tight developmental and genomic constraints—such as two-stage pre-birth *Baupläne* quality control, non-coding 3D chromatin insulation, and epigenetic reprogramming gates—are not mere roadblocks; they provide the structural stability required for higher-level plasticity to operate safely.
+3. **Plasticity-First Speciation and Radiation:** Equipped with internal regulatory dials and behavioral flexibility, organisms actively convert physical environments into new ecological niches and radiate outward—explaining explosive radiations and why *de novo* mutation waiting-time math fails on its own.
 
-## Table of Contents (Full Paper)
+---
 
-1. **Introduction:** The Historiographical Artifact of "Random Mutation Plus Selection"
-2. **The Collapse of Gene-Centric Reductionism:** Genome Size, Complexity, and Non-Coding Architecture
-3. **The Deep-Time Stratification of Evolvability:** Four Tiers of Categorical Plasticity
-4. **Architectural Constraints (*Baupläne*) and Coordinated Pleiotropy**
-5. **Inverting the Causal Arrow of Speciation:** Plasticity-First Radiation and the 1947 Finch Model
-6. **Conclusion:** Toward an Architecture-First Historiography of Evolution
+## Repository Guide & Reading Paths
 
-### Targeted Refutations
+Whether you are browsing for an accessible overview, testing specific textbook claims, or diving into the full historiographical synthesis, start with the path that matches your interest:
 
-* **[Refutation: *Evolution 101*'s "Evolutionary Fitness" (`refutations/fitness_and_the_two_halves_myth.md`)](./refutations/fitness_and_the_two_halves_myth.md)** — Demonstrates why offspring counting and the "survival vs. sexual selection" split invert evolutionary causality, illustrated with a custom beetle plasticity diagram.
-* **[Refutation: *Darwin's Finches and the "Niche-Sculpted Beak" Myth" (`refutations/finches_beaks.md`)](./refutations/finches_beaks.md)** - Shows how the Finches arrived on Galpagos fit to speciate.
-* **[Refutation: Antibiotic Resistance and the "Mutation-Filter" Myth ('refutations/antibiotic_resistance_myth.md`)](./refutations/antibiotic_resistance_myth.md)** — Shows how the ancient resistome, dormant persister plasticity, and modular integrons let bacteria colonize chemically hostile niches while antibiotics act merely as an ecological clearing filter. 
+### 1. Start Here (Accessible Overview)
+* [**Overview & Reader Guide (`index.md`)**](./index.md) — A concise 1–2 page executive summary of the thesis, the three core principles, and the anomalies that break standard textbook gradualism.
+
+### 2. Empirical & Mathematical Refutations (`refutations/`)
+* [**Darwin’s Finches and the "Niche-Sculpted Beak" Myth**](./refutations/darwins_finches_beaks.md) — Why Haldane's substitutional load and waiting-time math falsify *de novo* beak sculpting, and how ancestral *BMP4* / *Calmodulin* dials drove rapid radiation.
+* [**Antibiotic Resistance and the "Mutation-Filter" Myth**](./refutations/antibiotic_resistance_myth.md) — How an ancient resistome, persister switches, and mobile integrons let bacteria pioneer chemical frontiers before chromosomal mutations lock in.
+* [**Why Non-Coding DNA Cannot Be Passive Mutational Debris**](./refutations/junk_dna_accumulation_reductio.md) — The runaway-accumulation *reductio*, experimental enhancer/TAD deletions, minimal synthetic cells (*JCVI-syn3.0*), and resolving the "Onion Test" in *Allium*.
+* [**Fitness and the "Two-Halves" Myth**](./refutations/fitness_and_the_two_halves_myth.md) — Why isolating static trait fitness from regulatory evolvability misreads adaptation.
+
+### 3. Deep-Time Evidence (`evidence/`)
+* [**Layered Complexity and Evolutionary Retention**](./evidence/repeating_strata_of_plasticity.md) — A causal walk up seven evolutionary strata—from prebiotic RNA, ribosomal peptide synthesis, and archival DNA to endosymbiosis, superorganisms, epigenetic memory, and two-stage *Baupläne* selection.
+ 
+### 4. Full Manuscript & Planning Roadmap
+* [**Beyond Beanbag Gradualism — Draft Manuscript**](./beyond_beanbag_gradualism_draft_manuscript.md) — The complete six-section paper tracing how the Modern Synthesis bracketed out embryology and how restoring developmental architecture resolves speciation.
+* [**Paper Planning Document & Roadmap**](./history_of_biology_paper_planning_document.md) — Master outline, mathematical waiting-time derivations, crucial falsifiability tests, and bibliography.
+
+---
+
+## Project Status & Roadmap
+
+* [x] **Step 1 — Accessible Entry Point & Core Refutations:** Concise `index.md` overview, causal strata evidence, and standalone refutation notes.
+* [ ] **Step 2 — Manuscript Red-Thread Rewrite:** Restructuring `beyond_beanbag_gradualism_draft_manuscript.md` around a single continuous narrative spine (*how life generates coordinated novelty faster than random point mutations alone can supply*).
+* [ ] **Step 3 — Visual & Interactive Layer:** Slide deck / visual diagrams illustrating the stacked regulatory strata and causal inversion.
+
+---
+
 ## License
 
-Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** unless noted otherwise (see `LICENSE`).
+This work is licensed under the [**Creative Commons Attribution 4.0 International (CC BY 4.0)**](https://creativecommons.org/licenses/by/4.0/) license. You are free to share, quote, and adapt the material for any purpose, provided appropriate credit is given to the author.
