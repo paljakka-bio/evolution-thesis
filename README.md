@@ -22,7 +22,7 @@ Whether you are browsing for an accessible overview, testing specific textbook c
 * [**Overview & Reader Guide (`index.md`)**](./index.md) — A concise 1–2 page executive summary of the thesis, the three core principles, and the anomalies that break standard textbook gradualism.
 
 ### 2. Empirical & Mathematical Refutations (`refutations/`)
-* [**Darwin’s Finches and the "Niche-Sculpted Beak" Myth**](./refutations/darwins_finches_beaks.md) — Why Haldane's substitutional load and waiting-time math falsify *de novo* beak sculpting, and how ancestral *BMP4* / *Calmodulin* dials drove rapid radiation.
+* [**Darwin’s Finches and the "Niche-Sculpted Beak" Myth**](./refutations/finches_beaks.md) — Why Haldane's substitutional load and waiting-time math falsify *de novo* beak sculpting, and how ancestral *BMP4* / *Calmodulin* dials drove rapid radiation.
 * [**Antibiotic Resistance and the "Mutation-Filter" Myth**](./refutations/antibiotic_resistance_myth.md) — How an ancient resistome, persister switches, and mobile integrons let bacteria pioneer chemical frontiers before chromosomal mutations lock in.
 * [**Why Non-Coding DNA Cannot Be Passive Mutational Debris**](./refutations/junk_dna_accumulation_reductio.md) — The runaway-accumulation *reductio*, experimental enhancer/TAD deletions, minimal synthetic cells (*JCVI-syn3.0*), and resolving the "Onion Test" in *Allium*.
 * [**Fitness and the "Two-Halves" Myth**](./refutations/fitness_and_the_two_halves_myth.md) — Why isolating static trait fitness from regulatory evolvability misreads adaptation.
