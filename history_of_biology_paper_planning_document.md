@@ -15,7 +15,7 @@ Evolution did not progress because organisms passively accumulated lucky structu
 ### Complete Causal Chain
 
 $$
-\underbrace{\text{Genomic \& Cellular Buffering}}_{\text{Sections 2–3}} \longrightarrow \underbrace{\text{Spatial + Temporal + Neuro-Behavioral Plasticity}}_{\text{Section 4 (Highest Expression)}} \longrightarrow \underbrace{\text{Punctuated Niche Radiation \& Speciation}}_{\text{Section 5 (Causal Inversion)}}
+\underbrace{\text{Genomic and Cellular Buffering}}_{\text{Sections 2–3}} \longrightarrow \underbrace{\text{Spatial + Temporal + Neuro-Behavioral Plasticity}}_{\text{Section 4 (Highest Expression)}} \longrightarrow \underbrace{\text{Punctuated Niche Radiation and Speciation}}_{\text{Section 5 (Causal Inversion)}}
 $$
 
 ## 2. Draft Abstract
