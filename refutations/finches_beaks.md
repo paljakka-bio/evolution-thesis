@@ -8,7 +8,7 @@ title: Refutation — Darwin's Finches and the "Niche-Sculpted Beak" Myth
 
 Textbooks routinely present Darwin's finches (*Geospiza* and allied genera) as the definitive proof of externalist gradualism: an ancestral flock arrives on the Galápagos, encounters islands filled with different seeds and insects, and is slowly sculpted by natural selection as random mutations gradually reshape their beaks to fit each food source.
 
-That narrative reverses the actual causal sequence. Natural selection and island food pressures are real—but they acted as the **stabilizer** of an adaptive radiation, not its **initiator**.
+That narrative reverses the actual causal sequence. Natural selection and island food pressures are real—but they acted as the **stabilizer and tuning filter** of an adaptive radiation, not its **initiator**.
 
 ## 1. The Ancestor Arrived "Fit for Speciation"
 
@@ -31,10 +31,15 @@ In the textbook model, pre-existing ecological niches act like empty molds that 
 
 Because the ancestral finch already possessed high craniofacial and behavioral plasticity, it radiated outward immediately upon colonizing the archipelago—converting available island resources into occupied niches within a few generations rather than waiting geological epochs for *de novo* coding mutations.
 
-## 4. What Selective Pressure Actually Did
+## 4. Selection as a Tuning Filter, Not Architectural Erasure
 
 Rejecting the "niche-molded" caricature does not deny natural selection; it puts selection in its proper place in the causal chain:
 
-$$\text{Deep-Time Toolkit (Plasticity)} \longrightarrow \text{Outward Niche Colonization} \longrightarrow \text{Selective Specialization (Genetic Accommodation)}$$
+$$\text{Deep-Time Toolkit (Plasticity)} \longrightarrow \text{Outward Niche Colonization} \longrightarrow \text{Regulatory Tuning (Genetic Accommodation)}$$
 
-Once behavioral foraging preferences and developmental plasticity placed different subpopulations onto distinct diets—and learned song imprinting reinforced mating boundaries—selective pressure acted on those subpopulations to **specialize and lock in** the regulatory thresholds (such as *BMP4* and *Calmodulin* expression levels) best suited to each niche. Selection refined and stabilized what the finches' pre-existing adaptability had already pioneered.
+Crucially, specialization in Darwin's finches is **regulatory tuning, not architectural deletion**. When a lineage specializes onto hard seeds or cactus pulp, it does not discard or "de-evolve" its *BMP4* and *Calmodulin* dials. Instead, selective pressure acts as a tuning filter that biases which expression state is most visible and advantageous in a given niche, while preserving the underlying craniofacial machinery intact:
+
+* **Reversible Real-Time Oscillations:** Because the regulatory dials and standing ancestral alleles (*ALX1*, *HMGA2*) remain active rather than overwritten, beak proportions can shift back and forth within **1 to 2 generations** as droughts and El Niño wet seasons alternate.
+* **Retained Potential for Re-Radiation:** Even specialized finch species retain their full developmental toolkit, allowing lineages to hybridize, re-tune their dials, and pioneer new feeding niches whenever island conditions change.
+
+The finches arrived fit for purpose and remain so—selective pressure simply ensures that the most useful settings of an ancient, intact toolkit are expressed.
