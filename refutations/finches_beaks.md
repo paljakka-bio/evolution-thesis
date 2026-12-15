@@ -31,6 +31,8 @@ In the textbook model, pre-existing ecological niches act like empty molds that 
 
 Because the ancestral finch already possessed high craniofacial and behavioral plasticity, it radiated outward immediately upon colonizing the archipelago—converting available island resources into occupied niches within a few generations rather than waiting geological epochs for *de novo* coding mutations.
 
+![The finch plasticity drives speciation](../assets/images/finch_beak_visualization.jpeg)
+
 ## 4. Selection as a Tuning Filter, Not Architectural Erasure
 
 Rejecting the "niche-molded" caricature does not deny natural selection; it puts selection in its proper place in the causal chain:
