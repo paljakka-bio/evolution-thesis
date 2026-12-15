@@ -24,7 +24,7 @@ An exploratory paper and planning outline in the **history and philosophy of bio
 ### Targeted Refutations
 
 * **[Refutation: *Evolution 101*'s "Evolutionary Fitness" (`refutations/fitness_and_the_two_halves_myth.md`)](./refutations/fitness_and_the_two_halves_myth.md)** — Demonstrates why offspring counting and the "survival vs. sexual selection" split invert evolutionary causality, illustrated with a custom beetle plasticity diagram.
-
+* **[Refutation: *Darwin's Finches and the "Niche-Sculpted Beak" Myth" (`refutations/finches_beaks.md')](./refutations/finches_beaks.md)** - Shows how the Finches arrived on Galpagos fit to speciate.
 ## License
 
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** unless noted otherwise (see `LICENSE`).
