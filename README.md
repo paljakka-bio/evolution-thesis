@@ -39,7 +39,7 @@ Whether you are browsing for an accessible overview, testing specific textbook c
 ## Project Status & Roadmap
 
 * [x] **Step 1 — Accessible Entry Point & Core Refutations:** Concise `index.md` overview, causal strata evidence, and standalone refutation notes.
-* [ ] **Step 2 — Manuscript Red-Thread Rewrite:** Restructuring `beyond_beanbag_gradualism_draft_manuscript.md` around a single continuous narrative spine (*how life generates coordinated novelty faster than random point mutations alone can supply*).
+* [x] **Step 2 — Manuscript Red-Thread Rewrite:** Restructuring `beyond_beanbag_gradualism_draft_manuscript.md` around a single continuous narrative spine (*how life generates coordinated novelty faster than random point mutations alone can supply*).
 * [ ] **Step 3 — Visual & Interactive Layer:** Slide deck / visual diagrams illustrating the stacked regulatory strata and causal inversion.
 
 ---
