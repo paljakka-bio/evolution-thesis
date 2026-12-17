@@ -8,13 +8,13 @@ title: Simulation Rationale — Testing the Developmental Operator P = D[f(G, E)
 
 ## 1. Purpose of the Simulation
 
-In [`evidence/architectural_propensity_in_ple.md`](../evidence/architectural_propensity_in_ple.md), we formalize the genotype-to-phenotype map as an operator equation:
+In this simulation we formalize the genotype-to-phenotype map as an operator equation:
 
 $$P = \mathcal{D}[u], \qquad u = f(G_{\text{periph}}, E)$$
 
 where raw genetic and environmental inputs $u \in \mathbb{R}^N$ pass through a conserved developmental regulatory operator $\mathcal{D}$ before generating adult morphology $P \in \mathbb{R}^M$.
 
-The companion script [`operator_d_knockout.py`](./operator_d_knockout.py) provides a minimal, reproducible numerical benchmark testing whether the four structural properties attributed to $\mathcal{D}$ behave as predicted—and whether disabling $\mathcal{D}$'s buffers reproduces the breakdown expected under our **Architecture-Disablement falsification test**.
+The companion script [`operator_d_knockout.py`](.simulations/operator_d_knockout.py) provides a minimal, reproducible numerical benchmark testing whether the four structural properties attributed to $\mathcal{D}$ behave as predicted—and whether disabling $\mathcal{D}$'s buffers reproduces the breakdown expected under our **Architecture-Disablement falsification test**.
 
 ---
 
