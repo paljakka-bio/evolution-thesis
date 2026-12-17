@@ -63,6 +63,8 @@ Depending on your background and how deep you want to go, explore the work throu
 
 ### Deep-Time Evidence & Architecture
 * **[Layered Complexity and Evolutionary Retention](./evidence/repeating_strata_of_plasticity.md)** — A walk up the evolutionary ladder from RNA/DNA decoupling and cellular compartmentalization to superorganisms, epigenetic memory, and two-stage *Baupläne* quality control.
+### Supporting Evidence & Models
+* **[Developmental Architecture as an Operator in Plasticity-Led Evolution](./evidence/architectural_propensity_in_ple.md)** — Formalizes $P = \mathcal{D}[f(G, E)]$, *Architectural Accommodation Propensity* ($\mathcal{A}_D$), and four falsification criteria ([Simulation Rationale](./simulations/operator_d_knockout.md) · [Python Code](./simulations/operator_d_knockout.py)).
 
 ### The Full Synthesis
 * **[Beyond Beanbag Gradualism (Draft Manuscript)](./beyond_beanbag_gradualism_draft_manuscript.md)** — The complete six-section paper tracing how the mid-20th-century Modern Synthesis bracketed out embryology, and how restoring developmental architecture resolves the puzzle of speciation.
