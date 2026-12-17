@@ -2,7 +2,7 @@
 title: Master Planning Document — Beyond Beanbag Gradualism
 ---
 
-[← Back to Home](./index.md) · [Repository Overview](./README.md) · [Draft Manuscript](./beyond_beanbag_gradualism_draft_manuscript.md)
+[← Back to Home](./index.md) · [Repository Overview](./README.md) · [Draft Manuscript](./beyond_beanbag_gradualism_draft_manuscript.md) · [PLE Extension](./evidence/architectural_propensity_in_ple.md) · [Operator Simulation](./simulations/operator_d_knockout.md)
 
 # Master Planning Document: Beyond Beanbag Gradualism
 
@@ -95,7 +95,7 @@ The main manuscript retains its chronological six-chapter **Red-Thread Structure
 
 ### Chapter 6: Synthesis — Toward an Architecture-First Historiography of Biology
 * **Narrative Job:** Conclude with a balanced HPS synthesis explaining why twentieth-century biology prioritized population-genetic tractability first, and how integrating developmental regulatory architecture restores causal completeness without discarding population genetics.
-
+* **Track 2 Off-Ramp:** Include a concise paragraph introducing $P = \mathcal{D}[f(G, E)]$ and *Architectural Accommodation Propensity* ($\mathcal{A}_D$) as the falsifiable forward research agenda, linking directly to [`evidence/architectural_propensity_in_ple.md`](./evidence/architectural_propensity_in_ple.md) and [`simulations/operator_d_knockout.md`](./simulations/operator_d_knockout.md).
 ---
 
 ## 6. Track 2 Research Avenue: Plasticity-Led Evolution & *Architectural Accommodation Propensity*
@@ -109,43 +109,52 @@ Explicitly situate the project within the canonical Plasticity-Led Evolution lit
 * **Kirschner & Gerhart (2005):** *Facilitated Variation*—conserved core processes and weak regulatory linkage enabling viable exploratory variation.
 * **Levis & Pfennig (2016):** The four empirical criteria for testing plasticity-led evolution in natural populations (ancestral plasticity, cryptic variation release, trait refinement/accommodation, and adaptive divergence).
 
-### B. Formalizing Categorical Plasticity & *Architectural Accommodation Propensity*
-1. **The Developmental Phenotype Map:** Define $P = f(G, E, D)$, where genotype ($G$) and environment ($E$) map to phenotype ($P$) through a gene regulatory network ($D$) characterized by multistable attractors, threshold sensitivities, and enhancer buffering. **Categorical plasticity** occurs when continuous environmental or genetic inputs cross a regulatory threshold in $D$ to produce discrete, functional phenotypic states (polyphenisms or discontinuous reaction norms) rather than unstructured malformations.
-2. **Defining *Architectural Accommodation Propensity* ($\Psi_A$):** Formulate a comparative index capturing when a lineage's regulatory architecture favors plasticity-led divergence over pure standing-variation or *de novo* mutation routes—determined by:
-   * *Attractor Accessibility:* Ease with which environmental cues shift $D$ between viable phenotypic states.
-   * *Buffered Cryptic Variation:* Standing allelic variation held below phenotypic expression thresholds (e.g., via shadow enhancers or chaperones) and exposed upon induction.
-   * *Bogert-Effect Escape:* Coupling of the induced phenotype to novel ecological resources or assortative mating cues rather than passive homeostasis.
-3. **Core Falsifiable Prediction (Barrier Coupling & Speciation Tempo):**
-   > *At matched ecological divergence, effective population size ($N_e$), and standing genetic variation, lineages possessing ancestral categorical reaction norms—particularly where the plastic trait is coupled to mating preferences or habitat choice—will exhibit faster genetic accommodation, stronger reproductive barrier coupling, and more persistent reproductive isolation than sister lineages diverging primarily via polygenic standing variation or de novo mutation.*
+### B. Formalizing Categorical Plasticity and *Architectural Accommodation Propensity* ($\mathcal{A}_D$)
 
-### C. Six-Test Empirical & Comparative Protocol
-1. **Ancestral-State Reconstruction:** Verify in ancestral proxy lineages that derived phenotypes existed as environmentally induced states prior to genetic fixation.
-2. **Matched-Route Experimental Evolution:** Compare experimental populations carrying matched genetic variation but differing in developmental regulatory architecture under identical divergent selection.
-3. **Regulatory Network Pre-Registration:** Pre-register predicted attractors, induction thresholds, and target cis-regulatory loci prior to genomic sequencing of diverging populations.
-4. **Comparative Sister-Clade Modeling:** Use state-dependent diversification models (HiSSE) and genomic divergence scans ($F_{ST}$ and $d_{XY}$) across sister clades differing in developmental modularity while controlling for divergence time, $N_e$, and geography.
-5. **Architecture-Disablement Perturbation:** Disrupt a regulatory buffer (e.g., shadow enhancer deletion or *Hsp90* inhibition) and measure whether phenotypic variance shifts from structured categorical states to deleterious noise.
-6. **Competing-Model Inference:** Fit plasticity-first, standing-variation, *de novo* mutation, introgression, and neutral models against identical genomic and phenotypic datasets.
-* **Tractable Model Systems:** Three-spined sticklebacks (*Gasterosteus aculeatus*), spadefoot toads (*Spea*), African rift-lake cichlids, host-shift insects (*Rhagoletis* and nymphalid butterflies), *Saccharomyces* yeast, and parallel plant ecotypes.
+1. **Three Formulations of the Genotype-to-Phenotype Map:**
+   * **$P = f(G, E)$** *(Outdated as causal theory):* Collapses development into an opaque black box; useful for short-term heritability accounting, not for explaining how coordinated traits arise.
+   * **$P = f(D, G, E)$** *(Structurally under-specified):* Recognizes development ($D$) as a variable, but treats a deeply conserved architecture on the same flat footing as fast-fluctuating alleles and cues, leaving causal order unconstrained.
+   * **$P = \mathcal{D}[f(G, E)]$** *(Falsifiable operator hypothesis):* Under timescale separation between fast peripheral inputs ($u = f(G_{\text{periph}}, E) \in \mathbb{R}^N$) and quasi-invariant core architecture ($\mathcal{D} = \mathcal{D}_{G_{\text{core}}}$), $\mathcal{D}$ acts as an external transformation exhibiting four measurable properties: **low-rank projection**, **non-trivial null space** ($\ker(\mathcal{D}) \neq \{0\}$), **internal viability restriction** ($\Omega_{\text{viable}}$), and **piecewise nonlinear thresholds** (categorical plasticity). Stabilizing an induced state then proceeds via **input substitution** ($f(G_1, E_0) \approx f(G_0, E_1)$) rather than rewriting $\mathcal{D}$.
+2. **Defining *Architectural Accommodation Propensity* ($\mathcal{A}_D$):** Formulate a pre-registered, multiplicative comparative index—so that collapse in any single factor stalls plasticity-led speciation (capturing the Bogert effect when $\gamma_{\text{coup}} \approx 0$):
+   $$\mathcal{A}_D = \alpha_{\text{mod}} \cdot \beta_{\text{buf}} \cdot \gamma_{\text{coup}}$$
+   * **$\alpha_{\text{mod}}$ *(Attractor Accessibility / Low-Rank Modularity)*:** Enhancer modularity, TAD insulation, and bistable switch motifs that project continuous perturbations onto discrete, viable states.
+   * **$\beta_{\text{buf}}$ *(Cryptic Capacitance)*:** Shadow-enhancer redundancy, *Hsp90* chaperone buffering, and standing regulatory variation held inside $\ker(\mathcal{D})$.
+   * **$\gamma_{\text{coup}}$ *(Ecological-Reproductive Coupling)*:** Pleiotropic or behavioral coupling between the induced phenotype and habitat choice or assortative mating cues (Bogert-effect escape).
+3. **Core Falsifiable Prediction (Barrier Coupling and Speciation Tempo):**
+   > *At matched ecological divergence, effective population size ($N_e$), divergence time, geography, and standing genetic variation, lineages possessing high pre-registered $\mathcal{A}_D$ (characterized by ancestral categorical reaction norms and modular regulatory switches) will exhibit faster genetic accommodation, stronger reproductive barrier coupling, and more persistent speciation than sister lineages diverging primarily via polygenic standing variation or de novo coding mutations.*
+
+### C. Six-Test Empirical Protocol and Model Discrimination
+
+1. **Pre-Registered Network Topology Test:** Measure architectural features of $\mathcal{D}$ (collinear *Hox* ordering, TAD insulation, shadow-enhancer redundancy, bistable GRN motifs) *before* examining radiation outcomes to predict expected attractors, thresholds, and target cis-regulatory loci.
+2. **Architecture-Disablement / Buffer Knockout Test:** Disrupt $\mathcal{D}$ directly (shadow-enhancer deletion, TAD inversion, or *Hsp90* inhibition) and test whether $\ker(\mathcal{D})$ shrinks and effective phenotypic dimensionality spikes into unstructured malformations.
+3. **Ancestral-State Proxy Reconstruction:** Verify in ancestral proxy lineages that derived constitutive traits existed as environmentally induced states prior to genetic fixation.
+4. **Matched-Route Experimental Evolution:** Subject populations with matched genetic variation but differing developmental regulatory architecture to identical divergent selective regimes, comparing accommodation tempo and parallelism.
+5. **Comparative Sister-Clade Modeling:** Apply state-dependent diversification models (HiSSE) and genomic divergence scans ($F_{ST}$ and $d_{XY}$) across sister clades differing in developmental modularity while controlling for divergence time, $N_e$, gene flow, and geography.
+6. **Competing-Model Inference:** Fit *de novo* mutation, polygenic standing variation, hybrid introgression, $\mathcal{D}$-mediated plasticity-led accommodation, and neutral models against identical time-series genomic and phenotypic datasets.
+
+* **Model Discrimination Criterion:** Evidence must distinguish not just against $P = f(G, E)$, but *between* $P = f(D, G, E)$ and $P = \mathcal{D}[f(G, E)]$ via shared low-rank variance compression, input-substitution convergence onto identical discrete attractors, and dimensionality collapse upon buffer knockout.
+* **Tractable Model Systems:** Three-spined sticklebacks (*Gasterosteus aculeatus*), spadefoot toads (*Spea*), African rift-lake cichlids, host-shift insects (*Rhagoletis* and nymphalid butterflies), *Saccharomyces* yeast, parallel plant ecotypes, and Galápagos finches (*Geospiza*).
+* **Computational Benchmark:** [`simulations/operator_d_knockout.md`](./simulations/operator_d_knockout.md) and [`simulations/operator_d_knockout.py`](./simulations/operator_d_knockout.py) test low-rank covariance compression ($\mathbf{\Sigma}_P = \mathbf{D}\mathbf{\Sigma}_u\mathbf{D}^\top$), null-space buffering, and buffer-knockout breakdown.
 
 ---
 
-## 7. Repository Synchronization & Execution Checklist
+## 7. Repository Synchronization and Execution Checklist
 
-- [x] **Step 0 — Master Planning Document:** Update `history_of_biology_paper_planning_document.md` with the HPS repositioning, scientific validation remediation matrix, and Track 2 PLE roadmap.
+- [x] **Step 0 — Master Planning Document:** Update `history_of_biology_paper_planning_document.md` with HPS repositioning, validation matrix, Track 2 operator equation $P = \mathcal{D}[f(G, E)]$, standardized symbol $\mathcal{A}_D$, and `simulations/` links.
 - [ ] **Step 1 — Standalone Refutations Remediation:**
-  - [ ] Revise `refutations/darwins_finches_myth.md` (scope Durrett–Schmidt strictly to Lack 1947; integrate *ALX1*/*HMGA2* standing haplotypes and introgression).
-  - [ ] Revise `refutations/junk_dna_accumulation_reductio.md` (balance cis-regulatory architecture against neutral repetitive sequence drift and Lynch's Mutational Hazard Hypothesis).
-  - [ ] Revise `refutations/antibiotic_resistance_myth.md` (separate genetic resistance, tolerance, persisters, HGT, and stress-induced mutagenesis).
-  - [ ] Revise `refutations/fitness_and_the_two_halves_myth.md` (restore natural selection's causal role in shifting population distributions).
+  - [x] Revise `refutations/darwins_finches_myth.md` *(draft complete — scope Durrett–Schmidt strictly to Lack 1947; integrate ALX1/HMGA2 standing haplotypes and introgression; verify commit)*.
+  - [ ] Revise `refutations/junk_dna_accumulation_reductio.md` *(balance cis-regulatory architecture against neutral repetitive sequence drift and Lynch's Mutational Hazard Hypothesis)*.
+  - [ ] Revise `refutations/antibiotic_resistance_myth.md` *(separate genetic resistance, tolerance, persisters, HGT, and stress-induced mutagenesis)*.
+  - [ ] Revise `refutations/fitness_and_the_two_halves_myth.md` *(restore natural selection's causal role in shifting population distributions)*.
 - [ ] **Step 2 — Supporting Evidence Remediation:**
-  - [ ] Revise `evidence/repeating_strata_of_plasticity.md` (reframe strata as a heuristic taxonomy, replace software metaphors with biological terms, and add taxon caveats for epigenetic inheritance).
+  - [ ] Revise `evidence/repeating_strata_of_plasticity.md` *(reframe strata as a heuristic taxonomy, align numbering with Chapters 2–3, replace software metaphors with biological terms, and add taxon caveats for epigenetic inheritance)*.
 - [ ] **Step 3 — Main Manuscript Revision:**
-  - [ ] Rewrite `beyond_beanbag_gradualism_draft_manuscript.md` across Chapters 1–6 following the HPS framing and remediation matrix.
-- [ ] **Step 4 — Track 2 PLE Extension Note:**
-  - [ ] Draft `evidence/architectural_propensity_in_ple.md` formalizing categorical plasticity, *Architectural Accommodation Propensity*, and the six-test empirical suite.
+  - [ ] Rewrite `beyond_beanbag_gradualism_draft_manuscript.md` across Chapters 1–6 following the HPS framing, remediation matrix, and Chapter 6 Track 2 off-ramp.
+- [x] **Step 4 — Track 2 PLE Extension Note and Simulation:**
+  - [x] Draft `evidence/architectural_propensity_in_ple.md` *(updated with three-formulation intro, $P = \mathcal{D}[f(G, E)]$, $\mathcal{A}_D$, six-test suite, and model discrimination matrix; verify commit)*.
+  - [x] Draft `simulations/operator_d_knockout.md` and `simulations/operator_d_knockout.py` *(separated rationale and executable benchmark; verify commit)*.
 - [ ] **Step 5 — Landing Pages Sync:**
-  - [ ] Update `index.md` and `README.md` to reflect the revised HPS framing, updated terminology, and link to `evidence/architectural_propensity_in_ple.md`.
-
+  - [ ] Update `index.md` and `README.md` with HPS framing, updated refutation descriptions, and links to `evidence/architectural_propensity_in_ple.md`, `simulations/operator_d_knockout.md`, and `simulations/operator_d_knockout.py`.
 ---
 
 ## 8. Core Bibliography
