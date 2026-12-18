@@ -1,150 +1,193 @@
 ---
-title: Beyond Beanbag Gradualism — Stratified Regulatory Frameworks and Plasticity-First Evolution
+title: Beyond Beanbag Gradualism — Stratified Developmental Frameworks and the Inversion of Evolutionary Causality
 ---
 
-[← Back to Home](./index.md) · [Layered Strata Evidence](./evidence/repeating_strata_of_plasticity.md) · [Planning Roadmap](./history_of_biology_paper_planning_document.md)
+[← Back to Home](./index.md) · [Repository Overview](./README.md) · [Planning Roadmap](./history_of_biology_paper_planning_document.md)
 
-# Beyond Beanbag Gradualism: Stratified Regulatory Frameworks, Categorical Plasticity, and the Causal Inversion of Speciation
+# Beyond Beanbag Gradualism: Stratified Developmental Frameworks, Categorical Plasticity, and the Inversion of Evolutionary Causality
 
-**Author:** Olli-Pekka Paljakka  
-**Status:** Exploratory Manuscript in the History and Philosophy of Biology (Self-Published Working Draft)  
-**License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+**Discipline:** History and Philosophy of Evolutionary Biology (Evo-Devo Historiography)  
+**Companion Pages:** [Darwin's Finches](./refutations/darwins_finches_myth.md) · ["Junk DNA"](./refutations/junk_dna_accumulation_reductio.md) · [Antibiotic Resistance](./refutations/antibiotic_resistance_myth.md) · [Fitness & the Two-Halves Myth](./refutations/fitness_and_the_two_halves_myth.md) · [Repeating Strata](./evidence/repeating_strata_of_plasticity.md) · [PLE Operator Extension (`P = D[f(G, E)]`)](./evidence/architectural_propensity_in_ple.md)
 
 ---
 
 ## Abstract
 
-Twentieth-century evolutionary biology consolidated around a deceptively simple causal narrative: unguided genetic mutations generate isolated phenotypic variations, and external environmental pressures sculpt passive organisms into pre-existing ecological niches. In the history and philosophy of biology, this gene-centric model—derided by Ernst Mayr as "beanbag genetics"—rested on a foundational historiographical omission: the bracketing out of embryology, cellular organization, and regulatory architecture during the Modern Synthesis.
+Introductory biology textbooks frequently portray adaptive evolution as a passive, externalist sequence in which random genetic mutations alter isolated traits that external environmental pressures then sculpt into adaptations. This manuscript argues—as a work of **history and philosophy of biology**—that this pedagogical caricature does not reflect modern evolutionary research. Instead, it preserves a mid-twentieth-century artifact of the early Modern Synthesis, which bracketed out cellular architecture and embryology so population genetics could model allele-frequency shifts with mathematical tractability. Contemporary biology already integrates standing genetic variation, polygenic adaptation, cis-regulatory evolution, introgression, and developmental plasticity; the problem lies in the enduring explanatory lag of introductory narratives that invert the causal sequence of organismal novelty.
 
-This paper argues that textbook gradualism reverses the actual causal arrow of evolution. Biological complexity did not grow because organisms passively accumulated lucky point mutations; rather, life survived and diversified because early on it built **stacked, error-buffering regulatory frameworks** that decouple heritable information from immediate physical execution. Across deep evolutionary time, life retained reliable lower-level foundations—from catalytic RNA, folded proteins, and archival DNA to dynamic cytoskeletons, endosymbiotic organelles, non-coding chromatin operating systems, and locked body plans (*Baupläne*)—while stacking faster, higher-dimensional layers of control on top. By splitting natural selection into a **Two-Stage Quality Gate** (pre-birth developmental validation followed by external ecological filtering) and equipping organisms with tunable spatial, temporal, and neuro-behavioral dials, this architecture generates **categorical plasticity**. Species actively pioneer and define ecological niches *first*, with natural selection acting afterward as a tuning filter that stabilizes successful regulatory thresholds through genetic accommodation.
+Synthesizing major evolutionary transitions with developmental genetics, this paper traces a single organizing question: *how does life generate viable, coordinated novelty faster than uncoordinated point mutations alone can supply?* It presents a heuristic seven-stratum taxonomy showing how complex lineages stacked regulatory, cellular, chromatin, and embryonic control layers atop retained molecular foundations—resolving immediate biochemical or developmental bottlenecks while buffering noise and structuring phenotypic variation. That architecture separates **internal viability selection** (pre-birth developmental entrenchment that eliminates structurally broken body plans) from **external ecological selection** (which acts causally on viable, modular traits and shapes allele frequencies across generations). Crucially, this framework neither replaces random mutation nor diminishes natural selection: stochastic DNA mutation supplies raw perturbation, regulatory architecture shapes which viable phenotypes can be expressed, and selection causally filters and stabilizes lineage trajectories. The paper closes by contrasting mid-century externalist case studies (David Lack's 1947 finch narrative, host-race speciation, and macroevolutionary diversification debates) with modern synthesis evidence, and by directing readers toward a narrower, formally testable hypothesis in plasticity-led evolution: whether conserved developmental architecture acts as a quasi-static operator ($P = \mathcal{D}[f(G, E)]$) governing evolutionary routes and speciation tempo.
+
+**Keywords:** History of the Modern Synthesis; Evolutionary Developmental Biology (Evo-Devo); Developmental Bias; Evolvability; Non-Coding Genome; Plasticity-Led Evolution; Internal Viability Selection; Speciation
 
 ---
 
-## Chapter 1: The Causal Illusion — How "Beanbag Genetics" Got Evolution Backwards
+## The Red Thread: One Question and Six Chapters
 
-### 1.1 The Puzzle the Textbook Story Cannot Solve
+To keep this synthesis legible across readers of different backgrounds—from curious newcomers to specialists in evolutionary biology—every chapter answers one recurring diagnostic question:
 
-Open almost any introductory biology textbook and you will encounter a tidy, intuitively appealing explanation of how life diversifies: random mutations alter individual genes, those mutations produce random physical variations, and external environmental pressures slowly carve organisms into pre-existing ecological niches.
+> **The Central Question:** *How does life generate viable, coordinated novelty faster than random point mutations alone can supply—and why do standard introductory textbooks still teach the causal sequence backwards?*
 
-Yet when that simple story is tested against modern developmental biology, comparative genomics, and the fossil record, three glaring anomalies immediately break it:
-
-1. **The Speed Mismatch:** In the Galápagos archipelago, roughly 18 distinct species of Darwin’s finches radiated across the islands in approximately $100,000$ to $300,000$ years—and measurable, heritable shifts in beak depth occur within **1 to 2 generations** during severe droughts. Yet standard population-genetic waiting-time equations prove that assembling even two coordinated anatomical mutations from scratch via *de novo* coding changes requires hundreds of millions of generations.
-2. **The Complexity Paradox:** Humans possess roughly $20,000$ protein-coding genes—virtually the same number as a microscopic roundworm (*Caenorhabditis elegans*), and a fraction of the total DNA carried by a common onion (*Allium cepa*). Organismal complexity clearly does not scale with the number of protein-coding parts.
-3. **Accelerating Radiations Across Geological Time:** Across the fossil record, life does not merely refill vacated niches at a steady crawl dictated by a constant DNA mutation rate. After each major mass extinction boundary—Devonian–Carboniferous, Permian–Triassic, and Cretaceous–Paleogene—vertebrate diversity rebounded *faster* and climbed *higher* than before, demonstrating that the underlying adaptability of life itself was ratcheting upward.
-
-To resolve all three puzzles simultaneously, we must ask a single diagnostic question that serves as the guiding thread of this manuscript:
-
-> **The Central Question:** *How does life generate viable, coordinated novelty faster than random point mutations alone can supply?*
-
-### 1.2 How the Modern Synthesis Bracketed Out the Organism
-
-The textbook confusion is not an empirical discovery; it is a **historiographical artifact** of how evolutionary theory was assembled between the 1920s and 1950s.
-
-When Ronald Fisher, J.B.S. Haldane, and Sewall Wright fused Mendelian inheritance with Darwinian selection, they translated evolution into the tractable mathematics of allele frequencies in idealized populations. In doing so, they deliberately treated the genotype-to-phenotype mapping—the messy, three-dimensional embryological process by which a fertilized egg actually builds a body—as an unexamined "black box." Genes were modeled as discrete beads in a bag, each assigned an independent selection coefficient ($s$).
-
-In 1959, Ernst Mayr famously critiqued this reductionism as **"beanbag genetics,"** warning that genes never act in isolation but within coadapted developmental systems. Yet Mayr’s own externalist program—centered on geographic isolation (allopatric speciation) and external niche selection—reinforced the same underlying causal arrow: **environment and random mutation act first; the organism is passive clay molded from the outside.**
-
-Voices that insisted on the primacy of internal developmental architecture were systematically marginalized:
-
-* **Conrad Waddington (1942, 1957)** demonstrated experimentally that embryos actively buffer genetic perturbations (*canalization*) while channeling environmental stress along discrete, viable developmental tracks that can subsequently be stabilized by selection (*genetic assimilation*).
-* **Richard Goldschmidt (1940)** argued that major evolutionary shifts stem from early developmental regulatory changes rather than the slow accumulation of microscopic coding edits—and was caricatured for decades as a peddler of "hopeful monsters."
-* **Barbara McClintock (1950s)** discovered mobile genetic elements restructuring maize chromosomes in response to genomic stress, decades before gene-centric biology was ready to accept dynamic genome regulation.
-
-### 1.3 The Causal Inversion: Architecture First, Stabilization Second
-
-Restoring developmental and genomic architecture to the center of evolutionary theory inverts the textbook causal arrow:
+Across six chapters, the argument advances in one continuous arc:
 
 $$
-\underbrace{\text{Stacked Regulatory Architecture}}_{\text{Internal Buffering and Tunable Dials}} \longrightarrow \underbrace{\text{Outward Niche Colonization}}_{\text{Behavioral and Plasticity-First Radiation}} \longrightarrow \underbrace{\text{Genetic Accommodation}}_{\text{Selective Tuning and Stabilization}}
+\text{Molecular Error Buffering} \longrightarrow \text{Layered Plasticity} \longrightarrow \text{Niche Expansion} \longrightarrow \text{Selective Stabilization}
 $$
 
-Life did not progress because organisms sat passively waiting for lucky mutations to invent new anatomy. Rather, early life survived chemical and copying errors by building **nested, error-buffering regulatory frameworks** that decouple heritable archives from immediate physical execution. Across billions of years, evolution retained reliable lower-level machinery and stacked faster, higher-dimensional control systems on top.
-
-Equipped with this pre-built **categorical plasticity**—the capacity to generate coordinated, viable variation along modular axes—organisms actively pioneer and define ecological niches *first*. Natural selection acts afterward not as a creative sculptor carving raw clay, but as a **non-destructive tuning filter** that stabilizes the most effective regulatory thresholds in each newly colonized environment.
-
----
-
-## Chapter 2: The Architecture of Reliability — Stacking the First Five Strata (Molecules to Chromatin)
-
-*Bottleneck to Unlock: Random chemical decay and copying errors threatened early life with immediate collapse. To survive, life had to separate long-term archival storage from daily physical execution—unintentionally creating an error-buffering operating system capable of storing silent variation.*
-
-### 2.1 Why Mutation Was an Existential Threat Before It Was a Resource
-
-In the textbook narrative, mutation is treated from the outset as beneficial creative fuel. In prebiotic and early cellular chemistry, however, unbuffered mutation is a lethal destroyer. As Manfred Eigen demonstrated in his quasispecies theory, any self-replicating molecule whose copying error rate exceeds the inverse of its sequence length crosses an **error threshold** (*Eigen’s error catastrophe*), melting into random sequence noise before coherent biological function can persist.
-
-Life escaped that trap not by inventing miraculous error-free replication in a single leap, but by establishing an architectural rule that governs all subsequent biological complexity: **Layering and Retention**. Instead of discarding working machinery, evolution decoupled vulnerable functions into separate molecular layers, retaining the reliable foundation intact while stacking faster, fault-tolerant control systems on top (see the full deep-time breakdown in [*Layered Complexity and Evolutionary Retention*](./evidence/repeating_strata_of_plasticity.md)).
-
-### 2.2 Strata 1A–1C: Molecular Decoupling (RNA $\rightarrow$ Proteins $\rightarrow$ Archival DNA)
-
-Biochemistry preserves the fossilized steps of life’s earliest architectural stratification inside every living cell today:
-
-1. **Stratum 1A — Catalytic RNA Stage:** Early self-replicating ribozymes served simultaneously as genetic template and chemical catalyst. Because hardware and software were locked in the same molecule, any mutation immediately altered 3D folding, while RNA’s reactive $2'$-OH hydroxyl group made the backbone prone to spontaneous cleavage in water.
-2. **Stratum 1B — Ribonucleoprotein (RNP) Decoupling:** RNA evolved templated peptide synthesis—the ribosome—outsourcing structural and enzymatic work to 20-amino-acid folded proteins. X-ray crystallography confirms that the catalytic core of the modern ribosome (the peptidyl transferase center) remains pure ribosomal RNA (`rRNA`), with proteins serving as outer scaffolding. Outsourcing catalysis to proteins broke RNA’s chemical limits while keeping genetic control decoupled.
-3. **Stratum 1C — Archival DNA Storage:** Specialized enzymes (`ribonucleotide reductases`) chemically stripped oxygen from RNA letters to build double-stranded **DNA**, replacing Uracil with **Thymine (`T`)** as an error-detection checksum against spontaneous cytosine deamination. Every cell still synthesizes DNA precursors exclusively from RNA precursors and cannot initiate DNA replication without an **RNA primer**.
-
-Layered atop this triad, a redundant genetic code (where synonymous base changes leave amino acids untouched) and ATP-powered molecular chaperones—most notably **Heat-Shock Protein 90 (`Hsp90`)**—created life’s first **evolvability capacitors**. As Suzanne Rutherford and Susan Lindquist (1998) demonstrated, `Hsp90` physically assists slightly mutated or unstable signaling proteins in folding properly, hiding **cryptic genetic variation** during calm periods and releasing a burst of heritable morphological options on demand when severe stress titrates the chaperone away.
-
-### 2.3 Strata 2–3: Dynamic Cellular Architecture and Bioenergetic Compartmentalization
-
-Once molecular information was safely archived, cellular evolution hit a mechanical and energetic ceiling. Classic textbook accounts often frame Lynn Margulis’s (1967) discovery of **endosymbiosis**—the engulfment of ancestral mitochondria and plastids—as a singular stroke of evolutionary luck. Yet a rigid, wall-bound bacterium cannot engulf a symbiont or integrate its metabolism.
-
-* **Stratum 2 — Dynamic Cytoskeleton and Membranes:** As comparative genomics of **Asgard archaea** has revealed, the host lineage first evolved a genetic toolkit for dynamic lipid membranes, actin/tubulin cytoskeletons, and ESCRT membrane-remodeling complexes. Endosymbiosis was not an external exception to genetic evolution; it was the outward expression of a framework that had already decoupled cell geometry from rigid osmotic walls.
-* **Stratum 3 — Bioenergetic Surplus and Nuclear Separation:** Integrating mitochondria removed the prokaryotic surface-area ATP bottleneck (expanding energy per gene by orders of magnitude), while the **nuclear envelope** physically separated transcription from translation. That spatial gap created time and energy for introns, alternative splicing, and multi-layered gene regulation.
-
-### 2.4 Stratum 4: The Non-Coding Genome as a Fault-Tolerant Operating System
-
-The mid-twentieth-century commitment to gene-centric reductionism led theorists to dismiss the ~98.5% of the human genome that does not code for proteins as "junk DNA"—passive evolutionary debris left behind by unguided mutations (Ohno, 1972; Doolittle and Sapienza, 1980; Orgel and Crick, 1980).
-
-As detailed in our dedicated refutation ([*Why Non-Coding DNA Cannot Be Passive Mutational Debris*](./refutations/junk_dna_accumulation_reductio.md)), that claim fails both evolutionary logic and experimental genetics:
-
-* **The Prokaryotic Inversion:** If non-coding DNA were simply mutational debris accumulated over time, the oldest lineages on Earth would be drowning in it. Instead, bacteria and archaea (~3.5+ billion years old) remain **85% to 95% protein-coding**, ruthlessly purging useless sequence. Non-coding DNA expands not with *time*, but with **developmental and chromatin complexity**.
-* **Experimental Falsification:** Deleting non-coding "shadow enhancers" in *Drosophila* leaves larvae normal at $25^\circ\text{C}$ but triggers developmental collapse under thermal stress (Frankel et al., 2010). Deleting **pairs** of limb enhancers near *Gli3* or *Shox2* causes severe skeletal malformations (Osterwalder et al., 2018), while removing small non-coding 3D chromatin boundary elements (TAD insulators) near *Epha4* causes enhancers to hijack neighboring genes and trigger congenital limb defects without touching a single coding base (Lupiáñez et al., 2015). Even when synthetic biologists minimized *Mycoplasma mycoides* down to 531 kb (*JCVI-syn3.0*), they still had to retain ~9–10% non-coding intergenic architecture to prevent gene expression from collapsing into chaos (Hutchison et al., 2016; Pelletier et al., 2021).
-* **Whole-Genome Duplication (WGD) as Architectural Scaling:** Major jumps in vertebrate and flowering-plant complexity coincide with whole-genome duplications (Ohno’s 2R events at the base of jawed vertebrates, the teleost fish duplication, and widespread polyploidy in plants such as *Allium*). Duplicating an entire regulatory framework at once allows one copy to remain tightly locked in core maintenance while freeing duplicated *Hox* clusters and enhancers to explore new regulatory connections safely.
-
-### 2.5 Stratum 5: Time-Bounded Epigenetic Memory (Volatile Cache Over Archival ROM)
-
-Stacked directly onto the non-coding chromatin scaffold is **Transgenerational Epigenetic Inheritance (TEI)**—chemical and structural annotations (`5mC` DNA methylation, histone tags, and sperm-borne small RNAs such as `tsRNAs`) that modulate gene expression across generations without altering DNA sequence.
-
-In mammals, **two global epigenetic erasure waves** (in the zygote and in primordial germ cells) wipe most parental marks clean within 2 to 3 generations. Far from being a defect, this bounded reset makes epigenetic memory function like **volatile RAM stacked atop archival DNA (ROM)**: it holds an adaptive response open across a few generations so genetic accommodation can stabilize persistent shifts, while garbage-collecting transient crises so long-lived vertebrates never permanently overfit their germline to yesterday’s drought or famine.
+1. **Chapter 1** diagnoses the pedagogical myth—showing how the early Modern Synthesis bracketed development, leaving textbooks with three recurring explanatory anomalies.
+2. **Chapter 2** builds the molecular and cellular foundation (**Strata 1–5**), explaining how early life buffered error and accumulated regulatory architecture alongside neutral drift.
+3. **Chapter 3** rises to the whole organism (**Strata 6–7**), examining how embryonic entrenchment creates sequential selection—internal viability filtering before external ecological competition—while freeing modular spatial, temporal, and behavioral axes.
+4. **Chapter 4** turns outward to speciation, examining when developmental plasticity and standing variation lead ecological divergence, balanced against boundary conditions such as the Bogert effect.
+5. **Chapter 5** scales up to macroevolutionary tempo, evaluating fossil diversification curves alongside ecological opportunity, key innovations, sampling biases, and falsifiable comparative tests.
+6. **Chapter 6** closes the historiographical loop and hands off the narrower, formally testable theoretical avenue ($P = \mathcal{D}[f(G, E)]$) to its companion modeling note.
 
 ---
 
-## Chapter 3: The Two-Stage Quality Gate — How Multicellular Bodies Channel Variance Without Breaking (Strata 6–7)
+## Chapter 1: The Causal Illusion — How Textbooks Bracketed Development
 
-*Bottleneck to Unlock: In a multicellular embryo, early signaling pathways wire multiple vital organs simultaneously; unbuffered mutations trigger lethal multi-organ failure. Life solved this by locking down foundational body plans behind a pre-birth quality filter, channeling variation upward into modular spatial, temporal, and neuro-behavioral dials.*
+### 1.1 Three Everyday Puzzles That Strain Textbook Gradualism
 
-### 3.1 The Paradox of the 35 Body Plans
+Most people first encounter evolution through three compact classroom vignettes: a population of green and brown beetles where birds eat the visible color until only one remains; a flock of island finches whose beaks are slowly reshaped by hard seeds through lucky mutations; and a dish of bacteria flooded with antibiotics until a rare random mutant survives to take over. Each vignette conveys one genuine truth—**differential survival and reproduction causally shift population frequencies over time**—yet each breaks down the moment a curious reader asks *where viable, coordinated alternatives come from*:
 
-Every complex animal on Earth belongs to one of roughly **35 foundational body plans (*Baupläne*)** established by the Cambrian Explosion over 500 million years ago. Extra or missing primary limb pairs are vanishingly rare, and evolution has not invented new animal phyla since the Cambrian—even as species diversity and ecological adaptability accelerated dramatically.
+* **The Finches Puzzle:** Textbooks inspired by mid-twentieth-century pedagogy imply that isolated island birds waited passively for random *de novo* coding mutations to carve nut-cracking beaks and reinforced jaws in tandem. Yet Galápagos ground and tree finches radiated into distinct species within roughly 100,000–300,000 years, and measurable beak shifts occur within $1\text{–}2$ generations during severe droughts (see [`refutations/darwins_finches_myth.md`](./refutations/darwins_finches_myth.md)).
+* **The Genome Puzzle:** If evolution acts as an uncompromising filter trimming dead weight toward optimal efficiency, why does the human genome contain roughly ~20,000 protein-coding genes—comparable to a millimeter-long roundworm—surrounded by roughly 98.5% non-coding DNA, and why do onions carry five times more total DNA than humans (see [`refutations/junk_dna_accumulation_reductio.md`](./refutations/junk_dna_accumulation_reductio.md))?
+* **The Diversity Puzzle:** If constant selective filtering drives the favored morph swiftly toward fixation—eliminating a single visible disadvantage within tens to hundreds of haploid generations—how do hyper-diverse lineages like beetles encompass roughly 400,000 described species, and why do real microbial populations deploy dormant persisters, tolerance shifts, ancient resistance genes, and horizontal cassette swapping alongside chromosomal point mutations (see [`refutations/antibiotic_resistance_myth.md`](./refutations/antibiotic_resistance_myth.md) and [`refutations/fitness_and_the_two_halves_myth.md`](./refutations/fitness_and_the_two_halves_myth.md))?
 
-Twentieth-century textbooks treated developmental constraints purely as negative roadblocks that restrict what natural selection can achieve. In complex engineered and biological systems, however, **tight constraint at the architectural kernel is the precondition for high-level plasticity**. Four coupled mechanisms lock down the animal chassis:
+These puzzles do **not** refute evolutionary biology. They expose the gap between **introductory textbook pedagogy** and **what evolutionary research actually knows**.
 
-1. **Recursive Gene Regulatory Network (GRN) Kernels (Davidson and Erwin):** Early embryonic transcription factors form mutually reinforcing feedback loops where breaking any single node collapses the entire developmental cascade.
-2. **Generative Entrenchment and Catastrophic Pleiotropy (Riedl and Wimsatt):** Early embryonic scaffolds (neural tube, somites, lateral plate mesoderm) induce the heart, kidneys, gut, and limb buds simultaneously using shared signaling pathways (`Shh`, `FGF`, `Wnt`, `BMP`). Mutations altering axial symmetry or primary limb count destroy multiple vital organs at once.
-3. **Collinear Hox Clusters and 3D Chromatin Insulation:** Hox coordinate arrays are physically ordered along the chromosome inside insulated Topologically Associating Domains (TADs), subjecting structural rearrangements to intense purifying selection.
-4. **Deep Homology (Shubin, Tabin, and Carroll):** Distant phyla—insects, cephalopods, and vertebrates—deploy the exact same ancestral master switches (`Pax6` for eyes, `Distal-less` for appendages, `tinman/Nkx2-5` for hearts) to initiate organogenesis, plugging distinct downstream structural modules into a 550-million-year-old regulatory socket.
+### 1.2 Historiographical Roots: The Modern Synthesis Trade-Off
 
-### 3.2 Two-Stage Selection: Pre-Birth Quality Control vs. External Adaptation
+During the 1930s and 1940s, the architects of the Modern Synthesis—R. A. Fisher, J. B. S. Haldane, Sewall Wright, Theodosius Dobzhansky, Ernst Mayr, and George Gaylord Simpson—achieved a landmark unification of Darwinian selection with Mendelian genetics. To make that synthesis mathematically tractable before DNA structure, gene regulation, or embryonic signaling pathways were known, population geneticists adopted a deliberate methodological abstraction: they treated evolution as changes in allele frequencies inside abstract populations—an approach Ernst Mayr later memorably called *"beanbag genetics"*—while treating the genotype-to-phenotype developmental process as an opaque black box.
 
-This architectural lock-in splits natural selection into a **two-stage validation pipeline** that overturns the textbook image of random variants being tested blindly in the wild:
+That abstraction yielded lasting triumphs, including rigorous models of selection, genetic drift, migration, and mutation-selection balance. The historiographical error occurred downstream, when mid-century pedagogical summaries hardened a **convenient mathematical simplification** into a complete causal story:
 
-* **Stage 1 — Internal Developmental Quality Control (The Pre-Birth Gate):** Structural errors in core body plans are so catastrophically pleiotropic that internal purifying selection terminates them *in utero* or inside the egg in almost all cases. Evolution does not waste post-natal ecological energy deploying a broken chassis into the external world.
-* **Stage 2 — External Ecological Selection (The Final Arena):** Because Stage 1 guarantees that organisms surviving to birth arrive with a coherent, pre-validated body plan, the lineage’s higher strata of plasticity can dedicate their full capacity to adapting to the **final, outside selective pressure**.
+* **Externalist gradualism:** David Lack's *Darwin's Finches* (1947) recasted island beak geometry as direct, mutation-driven fitting to seed size, turning birds into passive emblems of external niche sculpting.
+* **Strict allopatry:** Mayr's *Systematics and the Origin of Species* (1942) treated physical geographic isolation as virtually mandatory for speciation, sidelining behavioral host shifts within shared habitats.
+* **Sweeping dismissals of non-coding DNA:** Following Susumu Ohno's (1972) analysis of gene duplication and genome expansion, late-twentieth-century gene-centric syntheses (e.g., Doolittle & Sapienza, 1980; Orgel & Crick, 1980) compressed diverse non-coding regions into popular shorthand as "selfish" or "junk" DNA.
 
-Just as a modern computer operating system locks down its kernel architecture so thousands of applications can run without crashing the hardware, freezing the ~35 *Baupläne* allowed evolution to channel variance safely upward into **Strata 6 and 7** across three orthogonal dimensions.
+Crucially, **contemporary evolutionary biology has moved well beyond these mid-century idealizations.** Modern theory explicitly incorporates standing genetic variation, polygenic adaptation, cis-regulatory evolution, hybrid introgression, developmental bias, and plasticity-led evolution. Yet general-audience books and introductory curricula still carry the older causal framing—treating organisms as loose bundles of independent traits sculpted from the outside by pre-existing ecological slots.
 
-### 3.3 The Three Axes of Organismal Plasticity (Stratum 6)
+### 1.3 Restoring the Complete Causal Partnership
 
-Built directly upon the non-coding chromatin operating system (Stratum 4) and protected by the Stage-1 pre-birth gate, multicellular animals execute categorical plasticity along three coordinated axes:
+Correcting that caricature does not discard stochastic mutation or downgrade natural selection to passive bookkeeping. **Selection is a genuine causal force**: it changes allele frequencies, eliminates deleterious variants, shifts trait distributions, and stabilizes adaptive lineages. What mid-century pedagogy leaves offstage is the *developmental mediator* standing between DNA sequence noise and adult survival:
 
-1. **Spatial Modularity (Continuous Allometric Dials):** Once limb and craniofacial axes are locked, downstream *cis*-regulatory enhancers operate like independent volume dials. In vertebrates, **Bone Morphogenetic Protein 4 (`BMP4`)** scales jaw and beak depth/width while **Calmodulin (`CaM`)** independently scales length—a developmental toolkit wired into cranial neural crest cells over 400 million years ago. Turning those existing dials transforms the identical pentadactyl tetrapod limb into a bat wing, whale flipper, horse leg, or human hand without risking embryonic collapse.
-2. **Temporal Stratification (Holometabolous Metamorphosis):** Complete-metamorphosis insects (beetles, butterflies, flies, wasps—accounting for over 60% of all animal species) decouple juvenile and adult ecologies inside a single genome. As studies of the red flour beetle (*Tribolium castaneum*) demonstrate, larval pulses of Juvenile Hormone and **`Kr-h1`** keep adult enhancers locked in silent heterochromatin until an ecdysone pulse activates the chromatin-remodeling factor **`E93`**, opening thousands of dormant adult enhancers while shutting down larval ones. One fault-tolerant genome thus runs two completely independent ecological body plans across time.
-3. **Neuro-Behavioral and Sensory Coupling (Neural Crest Integration):** In vertebrates, migrating **neural crest cells** simultaneously build the peripheral nervous system, adrenal stress glands, pigment cells, and craniofacial jaws/beaks. As Dmitry Belyaev’s domestication experiments and Wilkins, Wrangham, and Fitch’s neural-crest synthesis revealed, selecting on behavioral temperament or exploratory curiosity immediately co-modulates craniofacial morphology, pigmentation, and endocrine thresholds. Behavior and anatomy are wired to the same developmental switchboard.
+| Causal Component | Distinct Role in Evolution | What Happens If Left Out |
+| :--- | :--- | :--- |
+| **Stochastic DNA Mutation & Recombination** | Supplies raw sequence perturbations, duplications, and allelic reshuffling | Evolution freezes once standing variation runs dry. |
+| **Stratified Developmental & Regulatory Architecture** | Buffers noise, coordinates multi-tissue growth, and channels variation into structured phenotypic alternatives | Random molecular errors would overwhelmingly break integrated anatomy rather than yielding viable options. |
+| **Natural Selection (Internal & External)** | Causally filters viability, favors adapted phenotypes, and shifts allele frequencies across generations | Variation accumulates aimlessly without coherent directional stabilization or ecological fit. |
 
-### 3.4 Stratum 7: Somatic and Physiological Plasticity
+The central argument of this paper is therefore **sequential, not adversarial**: random molecular change initiates perturbations, retained regulatory architecture shapes which coordinated phenotypes can be built, and selection causally sorts and stabilizes which lineages persist. *Bridge to Chapter 2: before multicellular animals could ever build tunable wings, beaks, or metamorphic life cycles, early cellular life had to solve a far more basic problem—preventing inevitable copying errors from collapsing biochemistry itself.*
 
-At the top of the individual organism’s hierarchy, vertebrates and complex metazoans extend regulatory decoupling directly into adult somatic tissues—combining **endothermy and allostasis** (maintaining stable internal operating temperatures across extreme climates) with **adaptive immunity (`V(D)J` somatic recombination)**, which actively cuts, shuffles, and edits DNA segments inside somatic lymphocytes to track fast-evolving pathogens without waiting for germline mutations.
+---
 
+## Chapter 2: The Architecture of Reliability (Strata 1–5)
+
+Biological complexity rarely advances by scrapping an organism's entire genetic foundation and writing a fresh one. Across deep time, major transitions repeatedly **layered new regulatory mechanisms onto older, retained ones**—preserving core ancestral machinery such as the catalytic RNA center of the ribosome while adding higher layers of stability and control.
+
+Together with Chapter 3, this manuscript organizes seven of those causally linked layers inside a **heuristic organizational taxonomy** (detailed further in [`evidence/repeating_strata_of_plasticity.md`](./evidence/repeating_strata_of_plasticity.md)). This stack is **not** proposed as a rigid, universal ladder climbed uniformly by every lineage: bacteria flourish without chromatin-insulated body plans, and lineages routinely simplify, lose, or repurpose layers. Its analytical purpose is narrower—to trace how, in complex multicellular lineages, **Strata 1–5** gradually resolved physical, energetic, and informational bottlenecks that constrained early life, creating structured phenotypic plasticity as an architectural dividend.
+
+| Stratum | Era / Biological Grade | Core Mechanism | Bottleneck Addressed |
+| :--- | :--- | :--- | :--- |
+| **1. Informational Decoupling** | Archean (~3.8–3.5 Ga) | Archival double-stranded DNA, transient/regulatory RNA, and redundant ribosomal translation controls | Relieves Eigen's error threshold, where mutations directly break catalytic RNA folding. |
+| **2. Dynamic Cellular Architecture** | Pre-Eukaryotic (*Asgard* grade) | Genetic toolkit for dynamic lipid membranes, actin/tubulin cytoskeletons, and ESCRT remodeling | Replaces rigid cell walls that couple shape changes to osmotic failure. |
+| **3. Bioenergetic & Nuclear Compartmentalization** | Paleoproterozoic (~2.0–1.6 Ga) | Endosymbiotic organelles (mitochondria/plastids) and nuclear envelope separating transcription from translation | Expands metabolic supply and curbs transcriptional noise *(necessity actively debated; see §2.2)*. |
+| **4. Non-Coding Regulatory Architecture** | Eukaryotic Genomes | Cis-regulatory enhancers, shadow enhancers, introns (alternative splicing), and 3D chromatin domains (TADs) | Decouples when and where genes fire from changes inside protein-coding exons. |
+| **5. Epigenetic Buffering & Capacitance** | Chromatin & Chaperones | DNA methylation (`5mC`), histone marks, small RNAs (`tsRNAs`/siRNAs), and folding chaperones (*Hsp90*) | Bridges fast ecological stress and slow DNA change *(sharply taxon-bounded; see §2.4)*. |
+
+### 2.1 Stratum 1: Informational Decoupling — Escaping the Error Threshold
+
+In primitive self-replicating RNA systems, the same single-stranded molecule acted simultaneously as archival template and physical catalyst. Under high prebiotic error rates, mutations that perturbed sequence also disrupted catalytic folding—imposing Manfred Eigen's **error threshold**, beyond which longer genomes melt into non-functional variants faster than selection can preserve them.
+
+Life broke out of that ceiling by **separating roles across specialized molecules**: double-stranded DNA took over chemically stable archival storage, transient RNAs handled messaging and regulation, and redundant ribosomal translation controls absorbed codon-level noise. Synonymous substitutions and changes in expression timing could now accumulate without immediately crippling core enzymatic catalysis. Natural selection at this basal level did not look ahead toward complex ecosystems; it simply preserved error-mitigating configurations because unbuffered replicators collapsed.
+
+### 2.2 Strata 2–3: Pre-Eukaryotic Plasticity and the Bioenergetics Debate
+
+Standard summaries often describe the origin of eukaryotes as a chance collision in which one prokaryote engulfed another to gain mitochondria (Margulis, 1967). That shorthand omits a decisive prerequisite. A rigid, peptidoglycan-walled bacterium cannot readily deform its membrane to internalize and integrate a partner cell. Modern phylogenomics resolves this sequencing gap: **Asgard archaea**—the closest known archaeal relatives of eukaryotes—already carry genetic toolkits for actin- and tubulin-like cytoskeletal filaments and ESCRT membrane-remodeling complexes. **Stratum 2 (dynamic cellular plasticity)** therefore formed the structural pre-condition enabling intracellular trafficking, membrane flexibility, and endosymbiosis.
+
+Once acquired, **Stratum 3** established two coupled compartments: endosymbiotic mitochondria (and later plastids in plant lineages), supplying localized oxidative phosphorylation, and a **nuclear envelope** that physically separated transcription from translation—allowing pre-mRNA splicing and quality monitoring before proteins are built. While the transformative evolutionary impact of mitochondria is firmly established, scholars remain cautious about claiming a single absolute physical barrier: Lane and Martin (2010) proposed that mitochondrial ATP production per gene was *necessary* to break a prokaryotic ceiling on genome complexity, whereas population-genetic calculations by Lynch and Marinov (2015) argue that bioenergetic costs scale smoothly without enforcing a strict energetic wall. Treating Lane and Martin's thesis as a major, influential hypothesis alongside Lynch and Marinov's critique reflects the active state of research rather than closing a settled debate.
+
+### 2.3 Stratum 4: Non-Coding Regulatory Architecture vs. Neutral Drift
+
+No episode in late-twentieth-century biology illustrates the hazard of equating *untranslated* with *useless* more starkly than the history of "junk DNA"—and no correction demands greater nuance than avoiding the opposite extreme.
+
+* **The Historical Error and the False Binary:** In early molecular genetics, scholars understood the triplet code for protein-coding exons long before experimental tools could detect enhancer-promoter looping, alternative splicing codes, or three-dimensional chromatin folding. Labeling ~98.5% of the human genome "junk" swept genuine regulatory architecture out of view alongside repetitive debris. Yet swinging to the opposite claim—that 100% of every large genome is actively optimized regulatory machinery—fails just as clearly. Under Michael Lynch's **Mutational Hazard Hypothesis** (Lynch, 2007), eukaryotic lineages with small effective population sizes ($N\_e$) experience weaker purifying selection against mildly deleterious insertions, allowing genuinely neutral transposable-element remnants, pseudogenes, and repetitive sequences to accumulate—a reality underscored by T. Ryan Gregory's *Allium* ("Onion Test"), noting dramatic genome-size variation between closely related organisms of comparable complexity.
+* **Concrete Regulatory Evidence (Specific Mechanisms, Not Universal Quality Control):** Within that mixed genomic landscape, landmark perturbation experiments overturn the early assumption that deleting non-coding regions is routinely harmless:
+  * **Nóbrega et al. (2004)** deleted megabase-scale non-coding "gene deserts" in mice and observed viable, superficially normal animals inside climate-controlled, pathogen-free laboratory cages—a result initially celebrated as vindicating "junk DNA," but unable to detect conditional stress buffering.
+  * **Frankel et al. (2010)** deleted redundant "shadow enhancers" controlling *shavenbaby* in *Drosophila*. Larvae appeared normal at optimal $25^\circ\text{C}$, yet epidermal patterning collapsed under extreme temperatures—proving that seemingly redundant non-coding DNA buffers development against environmental fluctuation.
+  * **Lupiáñez et al. (2015)** deleted short non-coding insulator boundaries between **Topologically Associating Domains (TADs)** near the mouse *Epha4* locus without modifying a single protein-coding exon. Adjacent domains fused, enhancers mis-wired neighboring genes, and severe congenital limb malformations resulted.
+  * **Osterwalder et al. (2018)** found that deleting single conserved limb enhancers in mice produced normal skeletons, whereas deleting *pairs* of overlapping enhancers near *Gli3* or *Shox2*—or introducing a sensitized background—produced polydactyly and shortened limbs.
+  * **Hutchison et al. (2016)** stripped intergenic and poorly understood regulatory regions down to the minimal synthetic bacterial genome *JCVI-syn3.0*, producing erratic, misshapen cells until regulatory balance was restored.
+
+These experiments demonstrate that shadow enhancers, alternative splicing introns, and TAD boundaries are **specific, empirically validated regulatory and structural buffering mechanisms** operating across studied loci—not a universal quality-control system validating every base pair in a bloated genome. In parallel, major expansions of vertebrate and plant regulatory repertoires frequently coincided with **whole-genome duplication (WGD)**—including Susumu Ohno's ancestral vertebrate 2R rounds (expanding one ancestral *Hox* cluster to four), a subsequent teleost round, and repeated polyploidy bursts across angiosperms (including *Allium*)—allowing duplicate networks to sustain baseline viability while redundant copies diverged into novel regulatory roles.
+
+### 2.4 Stratum 5: Epigenetic Buffering, Taxon Boundaries, and *Hsp90* Capacitance
+
+Sitting between immediate physiological acclimation and slow DNA sequence divergence ($10^4\text{–}10^8$ generations for typical germline point substitutions) is a reversible layer of chromatin annotations (`5mC` DNA methylation, histone modifications, small RNAs such as `tsRNAs` and siRNAs) and protein-folding chaperones (***Hsp90***). Here, popular writing frequently overgeneralizes findings from plants and worms onto mammals—a mistake this taxonomy explicitly avoids:
+
+| Lineage / Model System | Primary Memory Mechanism | Reprogramming / Erasure Barrier | Typical Persistence |
+| :--- | :--- | :--- | :--- |
+| **Plants & Invertebrates** *(e.g., Arabidopsis, C. elegans, Daphnia)* | Small-RNA amplification loops (RdRP), heritable histone marks, and stress-associated methylation | Minimal germline erasure; plants lack an early sequestered germline, and *C. elegans* actively amplifies inherited small RNAs | **3 to 10+ generations** *(e.g., bacterial avoidance learning in C. elegans persists ~4 generations)* |
+| **Mammals** *(Mice, Humans)* | Sperm-borne small RNAs (`tsRNAs`) and rare demethylation-resistant loci (IAP elements, imprinted regions) | **Two global erasure waves:** zygotic demethylation after fertilization, followed by a second reset in primordial germ cells (PGCs) | **2 to 3 generations** before rapid decay; true transgenerational inheritance ($F\_3+$) is rare and tightly constrained |
+
+Because mammals undergo two global erasure waves restoring embryonic totipotency, biologists distinguish **intergenerational exposure** from true **transgenerational epigenetic inheritance (TEI)**. If a pregnant mammal ($F\_0$) experiences famine or stress, her fetus ($F\_1$) and the germline forming inside that fetus ($F\_2$) are *directly exposed*. Only phenotypes persisting into the unexposed **$F\_3$ generation** (or $F\_2$ via the paternal line) constitute true TEI. In evolutionary terms, pairing broad erasure with narrow, self-expiring leaks avoids fixing temporary crises permanently into long-lived vertebrate germlines while preserving a short-lived regulatory bridge.
+
+Similarly, **heat-shock protein 90 (*Hsp90*)** (Rutherford & Lindquist, 1998) buffers mildly unstable developmental proteins under benign conditions and releases **cryptic genetic variation** when titrated away by thermal or ecological stress. Yet that released variation comes with an essential caveat: **cryptic variants exposed by *Hsp90* depletion are frequently neutral or deleterious**, yielding coherent adaptive traits only when natural selection filters and stabilizes useful combinations.
+
+*Bridge to Chapter 3: with reliable genomes, dynamic cells, compartmentalized energetics, non-coding enhancers, and short-term chromatin buffering in place, multicellular animals faced a new architectural problem—how to construct complex three-dimensional bodies repeatedly without lethal mutations tearing vital organs apart before adulthood.*
+
+---
+
+## Chapter 3: Internal Developmental Filtering and Phenotypic Modularity (Strata 6–7)
+
+### 3.1 Why Early Animal Body Plans Remain Deeply Conserved
+
+Classic introductory books frame biological constraints primarily as negative limitations—things natural selection *cannot* achieve. Viewed through evolutionary developmental biology (Evo-Devo), deep conservation at the base of animal development serves a constructive structural role: it establishes a **reliable axial coordinate system** upon which later modular diversity can accumulate without collapsing vital physiology.
+
+Zoologists group extant complex animals into roughly **~35 phyla**. Crucially, that integer reflects a **taxonomic convention**, not an immutable physical constant—clade boundaries depend on systematists' definitions of rank. What remains empirically robust across more than 500 million years since the Cambrian Explosion is that core bilaterian axial patterning (anterior–posterior, dorsal–ventral, and major organ primordia) is extraordinarily conserved, while anatomical anomalies such as extra or missing primary limb pairs remain rare. Four interacting mechanisms account for that retention:
+
+1. **Recursive Gene Regulatory Network (GRN) Kernels (Davidson & Erwin, 2006):** Early embryonic transcription factors form mutually reinforcing feedback loops establishing axial identity and organ fields. Unlike peripheral output genes, perturbing a central node collapses the entire subcircuit.
+2. **Generative Entrenchment and Pleiotropy (Wimsatt, 1986):** Development proceeds sequentially. Early embryonic landmarks—the vertebrate neural tube, somites, and lateral plate mesoderm—serve as shared signaling scaffolds (`Shh`, `FGF`, `Wnt`, `BMP`) inducing heart, spinal cord, craniofacial, and limb formation simultaneously. Mutations disrupting primary axial coordinates therefore inflict catastrophic pleiotropy across multiple essential organs.
+3. **Collinear *Hox* Clusters and 3D Chromatin Insulation:** In bilaterians, *Hox* transcription-factor genes—which act as **spatial coordinate markers** ("build here" versus "do not build here") rather than detailed blueprints for fingers or wings (Carroll, 2005)—sit in ordered chromosomal arrays housed inside insulated TADs, subjecting disruptive inversions or deletions to intense purifying selection.
+4. **Deep Homology (Shubin, Tabin, & Carroll):** Distantly related animal phyla repeatedly redeploy homologous ancestral regulatory switches to initiate independently evolved structures—such as *Pax6* in eyes across insects, cephalopods, and vertebrates, *Distal-less* in appendage outgrowths, and *tinman/Nkx2-5* in bilaterian heart specification—preserving ancient regulatory sockets while swapping downstream developmental modules.
+
+### 3.2 Sequential Selection: Internal Viability Filtering Before External Competition
+
+Early developmental entrenchment reshapes how natural selection acts on animal lineages. Rather than collapsing all filtering into adult organisms racing across an external habitat, selection operates in **two sequential arenas**:
+
+$$
+\text{Internal Viability Selection (Pre-Birth Entrenchment)} \longrightarrow \text{External Ecological Selection (Adult Arena)}
+$$
+
+* **Internal Viability Selection (Pre-Birth):** Mutations that corrupt core axial coordinates, recursive GRN kernels, or shared organ-field scaffolds typically trigger embryonic arrest *in utero* or inside the egg. Structurally incoherent body plans are removed invisibly before postnatal energy is invested or ecological competition begins.
+* **External Ecological Selection (Adult Arena):** Twentieth-century field naturalists largely observed only organisms that passed internal viability filtering. Those survivors enter external ecosystems carrying functionally integrated body plans—allowing external natural selection to act causally on downstream **modular variation** without risking simultaneous multi-organ failure.
+
+This sequential structure also resolves a common conceptual puzzle in comparative anatomy: why hexapods maintain six legs, tetrapods four limbs, and arachnids eight, while myriapods vary dramatically in total segment count. Early axial entrenchment fixed limb-bearing tagmata in hexapods and tetrapods, channeling later variation into **allometric scaling** of shared modules (elongating the same tetrapod limb primordia into a horse's cannon bone, a bat's wing, or a mouse's paw), whereas serially homologous myriapods alter body length primarily through modular segment-count clocks.
+
+### 3.3 Strata 6–7: Three Axes of Developmental Modularity and Adult Plasticity
+
+Built directly on top of Strata 1–5, **Strata 6 and 7** convert reliable embryonic scaffolding into rapid, multi-dimensional phenotypic responsiveness:
+
+| Stratum | Core Biological Mechanism | Decoupling Achieved | Key Examples |
+| :--- | :--- | :--- | :--- |
+| **6. Developmental Coordinate Systems** *(Ediacaran–Cambrian)* | **Spatial:** GRN kernels, *Hox* coordinates, Deep Homology, allometric cis-regulatory dials (*BMP4*, *Calmodulin*). **Temporal:** holometabolous metamorphosis (*Kr-h1* $\to$ *E93*). **Neuro-Behavioral Coupling:** chemosensory families (`OR/GR`, `P450`) and migrating neural crest cells. | Decouples modular organ proportions, larval vs. adult ecologies, and exploratory behavior from core axial viability. | Tetrapod limb scaling; *Geospiza* beak depth/length; ~80% of insect species undergoing complete metamorphosis; craniofacial-behavioral coupling. |
+| **7. Somatic & Physiological Plasticity** *(Vertebrate Adults)* | Endothermy, allostatic physiological remodeling, and **vertebrate V(D)J somatic recombination** (targeted DNA rearrangement in immune cells). | Decouples thermal homeostasis and adaptive pathogen defense from slow germline mutation. | Mammals and birds occupying polar/high-altitude thermal zones; billions of distinct antibody receptors assembled within days. |
+
+Within **Stratum 6**, three distinct axes expand phenotypic reach across markedly faster timescales than *de novo* germline coding edits:
+
+* **Spatial Modularity:** Independent cis-regulatory enhancers tune growth rates and proportions within a conserved body plan—producing sharp ecological differentiation via quantitative dials such as **BMP4** (depth/width) and **Calmodulin** (length) in avian beaks, operating alongside ancestral standing haplotypes (*ALX1*, *HMGA2*).
+* **Temporal Modularity (Holometabolous Decoupling):** Roughly 80% of all described insect species belong to the Holometabola (beetles, flies, bees/wasps/ants, butterflies/moths). Driven by hormonal switches (juvenile hormone and ecdysone) and chromatin-remodeling regulators (*Krüppel-homolog 1* $\to$ *E93*), complete metamorphosis sequesters adult primordia inside **imaginal discs**—allowing a single genome to run two distinct ecological life stages (such as a leaf-mining caterpillar and a nectar-feeding butterfly) without adaptations in one stage wrecking the other.
+* **Neuro-Behavioral and Craniofacial Coupling (With Caveat):** Phytophagous insects pair hyper-plastic olfactory and gustatory receptor arrays (`OR/GR`) with modular Cytochrome `P450` detoxification enzymes, supporting immediate behavioral sampling of novel chemical environments. In vertebrates, **Wilkins, Wrangham, and Fitch (2014)** proposed that mild neural crest cell deficits explain mammalian "domestication syndrome" (linking lower stress reactivity via adrenal reduction to craniofacial shortening, floppy ears, and piebald coats—features that indirectly engage human caregiving responses akin to Konrad Lorenz's *Kindchenschema*). That neural crest hypothesis highlights an instructive example of pleiotropic coupling, though it must be presented explicitly as an **active, debated model** rather than settled consensus, given ongoing challenges over causal specificity and cross-species evidence.
+
+### 3.4 Scope Boundaries: What Lies Outside the Core Organismal Stack
+
+To keep Strata 1–7 strictly tied to nested biochemical and developmental descent inside a single organismal lineage, three closely related phenomena belong **outside** this core stack (see [`evidence/repeating_strata_of_plasticity.md`](./evidence/repeating_strata_of_plasticity.md)):
+
+* **Hologenomic Symbiosis:** Gut microbiomes (e.g., wood-digesting symbionts in termites, cellulose fermentation in ruminants, eucalyptus detoxification in koalas) expand metabolic capacity ecologically, yet represent **inter-species partnerships** rather than layers encoded solely by the host genome.
+* **Neural Learning and Cultural Inheritance:** Learned foraging habits and vocal dialects (such as song imprinting in *Geospiza* finches) act rapidly and feed back strongly on ecological partitioning and mating boundaries, but warrant dedicated behavioral/cultural treatment separate from embryonic development.
+* **Eusocial Superorganisms:** Analogies linking intracellular organelles to worker castes in honeybee or ant colonies illuminate abstract parallels in division of labor and homeostasis, yet **surface isomorphism is not causal continuity**, so eusociality is excluded from this organismal hierarchy.
+
+---
+*Once complex organisms carry stacked regulatory reliability (Chapter 2) and modular spatial, temporal, and physiological plasticity (Chapter 3), what happens when populations meet novel ecological opportunities—and when does plasticity lead speciation versus hold it back?*
 ---
 
 ## Chapter 4: Pioneering Niches Outward — Speciation and the Causal Inversion
