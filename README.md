@@ -34,7 +34,8 @@ Whether you are browsing for an accessible overview, testing specific textbook c
 * **[Refutation: *Evolution 101*'s "Evolutionary Fitness" and the Two-Halves Myth](./refutations/fitness_and_the_two_halves_myth.md)** — Restores natural selection's causal role while critiquing static beetle color tallying and the survival-vs.-mating split, featuring coupled ecological-reproductive traits (*Heliconius*, *Timema*), selection-rate math, and the inverted beetle plasticity diagram.
 
 ### 3. Deep-Time Evidence (`evidence/`)
-* [**Layered Complexity and Evolutionary Retention**](./evidence/repeating_strata_of_plasticity.md) — A causal walk up seven evolutionary strata—from prebiotic RNA, ribosomal peptide synthesis, and archival DNA to endosymbiosis, superorganisms, epigenetic memory, and two-stage *Baupläne* selection.
+* **[The Repeating Strata of Plasticity in Nature](./evidence/repeating_strata_of_plasticity.md)** — Heuristic seven-stratum taxonomy aligned with Chapters 2–3, tracing molecular decoupling, non-coding regulatory architecture balanced against neutral drift, taxon-bounded epigenetic memory, *Hsp90* capacitance, Deep Homology, and sequential viability-to-ecological selection.
+* **[Developmental Architecture as an Operator in Plasticity-Led Evolution](./evidence/architectural_propensity_in_ple.md)** — Formalizes $P = \mathcal{D}[f(G, E)]$, *Architectural Accommodation Propensity* ($\mathcal{A}_D$), and four falsification criteria ([Simulation Rationale](./simulations/operator_d_knockout.md) · [Python Code](./simulations/operator_d_knockout.py)).
  
 ### 4. Full Manuscript & Planning Roadmap
 * [**Beyond Beanbag Gradualism — Draft Manuscript**](./beyond_beanbag_gradualism_draft_manuscript.md) — The complete six-section paper tracing how the Modern Synthesis bracketed out embryology and how restoring developmental architecture resolves speciation.
