@@ -99,23 +99,27 @@ The central argument of this paper is therefore **sequential, not adversarial**:
 
 ## Chapter 2: The Architecture of Reliability (Strata 1–5)
 
-Biological complexity rarely advances by scrapping an organism's entire genetic foundation and writing a fresh one. Across deep time, major transitions repeatedly **layered new regulatory mechanisms onto older, retained ones**—preserving core ancestral machinery such as the catalytic RNA center of the ribosome while adding higher layers of stability and control.
+Biological complexity rarely advances by scrapping an organism's entire genetic foundation and building a fresh one. Across deep time, major branching transitions repeatedly **retained a reliable foundation and layered a new decoupling mechanism on top of it**—preserving ancient core machinery such as the catalytic RNA center of the ribosome while adding higher levels of control and flexibility.
 
-Together with Chapter 3, this manuscript organizes seven of those causally linked layers inside a **heuristic organizational taxonomy** (detailed further in [`evidence/repeating_strata_of_plasticity.md`](./evidence/repeating_strata_of_plasticity.md)). This stack is **not** proposed as a rigid, universal ladder climbed uniformly by every lineage: bacteria flourish without chromatin-insulated body plans, and lineages routinely simplify, lose, or repurpose layers. Its analytical purpose is narrower—to trace how, in complex multicellular lineages, **Strata 1–5** gradually resolved physical, energetic, and informational bottlenecks that constrained early life, creating structured phenotypic plasticity as an architectural dividend.
+Mapped onto the **nested branches of the tree of life** introduced above, **Strata 1–5** trace the first five layers of this heuristic organizational taxonomy (detailed further in [`evidence/repeating_strata_of_plasticity.md`](./evidence/repeating_strata_of_plasticity.md)), spanning the shared root of cellular life, pre-eukaryotic (*Asgard*-grade) cells, and the eukaryotic branch. This stack is **not** a rigid, universal ladder climbed uniformly by every lineage: bacteria and archaea flourish without chromatin-insulated body plans, and lineages routinely simplify, lose, or repurpose layers. Its purpose is to document the repeating decoupling motif across early branching history—where each layer resolved an immediate physical, energetic, or informational bottleneck, leaving structured plasticity as a reusable architectural platform.
 
-| Stratum | Era / Biological Grade | Core Mechanism | Bottleneck Addressed |
+| Stratum & Nested Branch | Era / Biological Grade | Core Mechanism | Bottleneck Addressed & Decoupling |
 | :--- | :--- | :--- | :--- |
-| **1. Informational Decoupling** | Archean (~3.8–3.5 Ga) | Archival double-stranded DNA, transient/regulatory RNA, and redundant ribosomal translation controls | Relieves Eigen's error threshold, where mutations directly break catalytic RNA folding. |
-| **2. Dynamic Cellular Architecture** | Pre-Eukaryotic (*Asgard* grade) | Genetic toolkit for dynamic lipid membranes, actin/tubulin cytoskeletons, and ESCRT remodeling | Replaces rigid cell walls that couple shape changes to osmotic failure. |
-| **3. Bioenergetic & Nuclear Compartmentalization** | Paleoproterozoic (~2.0–1.6 Ga) | Endosymbiotic organelles (mitochondria/plastids) and nuclear envelope separating transcription from translation | Expands metabolic supply and curbs transcriptional noise *(necessity actively debated; see §2.2)*. |
-| **4. Non-Coding Regulatory Architecture** | Eukaryotic Genomes | Cis-regulatory enhancers, shadow enhancers, introns (alternative splicing), and 3D chromatin domains (TADs) | Decouples when and where genes fire from changes inside protein-coding exons. |
-| **5. Epigenetic Buffering & Capacitance** | Chromatin & Chaperones | DNA methylation (`5mC`), histone marks, small RNAs (`tsRNAs`/siRNAs), and folding chaperones (*Hsp90*) | Bridges fast ecological stress and slow DNA change *(sharply taxon-bounded; see §2.4)*. |
+| **1. Informational Decoupling** *(Root of Cellular Life — All Domains)* | Archean (~3.8–3.5 Ga) | **Catalytic RNA $\to$ ribosomal peptides $\to$ archival double-stranded DNA**, plus redundant translation controls | Separates physical catalysis, transient messaging, and durable storage so sequence errors do not collapse core chemistry. |
+| **2. Dynamic Cellular Architecture** *(Pre-Eukaryotic Branch)* | *Asgard* Grade | Genetic toolkit for dynamic lipid membranes, actin/tubulin cytoskeletons, and ESCRT remodeling | Replaces rigid cell walls that couple shape changes to osmotic failure. |
+| **3. Bioenergetic & Nuclear Compartmentalization** *(Eukaryotic Branch)* | Paleoproterozoic (~2.0–1.6 Ga) | Endosymbiotic organelles (mitochondria/plastids) and nuclear envelope separating transcription from translation | Expands metabolic supply and curbs transcriptional noise *(necessity actively debated; see §2.2)*. |
+| **4. Non-Coding Regulatory Architecture** *(Eukaryotic Branch)* | Eukaryotic Genomes | Cis-regulatory enhancers, shadow enhancers, introns (alternative splicing), and 3D chromatin domains (TADs) | Decouples when and where genes fire from changes inside protein-coding exons. |
+| **5. Epigenetic Buffering & Capacitance** *(Eukaryotic Branch)* | Chromatin & Chaperones | DNA methylation (`5mC`), histone marks, small RNAs (`tsRNAs`/siRNAs), and folding chaperones (*Hsp90*) | Bridges fast ecological stress and slow DNA change *(sharply taxon-bounded; see §2.4)*. |
 
-### 2.1 Stratum 1: Informational Decoupling — Escaping the Error Threshold
+### 2.1 Stratum 1: Informational Decoupling — RNA, Ribosomes, and Archival DNA
 
-In primitive self-replicating RNA systems, the same single-stranded molecule acted simultaneously as archival template and physical catalyst. Under high prebiotic error rates, mutations that perturbed sequence also disrupted catalytic folding—imposing Manfred Eigen's **error threshold**, beyond which longer genomes melt into non-functional variants faster than selection can preserve them.
+At the very root of all living domains sits the clearest chemical example of the repeating decoupling motif. Rather than inventing a finished genetic system in one leap, early life sequentially separated three jobs that initially collided inside a single molecule:
 
-Life broke out of that ceiling by **separating roles across specialized molecules**: double-stranded DNA took over chemically stable archival storage, transient RNAs handled messaging and regulation, and redundant ribosomal translation controls absorbed codon-level noise. Synonymous substitutions and changes in expression timing could now accumulate without immediately crippling core enzymatic catalysis. Natural selection at this basal level did not look ahead toward complex ecosystems; it simply preserved error-mitigating configurations because unbuffered replicators collapsed.
+1. **Catalytic RNA:** In primitive self-replicating RNA systems, the same single-stranded chain acted simultaneously as template and enzyme. Under high prebiotic error rates, changes that altered sequence also disrupted folding—imposing Manfred Eigen's **error threshold**, beyond which longer genomes break down faster than selection can preserve them.
+2. **Ribosomal Peptide Synthesis:** Keeping the catalytic RNA core inside the ribosome, early cells decoupled physical work from nucleic-acid sequence by translating RNA messages into folded **polypeptides (proteins)**. Proteins provided far richer chemical and structural versatility while leaving nucleic acids free to carry instructions.
+3. **Archival Double-Stranded DNA:** Layered atop catalytic RNA and the ribosome, double-stranded **DNA** took over long-term genetic storage—pairing a mirror-copy template for strand repair with thymine in place of uracil so repair enzymes can flag spontaneous cytosine-to-uracil damage—while leaving transient RNAs to handle messaging and regulation.
+
+With storage, messaging, and catalysis decoupled, synonymous codon changes and shifts in expression timing could accumulate without immediately disabling core enzymatic machinery. Natural selection at this basal branch did not look ahead toward complex ecosystems; it simply preserved layered, error-tolerant configurations because unbuffered replicators collapsed—establishing a molecular foundation still retained in every cell on Earth.
 
 ### 2.2 Strata 2–3: Pre-Eukaryotic Plasticity and the Bioenergetics Debate
 
@@ -155,6 +159,8 @@ Similarly, **heat-shock protein 90 (*Hsp90*)** (Rutherford & Lindquist, 1998) bu
 ---
 
 ## Chapter 3: Internal Developmental Filtering and Phenotypic Modularity (Strata 6–7)
+
+Moving further outward on the nested tree of life—from single eukaryotic cells into the **metazoan and bilaterian branches** (**Stratum 6 base**) and derived clades such as **Holometabola and Vertebrata** (**Stratum 6 derived and Stratum 7**)—the same decoupling motif reappears at the scale of whole bodies, life cycles, and adult physiology.
 
 ### 3.1 Why Early Animal Body Plans Remain Deeply Conserved
 
