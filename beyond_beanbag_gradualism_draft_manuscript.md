@@ -94,7 +94,9 @@ Correcting that caricature does not discard stochastic mutation or downgrade nat
 The central argument of this paper is therefore **sequential, not adversarial**: random molecular change initiates perturbations, retained regulatory architecture shapes which coordinated phenotypes can be built, and selection causally sorts and stabilizes which lineages persist. *Bridge to Chapter 2: before multicellular animals could ever build tunable wings, beaks, or metamorphic life cycles, early cellular life had to solve a far more basic problem—preventing inevitable copying errors from collapsing biochemistry itself.*
 
 ---
-*To see where that reusable depth comes from, we start at the root of the tree of life—where early cellular lineages repeatedly solved immediate survival bottlenecks by retaining reliable foundations and stacking decoupling layers on top of them (**Strata 1–5**).*
+
+To see where that reusable depth comes from, we start at the root of the tree of life—where early cellular lineages repeatedly solved immediate survival bottlenecks by retaining reliable foundations and stacking decoupling layers on top of them (**Strata 1–5**).
+
 ---
 
 ## Chapter 2: The Architecture of Reliability (Strata 1–5)
@@ -154,7 +156,9 @@ Because mammals undergo two global erasure waves restoring embryonic totipotency
 
 Similarly, **heat-shock protein 90 (*Hsp90*)** (Rutherford & Lindquist, 1998) buffers mildly unstable developmental proteins under benign conditions and releases **cryptic genetic variation** when titrated away by thermal or ecological stress. Yet that released variation comes with an essential caveat: **cryptic variants exposed by *Hsp90* depletion are frequently neutral or deleterious**, yielding coherent adaptive traits only when natural selection filters and stabilizes useful combinations.
 
-*Bridge to Chapter 3: with reliable genomes, dynamic cells, compartmentalized energetics, non-coding enhancers, and short-term chromatin buffering in place, multicellular animals faced a new architectural problem—how to construct complex three-dimensional bodies repeatedly without lethal mutations tearing vital organs apart before adulthood.*
+---
+
+With reliable genomes, dynamic cells, compartmentalized energetics, non-coding enhancers, and short-term chromatin buffering in place, multicellular animals faced a new architectural problem—how to construct complex three-dimensional bodies repeatedly without lethal mutations tearing vital organs apart before adulthood.*
 
 ---
 
@@ -210,7 +214,9 @@ To keep Strata 1–7 strictly tied to nested biochemical and developmental desce
 * **Eusocial Superorganisms:** Analogies linking intracellular organelles to worker castes in honeybee or ant colonies illuminate abstract parallels in division of labor and homeostasis, yet **surface isomorphism is not causal continuity**, so eusociality is excluded from this organismal hierarchy.
 
 ---
-*Once complex organisms carry stacked regulatory reliability (Chapter 2) and modular spatial, temporal, and physiological plasticity (Chapter 3), what happens when populations meet novel ecological opportunities—and when does plasticity lead speciation versus hold it back?*
+
+Once complex organisms carry stacked regulatory reliability (Chapter 2) and modular spatial, temporal, and physiological plasticity (Chapter 3), what happens when populations meet novel ecological opportunities—and when does plasticity lead speciation versus hold it back?
+
 ---
 
 ## Chapter 4: Pioneering Niches Outward — Conditional Plasticity, Pre-Built Toolkits, and Boundary Conditions
