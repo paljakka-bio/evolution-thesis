@@ -59,8 +59,8 @@ Depending on your background and how deep you want to go, explore the work throu
 * **[Darwin’s Finches and the "Niche-Sculpted Beak" Myth](./refutations/finches_beaks.md)** — How ancestral craniofacial dials (*BMP4*, *Calmodulin*) and behavioral flexibility drove rapid radiation without waiting on *de novo* mutations.
 * **[*Evolution 101*'s "Evolutionary Fitness" and the Two-Halves Myth](./refutations/fitness_and_the_two_halves_myth.md)** — Critiques the beetle offspring-tally model and the artificial split between survival and sexual selection.
 * **[Antibiotic Resistance and the "Mutation-Filter" Myth](./refutations/antibiotic_resistance_myth.md)** — Separates heritable genetic resistance, phenotypic tolerance, persistence, and stress-induced mutagenesis/recombination, pairing ancient permafrost resistomes and SOS-regulated integrons with an accurate reading of laboratory stepwise-mutation experiments.
-* **[Why Non-Coding DNA Cannot Be Passive Mutational Debris](./refutations/junk_dna_accumulation_reductio.md)** — How 3D chromatin folding and regulatory buffering falsify the mid-century "junk DNA" assumption.
-
+* **["Junk DNA" and the Passive Accumulation Myth](./refutations/junk_dna_accumulation_reductio.md)** — Replaces the false "100% rubbish vs. 100% functional" binary with a three-part taxonomy separating active regulatory architecture, architecture-dependent buffers, and neutral drift under Lynch's Mutational Hazard Hypothesis, illustrated by the *Allium* "Onion Test" and 2004–2021 deletion experiments.
+  
 ### Deep-Time Evidence & Architecture
 * **[Layered Complexity and Evolutionary Retention](./evidence/repeating_strata_of_plasticity.md)** — A walk up the evolutionary ladder from RNA/DNA decoupling and cellular compartmentalization to superorganisms, epigenetic memory, and two-stage *Baupläne* quality control.
 ### Supporting Evidence & Models
