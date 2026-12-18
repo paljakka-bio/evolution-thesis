@@ -141,15 +141,15 @@ Explicitly situate the project within the canonical Plasticity-Led Evolution lit
 ## 7. Repository Synchronization and Execution Checklist
 
 - [x] **Step 0 — Master Planning Document:** Update `history_of_biology_paper_planning_document.md` with HPS repositioning, validation matrix, Track 2 operator equation $P = \mathcal{D}[f(G, E)]$, standardized symbol $\mathcal{A}_D$, and `simulations/` links.
-- [ ] **Step 1 — Standalone Refutations Remediation:**
+- [x] **Step 1 — Standalone Refutations Remediation:**
   - [x] Revise `refutations/darwins_finches_myth.md` *(draft complete — scope Durrett–Schmidt strictly to Lack 1947; integrate ALX1/HMGA2 standing haplotypes and introgression; verify commit)*.
-  - [ ] Revise `refutations/junk_dna_accumulation_reductio.md` *(balance cis-regulatory architecture against neutral repetitive sequence drift and Lynch's Mutational Hazard Hypothesis)*.
-  - [ ] Revise `refutations/antibiotic_resistance_myth.md` *(separate genetic resistance, tolerance, persisters, HGT, and stress-induced mutagenesis)*.
-  - [ ] Revise `refutations/fitness_and_the_two_halves_myth.md` *(restore natural selection's causal role in shifting population distributions)*.
-- [ ] **Step 2 — Supporting Evidence Remediation:**
-  - [ ] Revise `evidence/repeating_strata_of_plasticity.md` *(reframe strata as a heuristic taxonomy, align numbering with Chapters 2–3, replace software metaphors with biological terms, and add taxon caveats for epigenetic inheritance)*.
-- [ ] **Step 3 — Main Manuscript Revision:**
-  - [ ] Rewrite `beyond_beanbag_gradualism_draft_manuscript.md` across Chapters 1–6 following the HPS framing, remediation matrix, and Chapter 6 Track 2 off-ramp.
+  - [x] Revise `refutations/junk_dna_accumulation_reductio.md` *(balance cis-regulatory architecture against neutral repetitive sequence drift and Lynch's Mutational Hazard Hypothesis)*.
+  - [x] Revise `refutations/antibiotic_resistance_myth.md` *(separate genetic resistance, tolerance, persisters, HGT, and stress-induced mutagenesis)*.
+  - [x] Revise `refutations/fitness_and_the_two_halves_myth.md` *(restore natural selection's causal role in shifting population distributions)*.
+- [x] **Step 2 — Supporting Evidence Remediation:**
+  - [x] Revise `evidence/repeating_strata_of_plasticity.md` *(reframe strata as a heuristic taxonomy, align numbering with Chapters 2–3, replace software metaphors with biological terms, and add taxon caveats for epigenetic inheritance)*.
+- [x] **Step 3 — Main Manuscript Revision:**
+  - [x] Rewrite `beyond_beanbag_gradualism_draft_manuscript.md` across Chapters 1–6 following the HPS framing, remediation matrix, and Chapter 6 Track 2 off-ramp.
 - [x] **Step 4 — Track 2 PLE Extension Note and Simulation:**
   - [x] Draft `evidence/architectural_propensity_in_ple.md` *(updated with three-formulation intro, $P = \mathcal{D}[f(G, E)]$, $\mathcal{A}_D$, six-test suite, and model discrimination matrix; verify commit)*.
   - [x] Draft `simulations/operator_d_knockout.md` and `simulations/operator_d_knockout.py` *(separated rationale and executable benchmark; verify commit)*.
