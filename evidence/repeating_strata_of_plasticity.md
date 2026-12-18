@@ -1,81 +1,108 @@
 ---
-title: Supporting Evidence — Layered Complexity and Evolutionary Retention
+title: Supporting Evidence — The Repeating Strata of Plasticity in Nature
 ---
 
-[← Back to Home](../index.md) · [Full Manuscript](../beyond_beanbag_gradualism_draft_manuscript.md)
+[← Back to Home](../index.md) · [Full Manuscript](../beyond_beanbag_gradualism_draft_manuscript.md) · [Operator Extension (`P = D[f(G, E)]`)](./architectural_propensity_in_ple.md)
 
-# Supporting Evidence: Layered Complexity and Evolutionary Retention
+# Supporting Evidence: The Repeating Strata of Plasticity in Nature
 
-Biological complexity is not built by rewriting an organism's code from scratch or hoarding more protein-coding genes. It is built by **stacking faster, higher-level regulatory layers onto older ones while fiercely preserving the reliability of every layer underneath**.
+Biological complexity rarely advances by replacing an organism's entire genetic foundation from scratch. Across deep time, major transitions frequently **stack new regulatory layers onto older, retained ones** while preserving the stability of the core mechanisms underneath—from the ancestral RNA catalytic core of the ribosome to conserved embryonic patterning networks.
 
-Evolution rarely discards a working foundation. From the ancient RNA catalytic core of the ribosome to the roughly 35 animal body plans locked in over half a billion years ago, life retains its foundational machinery intact and channels new variance upward into modular, fault-tolerant layers of control.
-
----
-
-## 1. The Invariant Four-Step Motif
-
-Across every major evolutionary transition, new layers of adaptability follow the exact same causal sequence:
-
-1. **Decouple control from rigid hardware** — shifting physical or behavioral states without waiting for slow DNA sequence mutations.
-2. **Buffer stochastic error and environmental shock** — preventing inevitable molecular noise or temporary stress from causing system collapse.
-3. **Pioneer and define ecological niches outward** — entering new thermal, dietary, or structural environments within a single lifetime.
-4. **Stabilize via genetic accommodation** — tuning and locking in successful plastic responses across subsequent generations.
+This note organizes seven of those causally linked layers inside a **heuristic organizational taxonomy**. It is **not** proposed as a rigid, universal historical ladder that every lineage climbs uniformly: prokaryotes thrive without chromatin-insulated body plans, and lineages routinely simplify, lose, or repurpose layers. Its purpose is narrower—to trace how, in complex multicellular lineages, each layer helped resolve a physical or informational bottleneck left by the layer beneath it, generating structured phenotypic plasticity as a structural dividend while leaving natural selection to causally filter and stabilize which variants persist.
 
 ---
 
-## 2. The Seven Causally Linked Strata of Evolvability
+## 1. The Seven Heuristic Strata (Aligned with Chapters 2–3)
 
-Each stratum in deep evolutionary time is physically and biochemically built atop the layer beneath it—solving a specific structural or informational bottleneck left by the previous tier:
+For a layer to sit inside this stack, it must be physically and biochemically built upon the layer below it within the same organismal lineage. **Strata 1–5** align with Chapter 2 of the main manuscript (*The Architecture of Reliability*), and **Strata 6–7** align with Chapter 3 (*Internal Developmental Filtering and Phenotypic Modularity*):
 
-| Stratum and Era | Physical / Biochemical Architecture | What Bottleneck It Solves | How It Enables the Next Layer |
+| Stratum & Manuscript Alignment | Core Biological Mechanism | Bottleneck Addressed | Downstream Plasticity Enabled |
 | :--- | :--- | :--- | :--- |
-| **1A. Catalytic RNA Stage**<br>*(Prebiotic / Early Archean)* | Self-replicating **ribozymes** acting as both template and catalyst *(preceded by prebiotic mineral templating and lipid vesicles)*. | Establishes template heredity from chemistry, but hits a hard ceiling: RNA's reactive 2'-OH group hydrolyzes in water, and high copying error caps genome length near ~100 bases (Eigen's threshold). | Still runs core cellular chemistry today (self-splicing introns, RNase P, and the spliceosome). |
-| **1B. Ribonucleoprotein (RNP) Stage**<br>*(Archean)* | RNA evolves templated peptide synthesis (**the ribosome**), outsourcing catalysis to 20-amino-acid **folded proteins**. | Breaks RNA's chemical limits—folded proteins form stable 3D enzymes, filaments, and channels. | X-ray crystallography proves the ribosome's catalytic heart is still pure ribosomal RNA (**rRNA**); proteins are outer scaffolding. |
-| **1C. Archival DNA Stage**<br>*(Archean, ~3.8–3.5 Ga)* | Enzymes (**RNR**) strip oxygen from RNA letters to build double-stranded **DNA**, converting Uracil into the **Thymine (T)** error-detection checksum. | Protects the master archive from chemical decay and spontaneous C$\rightarrow$U deamination so genomes can expand safely. | Every cell still builds DNA letters from RNA letters and cannot initiate DNA replication without an **RNA primer**. |
-| **2. Dynamic Cellular Architecture**<br>*(Pre-Eukaryotic / Asgard Grade)* | Genetic toolkit for **dynamic lipid membranes, actin/tubulin cytoskeletons, and ESCRT remodeling**. | Replaces rigid cell walls that tie structural change directly to osmotic collapse. | Gives cells mechanical flexibility to traffic internal cargo and engulf or integrate other cells. |
-| **3. Bioenergetic and Nuclear Compartmentalization**<br>*(Paleoproterozoic, ~2.0–1.6 Ga)* | **Endosymbiotic organelles** (mitochondria/plastids) plus the **nuclear envelope** separating transcription from translation. | Breaks the prokaryotic ATP energy ceiling and prevents unregulated transcriptional noise. | Supplies the energy surplus and nuclear space required to fold and regulate large genomes. |
-| **4. Non-Coding Regulatory Operating System**<br>*(Eukaryotic Genome Architecture)* | **Cis-regulatory enhancers, shadow enhancers, introns (alternative splicing), and 3D chromatin insulators (TADs)**. | Decouples gene expression timing, location, and isoform output from protein-coding sequence edits. | Turns a finite set of ~20,000 structural proteins into a programmable, fault-tolerant regulatory network. |
-| **5. Time-Bounded Epigenetic Memory**<br>*(Chromatin and Germline Gating)* | **DNA methylation (5mC), histone tags, and gametic small RNAs (tsRNAs)** bounded by **two-wave embryonic erasure**. | Bridges immediate environmental stress and slow DNA change without permanently overfitting to transient crises. | Uses Stratum 4's chromatin scaffold as a reversible "volatile cache" across 2–3 generations. |
-| **6. Supra-Cellular Developmental Coordinate Systems**<br>*(Ediacaran–Cambrian, ~1.0 Ga – 541 Ma)* | Built directly on Stratum 4 across three axes:<br>• **Spatial:** Locked *Baupläne* (recursive GRN kernels, collinear **Hox** clusters, and the **Two-Stage Pre-Birth Selection Gate**) plus continuous allometric dials (*BMP4*, *Calmodulin*, *ALX1*, *HMGA2*).<br>• **Temporal:** **Holometabolous metamorphosis** (*Kr-h1* $\rightarrow$ *E93* chromatin switching and imaginal discs).<br>• **Neuro-Behavioral:** **Neural crest migration** and chemosensory/detoxification arrays (*OR/GR*, *P450*). | Prevents catastrophic embryonic pleiotropy while letting a single genome scale anatomy, run separate larval/adult ecologies, and link behavior to morphology. | Produces a pre-validated, fault-tolerant multicellular body ready to pioneer external niches. |
-| **7. Somatic and Physiological Plasticity**<br>*(Vertebrate Homeostasis and Immunity)* | **Endothermy / allostasis** and **vertebrate V(D)J somatic recombination** (active DNA shuffling inside somatic immune cells). | Decouples thermal survival and pathogen defense from slow germline mutation rates. | Extends DNA-rearrangement and regulatory control into adult tissues for real-time physiological adaptation. |
+| **1. Informational Decoupling** *(Ch. 2 — Archean, ~3.8–3.5 Ga)* | Archival double-stranded **DNA**, transient/regulatory **RNA**, and redundant **ribosomal translation controls** | Reduces Eigen's error threshold, where mutations directly break catalytic RNA folding | Synonymous codons and expression timing allow sequence variation to accumulate without immediately disabling core catalysis. |
+| **2. Dynamic Cellular Architecture** *(Ch. 2 — Pre-Eukaryotic / Asgard Grade)* | Genetic toolkit for **dynamic lipid membranes, actin/tubulin cytoskeletons, and ESCRT remodeling** | Replaces rigid cell walls that couple structural change to osmotic collapse | Enables internal cargo trafficking, cell-shape remodeling, and phagocytosis/symbiosis. |
+| **3. Bioenergetic & Nuclear Compartmentalization** *(Ch. 2 — Paleoproterozoic, ~2.0–1.6 Ga)* | **Endosymbiotic organelles** (mitochondria/plastids) and **nuclear envelope** separating transcription from translation | Relieves metabolic and transcriptional-noise limits *(bioenergetic necessity actively debated; see §2.1)* | Supports expanded genome maintenance, pre-mRNA processing, and multi-layered signaling. |
+| **4. Non-Coding Regulatory Architecture** *(Ch. 2 — Eukaryotic Genomes)* | **Cis-regulatory enhancers, shadow enhancers, introns (alternative splicing), and 3D chromatin domains (TADs)** | Decouples when and where genes fire from changes to protein-coding exons | Allows a finite protein toolkit to generate diverse cell types and buffered tissue-specific expression. |
+| **5. Epigenetic Buffering & Capacitance** *(Ch. 2 — Chromatin & Chaperones)* | **DNA methylation (`5mC`), histone marks, small RNAs (`tsRNAs`/siRNAs)**, and folding chaperones (***Hsp90***) | Bridges fast environmental perturbation and slow DNA sequence change *(sharply taxon-bounded; see §2.3)* | Provides reversible short-term regulatory memory and buffers cryptic variation until stress triggers release. |
+| **6. Developmental Coordinate Systems** *(Ch. 3 — Ediacaran–Cambrian)* | **Spatial:** GRN kernels, collinear ***Hox*** clusters, Deep Homology, allometric dials (*BMP4*, *Calmodulin*). **Temporal:** holometabolous metamorphosis (*Kr-h1* $\to$ *E93*). **Neuro-Behavioral:** neural crest migration | Limits lethal pleiotropy during embryonic patterning | Supports internal viability selection prior to birth, freeing downstream modular traits to scale across niches. |
+| **7. Somatic & Physiological Plasticity** *(Ch. 3 — Vertebrate Adults)* | **Endothermy/allostasis** and **vertebrate V(D)J somatic recombination** (targeted DNA rearrangement in immune cells) | Decouples thermal homeostasis and adaptive pathogen defense from slow germline mutation | Generates real-time physiological acclimation and billions of immune receptors within days. |
 
-> **Boundary Note on Strict Causality:** Inter-species partnerships such as **hologenomic gut microbiomes** (in ruminants, termites, and koalas) and supra-organismal parallels such as **eusocial insect colonies** reinforce the same organizational pattern, but they sit outside Strata 1–7 because they are ecological or colonial assemblies rather than physical layers built within a single organism's developmental hierarchy.
+*(Typical timescale gradient: germline point mutations act across roughly $10^4\text{–}10^8$ generations; embryonic regulatory switches such as *BMP4* and *Calmodulin* can shift trait distributions in $1\text{–}2$ generations; somatic physiological and immune responses reorganize within hours to days.)*
 
 ---
 
-## 3. Constraint as Reliability: Why Tight Guardrails Enable High Plasticity
+## 2. Key Mechanisms, Retention, and Boundary Caveats
 
-Twentieth-century textbooks treated biological constraints purely as negative roadblocks—things natural selection *cannot* overcome. In complex adaptive systems, **tight constraint at the base is the signature of functional calibration**: an unconstrained regulatory channel quickly degrades into noise, overfitting, and system collapse.
+### 2.1 Strata 1–3: Pre-Conditions for Endosymbiosis and the Energetics Debate
+* **Historiographical Note on Margulis (1967):** Endosymbiosis is often summarized as a lucky collision, yet a rigid, wall-bound prokaryote cannot readily engulf and integrate an endosymbiont. As revealed by modern **Asgard archaea** carrying actin/tubulin homologs and ESCRT membrane-remodeling complexes, mitochondrial endosymbiosis presupposed Stratum 2 dynamic cellular plasticity.
+* **Bioenergetic Thresholds — Consensus vs. Debate:** The transformative role of mitochondria is firmly established. Lane and Martin (2010) proposed that mitochondrial ATP production per gene was *necessary* to break the prokaryotic ceiling on eukaryotic genome complexity; however, that necessity claim remains actively debated, with population-genetic analyses such as Lynch and Marinov (2015) arguing that bioenergetic costs scale across organisms without enforcing a single hard threshold.
 
-### A. Time-Bounded Epigenetic Memory (Volatile Cache vs. Archival Storage)
+### 2.2 Stratum 4: Specific Regulatory Mechanisms, Neutral Drift, and Whole-Genome Duplication
+* **Balanced View of Non-Coding DNA:** Redundant shadow enhancers (Frankel et al., 2010) and Topologically Associating Domain (TAD) boundaries (Lupiáñez et al., 2015) provide concrete examples of sequence-dependent and structural buffering in studied animal loci. They represent **specific regulatory mechanisms**, not a universal quality-control system operating across every base pair: eukaryotic non-coding DNA simultaneously houses **genuinely neutral repetitive and transposable-element drift**, especially in low-$N\_e$ lineages (Lynch, 2007; see [`refutations/junk_dna_accumulation_reductio.md`](../refutations/junk_dna_accumulation_reductio.md)).
+* **Whole-Genome Duplication (WGD):** Major expansions in vertebrate and plant regulatory repertoires frequently coincide with WGD events—including two ancestral rounds at the base of jawed vertebrates (expanding one ancestral *Hox* cluster to four), an additional round in teleost fishes (~30,000+ species), and repeated polyploidy bursts across angiosperms (such as *Allium*). Duplicating an entire regulatory network allows one copy to maintain core embryonic constraints while redundant *Hox* and enhancer clusters diverge into novel structures.
 
-Cross-generational regulatory memory operates through **Transgenerational Epigenetic Inheritance (TEI)**—chemical and structural annotations (`5mC` DNA methylation, histone modifications, 3D chromatin states, and sperm-borne small RNAs such as `tsRNAs`) that alter gene expression without rewriting the nucleotide sequence.
+### 2.3 Stratum 5: Taxon Boundaries in Epigenetic Memory and *Hsp90* Capacitance
+Cross-generational epigenetic annotations operate as a short-lived, reversible regulatory layer sitting between immediate physiological plasticity and slow DNA sequence change—but **persistence differs sharply across taxa**, making generalization from plants or worms to mammals a common error:
 
-* **Why Mammals Wipe the Slate Clean:** While plants and invertebrates (*Arabidopsis*, *C. elegans*) can propagate small-RNA stress memories for $3\text{–}10+$ generations, mammals run **two global epigenetic erasure waves** (in the zygote and in primordial germ cells) so most parental marks decay within $2\text{–}3$ generations.
-* **Preventing Generational Overfitting:** This strict erasure firewall is not an evolutionary defect; it prevents long-lived vertebrates from permanently etching every temporary famine or acute stressor into the germline. By pairing a global reset with targeted, self-expiring leaks (reprogramming-resistant loci and gametic `tsRNAs`), the genome acts like **volatile RAM** stacked atop **archival DNA (ROM)**—holding an adaptive state open long enough for genetic accommodation to act if an environmental shift persists, while garbage-collecting transient noise.
+| Lineage / Model System | Primary Memory Mechanism | Reprogramming / Erasure Barrier | Typical Persistence |
+| :--- | :--- | :--- | :--- |
+| **Plants & Invertebrates** *(e.g., Arabidopsis, C. elegans, Daphnia)* | Small-RNA amplification loops (RdRP), heritable histone marks, and stress-associated methylation | Minimal germline erasure; plants lack an early sequestered germline, and *C. elegans* actively amplifies inherited small RNAs | **3 to 10+ generations** *(e.g., C. elegans transmits learned bacterial avoidance for ~4 generations)* |
+| **Mammals** *(Mice, Humans)* | Sperm-borne small RNAs (`tsRNAs`) and rare demethylation-resistant loci (IAP elements, imprinted regions) | **Two global erasure waves:** genome-wide demethylation after fertilization in the zygote, followed by a second near-total reset in primordial germ cells (PGCs) | **2 to 3 generations** before rapid decay; true transgenerational inheritance ($F\_3+$) is rare and tightly constrained |
 
-### B. *Baupläne* Lock-In and the Two-Stage Selection Gate
+Because mammals undergo two-wave embryonic reprogramming to restore cellular totipotency, biologists strictly distinguish **intergenerational exposure** from true **transgenerational epigenetic inheritance (TEI)**: if a pregnant mammal ($F\_0$) experiences famine or stress, both her fetus ($F\_1$) and the germline forming inside that fetus ($F\_2$) are *directly exposed*. Only phenotypes persisting into the unexposed **$F\_3$ generation** (or $F\_2$ via the paternal line) constitute true TEI. In evolutionary terms, pairing broad germline erasure with short-lived leaks prevents long-lived vertebrates from etching transient crises permanently into the germline while leaving a narrow window for genetic accommodation if an ecological shift endures.
 
-All complex animals remain confined to roughly **35 foundational body plans (*Baupläne*)** established by the Cambrian Explosion over 500 million years ago. Major anatomical deviations—such as extra or missing limb pairs—are vanishingly rare, and evolution has not invented new phyla even as overall biological adaptability accelerated. Four coupled mechanisms enforce this lock-in:
+* **Caveat on *Hsp90* Capacitance:** Heat-shock protein 90 (Rutherford & Lindquist, 1998) buffers slightly unstable signaling proteins under benign conditions and releases cryptic genetic variation when titrated away by thermal or ecological stress. Crucially, **released cryptic variation is frequently neutral or deleterious**—it yields coherent adaptive traits only after natural selection filters and stabilizes useful variants.
 
-1. **Recursive GRN Kernels:** Early embryonic transcription factors form mutually reinforcing feedback loops where breaking any single node collapses the entire network.
-2. **Generative Entrenchment and Catastrophic Pleiotropy:** Early embryonic coordinates (neural tube, somites, lateral plate mesoderm) act as signaling scaffolds for multiple vital organs simultaneously. Because the same signaling pathways (`Shh`, `FGF`, `Wnt`, `BMP`) pattern both limb buds and the spinal cord, heart, and face, mutations altering primary limb count trigger lethal multi-organ failure.
-3. **Collinear Hox Clusters and 3D Chromatin Insulation:** Hox coordinate arrays are physically ordered along the chromosome inside insulated Topologically Associating Domains (TADs), subjecting structural rearrangements to intense purifying selection.
-4. **Redundant Shadow Enhancers:** Localized limb-bud feedback loops (ZPA/AER) are backed by overlapping non-coding shadow enhancers that absorb genetic and environmental noise.
+### 2.4 Stratum 6: Developmental Retention and Sequential Selection
+All complex animals are grouped into roughly **~35 phyla**—a number that represents a **taxonomic convention**, not a fixed physical constant—yet foundational bilaterian body plans have remained deeply conserved since the Cambrian Explosion (>500 Ma). Four interacting mechanisms reinforce that stability:
 
-#### Two-Stage Selection: Pre-Birth Quality Control vs. External Adaptation
+1. **Recursive GRN Kernels (Davidson & Erwin, 2006):** Early embryonic transcription factors form mutually reinforcing feedback loops where perturbing a central node disrupts the entire patterning subcircuit.
+2. **Generative Entrenchment & Pleiotropy (Wimsatt, 1986):** Early embryonic coordinates (neural tube, somites, lateral plate mesoderm) serve as shared signaling scaffolds (`Shh`, `FGF`, `Wnt`, `BMP`) across heart, spinal cord, craniofacial, and limb development, rendering primary axial errors severely pleiotropic.
+3. **Collinear *Hox* Clusters & TAD Insulation:** Physically ordered *Hox* arrays housed inside insulated chromatin domains experience strong purifying selection against disruptive structural rearrangements.
+4. **Deep Homology (Shubin, Tabin, & Carroll):** Distantly related phyla repeatedly deploy homologous ancestral switches to initiate independently evolved organs—such as *Pax6* (eyes across flies, squids, and vertebrates), *Distal-less* (appendage outgrowths), and *tinman/Nkx2-5* (bilaterian heart specification)—underscoring how evolution preserves ancient regulatory sockets while swapping downstream modules.
 
-This developmental lock-in splits natural selection into a **two-stage validation pipeline**:
+#### Sequential Selection: Internal Viability Filtering Before External Competition
+This developmental entrenchment partitions selection into two sequential arenas rather than collapsing all filtering into adult competition:
 
-* **Stage 1 — Internal Developmental Quality Control (The Pre-Birth Gate):** Mistakes in core body plans are so catastrophic that internal purifying selection terminates them *in utero* or inside the egg in most cases. Evolution does not waste post-natal energy deploying a structurally broken chassis into the wild.
-* **Stage 2 — External Ecological Selection (The Final Arena):** Because Stage 1 guarantees that organisms reaching birth arrive with a coherent, fault-tolerant body plan, the lineage's higher strata of plasticity (allometric scaling dials, physiology, metamorphosis, and sensory/behavioral systems) can dedicate their full capacity to adapting to the **final, outside selective pressure**.
+$$
+\text{Internal Viability Selection (Pre-Birth Entrenchment)} \longrightarrow \text{External Ecological Selection (Adult Arena)}
+$$
 
-#### The Kernel-vs.-Application Law
+* **Internal Viability Selection:** Mutations that corrupt core axial or organ-field patterning typically trigger catastrophic pleiotropy and embryonic arrest *in utero* or inside the egg, removing structurally incoherent variants before birth.
+* **External Ecological Selection:** Organisms reaching birth or hatching enter external competition carrying a pre-validated body plan, allowing natural selection to act causally on downstream **modular axes**:
+  * *Spatial Modularity:* Independent cis-regulatory dials scaling proportions without breaking axial integrity (e.g., *BMP4* and *Calmodulin* in bird beaks, plus standing haplotypes *ALX1* and *HMGA2*).
+  * *Temporal Modularity:* Chromatin-remodeling switches in holometabolous insects (*Kr-h1* $\to$ *E93* and imaginal discs) decoupling larval and adult ecologies from a single genome.
+  * *Neuro-Behavioral Coupling:* Chemosensory/detoxification families (`OR/GR`, `P450`) and migrating neural crest cells coupling behavior and craniofacial morphology *(note: Wilkins, Wrangham, & Fitch's 2014 neural crest hypothesis for mammalian domestication syndrome remains an active, debated model rather than settled consensus)*.
 
-Freezing the ~35 animal *Baupläne* did not restrict evolutionary creativity—it made explosive radiation possible. Just as a computer operating system locks down its kernel architecture so thousands of higher-level applications can run without crashing the hardware, locking in a reliable 3D body chassis allowed evolution to channel variance upward into **modular allometry** (scaling the identical tetrapod limb toolkit into a bat wing, whale flipper, horse leg, or mouse paw) and **temporal metamorphosis**.
+### 2.5 Boundary Condition: Buffering Can Also Slow Divergence
+Layered plasticity does **not** automatically accelerate speciation. When physiological homeostasis, behavioral flexibility, or developmental buffering allows an organism to maintain normal function without shifting into a new selective regime, plasticity shields underlying alleles from selection and can **slow** genetic divergence (the **Bogert effect**; Bogert, 1949). Plasticity feeds speciation primarily when induced phenotypes open new ecological dimensions or couple directly to mating boundaries.
 
 ---
 
-## 4. The Macroevolutionary Takeaway
+## 3. Scope Boundaries: What Sits Outside This Organismal Stack
 
-Textbook gradualism struggles to explain why biodiversity accelerates across geological eras when DNA point-mutation rates remain roughly constant. Viewing evolution across these seven causally linked strata—from **prebiotic RNA/protein/DNA decoupling** and **locked *Baupläne* kernels** up through **time-bounded epigenetic memory, developmental coordinate systems, and somatic plasticity**—resolves the paradox. Evolution did not speed up because mutations got luckier; it sped up because life kept stabilizing reliable lower-level platforms and stacking faster, higher-dimensional layers of plasticity on top of them.
+To preserve strict causal continuity inside Strata 1–7, three related topics discussed in evolutionary biology are explicitly held **outside** this document's internal hierarchy:
+
+* **Hologenomic Symbiosis (Gut Microbiomes):** Symbiotic partnerships—such as wood-digesting gut microbes in termites, cellulose fermentation in ruminants, or leaf detoxification in koalas—are ecologically vital and evolve alongside hosts, yet they represent **inter-species partnerships** rather than internal developmental layers constructed by the host lineage's own genome.
+* **Neural Learning and Cultural Inheritance:** Socially learned foraging traditions and vocal dialects (such as learned song imprinting in *Geospiza* finches) operate far faster than germline change and interact causally with ecological partitioning, but belong in a dedicated behavioral/cultural extension rather than merged loosely with cellular and embryonic mechanisms.
+* **Eusocial Superorganisms (Colonies and Hives):** While comparing organelles inside an animal cell to workers inside a bee or ant colony highlights an intriguing analogy in division of labor and homeostasis, **surface isomorphism is not causal continuity**. Eusociality is excluded from Strata 1–7 to keep the stack rigorously tied to nested biochemical and developmental descent.
+
+---
+
+## 4. Connection to the Falsifiable Operator Model
+
+For readers interested in testing whether core architectural features of Strata 4–6 quantitatively bias evolutionary trajectories, [`evidence/architectural_propensity_in_ple.md`](./architectural_propensity_in_ple.md) formalizes the quasi-static core stack as an operator $\mathcal{D}$ acting on genetic and environmental inputs ($P = \mathcal{D}[f(G, E)]$), paired with *Architectural Accommodation Propensity* ($\mathcal{A}\_D$) and a reproducible perturbation benchmark ([`simulations/operator_d_knockout.md`](../simulations/operator_d_knockout.md)).
+
+---
+
+## References
+
+* Bogert, C. M. (1949). Thermoregulation in reptiles, a factor in evolution. *Evolution*, 3(3), 195–211.
+* Davidson, E. H., & Erwin, D. H. (2006). Gene regulatory networks and the evolution of animal body plans. *Science*, 311(5762), 796–800.
+* Frankel, N., Davis, G. K., Vargas, D., Wang, S., Payre, F., & Stern, D. L. (2010). Phenotypic robustness conferred by apparently redundant transcriptional enhancers. *Nature*, 466(7305), 490–493.
+* Lane, N., & Martin, W. (2010). The energetics of genome complexity. *Nature*, 467(7318), 929–934.
+* Lupiáñez, D. G., et al. (2015). Disruptions of topological chromatin domains cause pathogenic re-wiring of gene-enhancer interactions. *Cell*, 161(5), 1012–1025.
+* Lynch, M. (2007). *The Origins of Genome Architecture*. Sinauer Associates.
+* Lynch, M., & Marinov, G. K. (2015). The bioenergetic costs of a gene. *Proceedings of the National Academy of Sciences*, 112(51), 15690–15695.
+* Rutherford, S. L., & Lindquist, S. (1998). Hsp90 as a capacitor for morphological evolution. *Nature*, 396(6709), 336–342.
+* Wilkins, A. S., Wrangham, R. W., & Fitch, W. T. (2014). The "domestication syndrome" in mammals: A unified explanation based on neural crest cell behavior and genetics. *Genetics*, 197(3), 795–808.
+* Wimsatt, W. C. (1986). Developmental constraints, generative entrenchment, and the innate-acquired distinction. In *Integrating Scientific Disciplines* (pp. 185–208). Martinus Nijhoff.
