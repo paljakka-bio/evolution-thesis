@@ -213,128 +213,168 @@ To keep Strata 1–7 strictly tied to nested biochemical and developmental desce
 *Once complex organisms carry stacked regulatory reliability (Chapter 2) and modular spatial, temporal, and physiological plasticity (Chapter 3), what happens when populations meet novel ecological opportunities—and when does plasticity lead speciation versus hold it back?*
 ---
 
-## Chapter 4: Pioneering Niches Outward — Speciation and the Causal Inversion
+## Chapter 4: Pioneering Niches Outward — Conditional Plasticity, Pre-Built Toolkits, and Boundary Conditions
 
-*Bottleneck to Unlock: Equipped with pre-validated bodies and tunable spatial, temporal, and behavioral dials, organisms no longer wait for external niches to sculpt them. When entering an open environment, behavioral and developmental plasticity colonize new resources first, with genetic accommodation locking in reproductive boundaries afterward.*
+Chapters 2 and 3 assembled the structural premise of this manuscript's working hypothesis: across nested branches of the tree of life, lineages repeatedly retained reliable foundations and layered decoupling mechanisms on top of them—from archival DNA and eukaryotic regulatory architecture to conserved bilaterian body axes, *Hox* coordinates, metamorphosis, and vertebrate physiological systems. Chapter 4 asks what happens **when lineages equipped with those pre-built layers encounter open ecological opportunity**.
 
-### 4.1 Inverting the Textbook Speciation Model
+### 4.1 Reversing Externalist Causality—Without Turning Plasticity Into a Universal Law
 
-In the history of biology, speciation—famously called the "mystery of mysteries" by John Herschel and cited in the opening paragraph of Darwin’s *On the Origin of Species* (1859)—has always been the weakest link of mutation-driven gradualism. Under Ernst Mayr’s allopatric orthodoxy and Dobzhansky–Muller incompatibility models, passive populations had to be severed by physical barriers and wait geological epochs for random mutations and environmental pressures to carve reproductive isolation.
+In his influential critique of externalist adaptationism, Richard Lewontin (1983) challenged the "lock-and-key" picture of evolution, in which environments present fixed, empty slots waiting for passive organisms to stumble onto matching changes. Physical resources—seeds, bark crevices, plant alkaloids, night skies—are not ecological niches in the absence of organisms capable of perceiving, metabolizing, and inhabiting them. An organism's behavioral, physiological, and developmental toolkit participates in defining which aspects of its surroundings *become* selective environments in the first place (later expanded by Niche Construction Theory; Odling-Smee, Laland, & Feldman).
 
-Restoring Chapters 2 and 3 turns speciation inside out. Raw physical features of a landscape—hard seeds, cactus pulp, deep lake-bottom snails, or toxic host plants—are not pre-made "niches" waiting to sculpt passive creatures. They become **ecological niches** only when an organism arrives with the behavioral repertoire and regulatory dials capable of exploiting them.
+That insight connects directly to a century-long research lineage kept largely in the footnotes of mid-twentieth-century textbooks:
 
-### 4.2 Case Study 1: Darwin’s Finches and the Mathematical Disproof of Lack (1947)
+* **James Mark Baldwin (1896):** Proposed that behavioral and physiological adaptability allows individuals to survive in novel settings long enough for hereditary variation to reinforce those habits.
+* **Conrad Waddington (1942, 1953):** Demonstrated experimentally in *Drosophila* that traits initially triggered only by environmental shock (such as crossveinless wings) can become constitutively expressed after generations of selection—*genetic assimilation* of a pathway the developmental system already contained.
+* **Mary Jane West-Eberhard (2003):** Synthesized empirical evidence across taxa showing that **phenotypic accommodation** routinely precedes **genetic accommodation**: organisms adjust behaviorally and developmentally first, and natural selection subsequently shifts allele frequencies to tune, stabilize, or refine the induced state.
+* **Marc Kirschner and John Gerhart (2005):** Formulated *Facilitated Variation*, showing how conserved core processes connected by weak regulatory linkage allow modest genetic perturbations to yield coordinated, viable phenotypic shifts.
 
-Nowhere is the textbook myth clearer than in **Darwin’s finches** (*Geospiza* and allied genera). Charles Darwin famously mixed his Galápagos specimens across islands in 1835 and never mentioned them in *On the Origin of Species*. It was British ornithologist **David Lack**, writing at the height of the Modern Synthesis in *Darwin’s Finches* (1947), who recast every millimeter of beak thickness as a direct, mutation-driven adaptation to specific seed sizes.
+Placed beside the nested strata of Chapters 2–3, this gives a clear conditional sequence—**pre-built decoupling layer $\to$ exploratory phenotypic or behavioral shift $\to$ outward niche partitioning $\to$ natural selection stabilizing allele frequencies**—while honoring two essential boundaries:
 
-Modern developmental genetics and population-genetic math refute Lack’s externalist model on both empirical and quantitative grounds (see the full mathematical proof in [*Darwin’s Finches and the "Niche-Sculpted Beak" Myth*](./refutations/finches_beaks.md)):
+1. **Not a Universal Law:** Plasticity-led divergence is one well-supported evolutionary route alongside standing polygenic variation, hybrid introgression, and *de novo* mutation. Plastic responses can also be neutral, noisy, or maladaptive.
+2. **The Bogert Effect (Key Boundary Condition):** As Charles Bogert (1949) demonstrated in thermoregulating reptiles, behavioral or physiological plasticity frequently *shields* underlying alleles from experiencing new selective regimes. When plasticity merely preserves internal homeostasis inside an existing niche—rather than exposing the population to novel ecological conditions or assortative mating cues—it **slows** rather than accelerates genetic divergence.
 
-* **The Waiting-Time Disproof (Durrett and Schmidt, 2008):** Whole-genome sequencing of Darwin’s finches establishes a per-site mutation rate of $\mu \approx 2.04 \times 10^{-9}$ per base pair per generation and effective population sizes around $N_e \approx 2.5 \times 10^4$ ($2N_e = 5 \times 10^4$). Building a functional nut-cracking apparatus via uncoordinated *de novo* coding edits requires at least $k = 2$ coordinated changes (e.g., thickening the keratinous beak while reinforcing mandibular musculature so the jaw does not fracture under load), where the single-mutant intermediate confers neutral or slightly negative fitness ($s_1 \approx 0$). Under Durrett and Schmidt’s waiting-time theorem, the expected waiting time for the first double-mutant individual simply to appear is:
+### 4.2 Historiographical Test Case: Darwin's Finches (Lack 1947 vs. Modern Genomics)
+
+No textbook icon illustrates the gap between mid-century externalist storytelling and modern evolutionary research better than Galápagos finches (*Geospiza* and allied genera). Although Charles Darwin collected the birds in 1835 without recognizing their full evolutionary relationships—omitting them from *On the Origin of Species* (1859)—**David Lack's *Darwin's Finches* (1947)** canonized them during the Modern Synthesis as an emblem of mutation-driven, niche-sculpted gradualism.
+
+Testing *Lack's 1947 idealized narrative*—not modern evolutionary theory—against population-genetic math exposes why uncoordinated *de novo* coding mutations alone fail the historical timeline (full derivation in [`refutations/darwins_finches_myth.md`](./refutations/darwins_finches_myth.md)):
+
+* **Empirical *Geospiza* Parameters:** Per-site mutation rate $\mu \approx 2.04 \times 10^{-9}$ per bp per generation; effective population size $N\_e \approx 2.5 \times 10^4$ ($2N\_e = 5 \times 10^4$); ground- and tree-finch radiation window $T\_{\text{rad}} \approx 10^5$ generations (100–300 kyr); observed drought beak-depth shifts occurring in $1\text{–}2$ generations (Grant & Grant, 2014).
+* **Durrett & Schmidt (2008) Waiting-Time Bound (Scoped Strictly to Lack 1947):** Assuming a naive population lacking standing variation, recombination, or introgression must wait for just *two* coordinated *de novo* mutations with a neutral intermediate ($s\_1 \approx 0$), the expected waiting time for the first double-mutant individual is:
 
 $$
-\mathbb{E}[\tau_2] \approx \frac{1}{2 N_e \mu_1 \sqrt{\mu_2}} = \frac{1}{(5 \times 10^4)(2.04 \times 10^{-9})(4.52 \times 10^{-5})} \approx 2.17 \times 10^8 \text{ generations}
+\mathbb{E}[\tau_2] \approx \frac{1}{2 N_e \mu_1 \sqrt{\mu_2}} \approx \frac{1}{(5 \times 10^4)(2.04 \times 10^{-9})(4.52 \times 10^{-5})} \approx 2.17 \times 10^8 \text{ generations}
 $$
 
-That waiting time—**over 200 million generations** before fixation even begins—is more than **1,000 times longer** than the entire $100,000$ to $300,000$-year radiation of ground and tree finches on the Galápagos, and incompatible with Peter and Rosemary Grant’s observation of beak shifts occurring in **1 to 2 generations** on Daphne Major.
-* **What Actually Happened:** The ancestral mainland tanager-finch arrived on the Galápagos already equipped with a **400-million-year-old craniofacial regulatory toolkit** (`BMP4`, `Calmodulin`, and ancient haplotype blocks at `ALX1` and `HMGA2`) paired with high behavioral foraging flexibility (probing bark, crushing seeds, wielding cactus spines). Subpopulations partitioned island foods *behaviorally* and *developmentally* first; learned song imprinting reinforced mating boundaries; and natural selection acted afterward as a tuning filter to stabilize the regulatory thresholds suited to each diet.
+That exceeds the ground-finch radiation by over $1,000\times$—and Haldane's (1957) substitutional load ceiling (roughly $1$ adaptive locus substitution per $\sim 300$ generations in vertebrates, capping $10^5$ generations near $\approx 333$ sequential substitutions) underscores why mid-century textbooks struggled with rapid multi-tissue change, a tension that historically helped propel Motoo Kimura's Neutral Theory (1968).
 
-### 4.3 Case Study 2: The Oscillation Hypothesis and Parallel Island Radiations
+**What modern genomics actually shows** resolves the paradox completely—and directly illustrates *reusing older, pre-built tools*. Rather than waiting for coordinated *de novo* edits, the Galápagos radiation drew on stacked layers predating the islands by millions to billions of years:
 
-This plasticity-first mechanism operates across the tree of life whenever organisms colonize new ecological space:
+1. **Conserved Craniofacial Switches (Developmental Layer):** Continuous cis-regulatory axes—**BMP4** (beak depth and width; Abzhanov et al., 2004) and **Calmodulin** (beak length; Abzhanov et al., 2006)—scale keratin, bone, and skull geometry coordinately inside an ancient vertebrate neural-crest framework (>400 Ma).
+2. **Ancient Standing Haplotype Blocks & Introgression (Genomic Layer):** Whole-genome sequencing (Lamichhaney et al., 2015; Rubin et al., 2022) revealed **28 ancestral haplotype blocks**—including ***ALX1*** (beak shape) and ***HMGA2*** (beak size)—that predate the species splits themselves and reshuffled rapidly across hybridizing lineages.
+3. **Behavioral Plasticity & Cultural Coupling (Organismal Layer):** Generalist foraging habits (including cactus-spine tool use) partition resources rapidly, while **learned song imprinting** couples vocal signals and beak morphology directly to assortative mating.
 
-* **Host-Plant Radiations in Butterflies (Janz and Nylin’s Oscillation Hypothesis):** Rather than waiting for random mutations to invent detoxification enzymes for new plants, generalist butterflies use behavioral oviposition plasticity and inducible `Cytochrome P450` detoxification arrays to expand onto novel hosts, radiating geographically before cis-regulatory pruning narrows descendant lineages onto specialized host plants. Because specialization occurs via **regulatory silencing rather than architectural deletion**, specialized lineages retain latent plasticity and can re-radiate whenever environments shift.
-* **Convergent Archipelago Radiations (Losos’s *Anolis* Lizards and Rift-Lake Cichlids):** On four separate Greater Antillean islands (Cuba, Hispaniola, Jamaica, Puerto Rico), *Anolis* lizards independently radiated into the exact same suite of ecomorphs (crown-giant, trunk-crown, twig, trunk-ground, grass-bush), just as cichlid fishes in Lakes Victoria, Malawi, and Tanganyika independently converged on identical jaw and tooth architectures. Lottery-ticket *de novo* mutations would never recreate the identical toolkit four separate times; parallel convergence proves that the ancestral developmental architecture contains **pre-channeled adaptive trajectories** that unfold predictably whenever ecological space opens.
-* **Bacterial Resistomes as Ecological Clearing Events:** Even in prokaryotes, clinical antibiotic resistance rarely stems from drugs "pressuring" bacteria to invent new pumps from scratch. As detailed in [*Antibiotic Resistance and the "Mutation-Filter" Myth*](./refutations/antibiotic_resistance_myth.md), bacteria carry a multi-billion-year-old environmental resistome (efflux pumps, dormant persister switches, and gene-capturing integrons); antibiotics act as an **ecological clearing filter** that removes susceptible competitors and reveals a pre-existing chemical defense toolkit.
+Natural selection remains unambiguously causal here: during droughts, selection swiftly shifts allele frequencies across existing standing loci ($t \propto \frac{1}{s}\ln(1/p\_0)$) and refines regulatory thresholds in $1\text{–}2$ generations. What selection did *not* have to do was invent the beak-patterning toolkit on the Galápagos from scratch.
+
+### 4.3 Insects and Island Lizards: Convergent Reuse of Pre-Built Toolkits
+
+The same pattern—ancient decoupled machinery powering rapid ecological partitioning—recurs across phylogenetically distant branches of the tree of life:
+
+* **Overturning Strict Allopatry in Insects (*Rhagoletis*):** Ernst Mayr (1942, 1963) argued that geographic isolation was virtually mandatory for speciation, dismissing rapid host shifts within shared habitats. Guy Bush (1969) overturned that absolute stance with the apple maggot fly (*Rhagoletis pomonella*), which shifted from native hawthorns to introduced apples in the mid-1800s and formed reproductively isolated host races within roughly 150 years. Because these flies mate directly on their host fruit, a behavioral shift in host choice coupled habitat use straight to reproductive isolation.
+* **The Oscillation Hypothesis (Janz & Nylin, 2008):** Across phytophagous insects, broad sensory (`OR/GR`) and detoxification (`P450`) toolkits—combined with holometabolous life-cycle decoupling—enable lineages to **expand outward plastically** across multiple host plants first, and only later **prune and specialize** down to narrow micro-niches through regulatory tuning and genetic accommodation. Because the underlying toolkit is largely downregulated or re-tuned rather than erased, specialized clades often retain latent capacity to re-expand when new host opportunities arise.
+* **Convergent *Anolis* Radiations (Losos, 2009):** On separate Greater Antillean islands (Cuba, Hispaniola, Jamaica, Puerto Rico), *Anolis* lizards repeatedly and independently evolved nearly matching suites of trunk-crown, trunk-ground, twig, and grass-bush ecomorphs. Rather than each island randomly inventing unrelated body forms from scratch, shared tetrapod limb developmental pathways, allometric scaling, and microhabitat behaviors channeled parallel radiations into recurrent, viable ecological forms.
+
+*Bridge to Chapter 5: if nested decoupling layers repeatedly gave lineages reusable ways to explore ecological space without redesigning core anatomy, what signature should that leave across geological time—and where must we stop short of overclaiming a steady, monotonic upward march in evolvability?*
 
 ---
 
-## Chapter 5: Why the Pace of Life Accelerates — Macroevolution and Falsifiability
+## Chapter 5: Macroevolutionary Tempo — Ecological Opportunity, Key Innovations, and Falsifiable Tests
 
-*Bottleneck to Unlock: If adaptability is built internally through stacked regulatory layers rather than supplied externally by random mutations, then major ecological crises should trigger immediate, accelerating rebounds rather than multi-million-year waits—a prediction directly testable against the fossil record.*
+### 5.1 Competitive Release and Why External Clearing Cannot Create Novelty
 
-### 5.1 Why Mutagenesis and External Pressure Cannot Trigger Radiations
+Textbook accounts often link dramatic evolutionary bursts directly to environmental trauma or elevated mutation rates. Classical genetics and ecology expose why two halves of that picture must be carefully separated:
 
-If organisms were passive vessels lacking pre-loaded developmental plasticity, an explosive burst of speciation could only be triggered by spikes in mutagenesis (ionizing radiation), simultaneous physical fragmentation of habitats, or multi-million-year waiting periods for lucky mutations. Every one of those textbook predictions fails against empirical data:
+* **Mutagenesis Damages Far More Than It Constructs:** As Hermann Muller (1927) first demonstrated with X-ray mutagenesis, spiking random DNA damage overwhelmingly yields lethal or deleterious defects rather than coordinated anatomical innovations.
+* **The Zero-Multiplication Limit of Filtering:** Under basic directional selection, per-generation allele-frequency change scales as $\Delta p \approx s \cdot p(1-p)$ (haploid/additive approximation). When $p = 0$, $\Delta p = 0$: an external selective filter can sort, amplify, or stabilize variants that *already exist* (or are reliably induced by developmental architecture), but clearing space alone does not manufacture coordinated machinery out of nothing.
 
-1. **The Ionizing Radiation Test:** Following Hermann Muller’s 1927 X-ray experiments on *Drosophila*, early geneticists briefly wondered whether cosmic-ray or geomagnetic spikes drove evolutionary leaps. Experiments quickly showed that elevated radiation produces teratologies, sterility, and mutational meltdown—never coordinated anatomical novelty—and geomagnetic reversals show zero correlation with adaptive radiations.
-2. **The Mathematical Zero-Multiplication Trap ($\Delta p = s \cdot p(1-p)$):** In standard population genetics, a climatic upheaval alters the external selection coefficient ($s$). Yet in the foundational equation for allele-frequency change, $\Delta p \approx s \cdot p(1-p)$, if the developmental capacity for a novel trait is absent ($p = 0$), multiplying by an extreme environmental selection coefficient $s$ still equals **zero** ($s \times 0 = 0$). Selection is mathematically a filter, not a generator.
+What mass extinctions and environmental upheavals *do* supply is **ecological release**—removing incumbent clades whose competitive suppression previously capped smaller or generalist lineages. As vividly illustrated across modern ecosystems in Sean B. Carroll's *The Serengeti Rules* (2016), lifting a top-down ecological lid rapidly releases latent biomass and niche expansion that was suppressed, not absent.
 
-### 5.2 The "Loaded Spring" and Benton’s Accelerating Fossil Curve
+### 5.2 Re-Reading Benton's Vertebrate Diversification Curves Without Overclaiming
 
-In our architecture-first framework, climatic upheavals and mass extinctions trigger rapid radiations because they **remove incumbent ecological competitors** (competitive release, as documented in ecological trophic cascades), releasing a pre-loaded developmental spring.
+Michael J. Benton's family-level compilations in *Vertebrate Palaeontology* (2014) lie at the heart of a classic paleobiological debate:
 
-Michael J. Benton’s family-level diversification curves in *Vertebrate Palaeontology* provide the macroevolutionary proof. Across the **Devonian–Carboniferous**, **Permian–Triassic–Jurassic**, and **Cretaceous–Paleogene (K–Pg)** boundaries, vertebrate diversity does not merely rebound to a fixed ecological carrying capacity (as Raup and Sepkoski’s equilibrium models assumed). Instead, **the slope of diversification steepens dramatically from the Paleozoic into the Mesozoic and Cenozoic**:
+* **Equilibrium Models (Raup & Sepkoski):** Treating biodiversity like island biogeography, equilibrium models viewed global diversity as tending toward a relatively steady carrying capacity, with post-extinction recoveries gradually refilling a fixed set of vacated ecological slots.
+* **Expansionist Patterns (Benton, 2014):** Across the **Devonian–Carboniferous** (~359 Ma), **Permian–Triassic / Triassic–Jurassic** (~252–201 Ma), and **Cretaceous–Paleogene (K–Pg)** (~66 Ma) boundaries, non-marine tetrapod family counts did not simply plateau back to Paleozoic ceilings—they rebounded sharply and expanded into previously unoccupied ecological space.
 
-| Geological Boundary | Ecological Reset (Incumbent Removal) | Newly Stacked Layers of Adaptability | Resulting Radiation and Niche Creation |
+**Critical Scope Correction:** Earlier versions of evolutionary-progress arguments—and early drafts of this synthesis—were tempted to read Benton's curve as proof that "evolvability rises steadily and universally across time." That claim goes too far and cannot be defended rigorously. Diversification rates vary sharply across clades and eras (many lineages remain morphologically conservative for hundreds of millions of years, and prokaryotes dominate Earth's metabolic breadth), and raw fossil curves are affected by major **geological sampling biases**—most notably the **Pull of the Recent**, greater preservation and outcrop area for younger rocks, and taxonomic-rank conventions.
+
+Read with proper restraint, Benton's curves illustrate an **interaction between ecological opportunity and clade-specific key innovations** rather than a universal law of rising evolvability:
+
+| Post-Extinction Boundary | Incumbent Release | Clade-Specific Layers Present | Newly Expanded Ecological Space |
 | :--- | :--- | :--- | :--- |
-| **Devonian–Carboniferous** (~359 Ma) | Late Devonian crises clear armored fishes (*placoderms*) and early aquatic incumbents. | **Tetrapod limb/axial Hox modularity** + air-breathing respiratory plasticity. | Early tetrapods pioneer terrestrial ecosystems that previously had zero vertebrate niches. |
-| **Permian–Triassic and Triassic–Jurassic** (~252–201 Ma) | End-Permian and End-Triassic catastrophes clear basal synapsids and archaic crurotarsans. | **Upright locomotor geometry**, modular neural-crest jaw/tooth dials, and elevated metabolic scaling. | Mesozoic explosion of dinosaurs, pterosaurs, marine reptiles, teleost fishes, and early mammaliaforms. |
-| **Cretaceous–Paleogene (K–Pg)** (~66 Ma) | Chicxulub impact eliminates non-avian dinosaurs, pterosaurs, and large marine reptiles. | **Endothermy, expanded neocortical/behavioral plasticity**, vocal/sensory specialization, and avian/placental developmental decoupling. | Explosive Cenozoic radiation of mammals and neoavian birds—inventing echolocation, powered nocturnal flight, deep pelagic diving, and angiosperm co-radiations. |
+| **Devonian–Carboniferous** *(~359 Ma)* | Decline of armored aquatic fishes (*placoderms*) | Tetrapod axial/limb *Hox* modularity and air-breathing capacity | Early terrestrial vertebrate ecosystems |
+| **Permian–Triassic & Triassic–Jurassic** *(~252–201 Ma)* | Turnover of basal synapsids and archaic archosauromorphs | Upright locomotor geometry, modular jaw/tooth patterning, elevated metabolic scaling | Mesozoic dinosaur, pterosaur, marine reptile, teleost, and early mammaliaform diversity |
+| **Cretaceous–Paleogene (K–Pg)** *(~66 Ma)* | Loss of non-avian dinosaurs, pterosaurs, and large marine reptiles | Endothermy, expanded neocortical/behavioral flexibility, parental care, and avian wing/beak modularity | Nocturnal echolocation, deep pelagic diving, powered flight radiations, and angiosperm-vertebrate co-radiations |
 
-Because Cenozoic mammals and birds operated on a **compounded regulatory stack** (spatial + physiological + neuro-behavioral), removing the dinosaurian lid did not trigger a multi-million-year wait for lucky coding mutations. Within a geological instant after the K–Pg impact, lineages radiated outward and **multiplied the number of ecological dimensions on Earth**—converting the night sky, the deep ocean, and flowering canopies into brand-new niches.
+Removing ecological incumbents opened room; **pre-existing, nested developmental and physiological toolkits** shaped how richly surviving clades subdivided that room—turning raw habitats into new ecological dimensions (powered nocturnal foraging, deep-diving acoustics) rather than merely copying extinct species' footprints.
 
-### 5.3 Closing the Teleology Trap and Defining Falsifiability
+### 5.3 Historical and Comparative Falsifiability Criteria
 
-A rigorous historical and philosophical thesis must explicitly guard against two potential objections:
+Because deep-time major transitions cannot be replayed in a single laboratory flask, a disciplined historical synthesis must specify what comparative and empirical evidence would **refute** its core claims:
 
-1. **Closing the Teleology Trap (No Foresight Required):** Early life did *not* engineer DNA–RNA decoupling, dynamic cytoskeletons, or 3D chromatin insulators *in order to* radiate into future niches millions of years later. Each layer was selected for **immediate thermodynamic survival**—preventing collapse under Eigen’s error catastrophe, osmotic rupture, or embryonic pleiotropy in the present. Once those fault-tolerant modular frameworks existed for internal reliability, **categorical plasticity emerged as an unavoidable structural byproduct (exaptation)** that later powered outward niche radiation.
-2. **Explicit Falsification Criteria:** Unlike unfalsifiable adaptationist "just-so stories" (critiqued by Gould and Lewontin in 1979), this framework makes sharp, falsifiable predictions. It would be refuted if comparative biology discovered:
-   * **Unbuffered Radiations:** Clades with ultra-streamlined, non-modular genomes (lacking cis-regulatory layering, chromatin insulation, or developmental decoupling) radiating into hundreds of complex anatomical niches as rapidly as beetles, cichlids, or passerine birds.
-   * **Strict Coding-First Speciation:** Repeated cases of rapid adaptive radiation where novel ecological morphologies appear *only* after new structural protein-coding mutations arise and sweep, with zero pre-existing behavioral or developmental plasticity in the ancestral stock.
-   * **Chronological Reversal in Active Radiations:** Time-series genomic and chromatin profiling (ATAC-seq / RNA-seq vs. whole-genome sequencing) in newly established populations (such as sticklebacks colonizing post-glacial or earthquake-uplifted lakes) showing *de novo* coding sweeps preceding regulatory and plastic shifts.
+1. **Reverse Phylogenetic Order Test (Testing the Nested Strata Hypothesis):** The working hypothesis expects decoupling layers to sit sequentially on nested branches (RNA/ribosome/DNA $\to$ dynamic cytoskeleton/membranes $\to$ compartmentalized organelles/non-coding regulatory architecture $\to$ bilaterian *Hox* coordinates $\to$ clade-specific metamorphosis/endothermy/V(D)J). Finding complex lineages routinely assembling high-level morphological modularity *prior* to stabilizing lower-level informational/cellular buffering—or without retaining foundational layers—would falsify the sequential layering claim.
+2. **Ancestral-State Plasticity Precedence Test:** Across sister-lineage pairs showing derived ecological specializations (e.g., *Spea* spadefoot toads, *Gasterosteus* sticklebacks, *Rhagoletis* host races), comparative phylogenetics tests whether the derived phenotype existed as an environmentally induced reaction norm *before* constitutive genetic fixation. Consistent evidence that adaptive divergences routinely arise as isolated *de novo* coding innovations without ancestral plasticity, standing haplotypes, or introgression would bound the hypothesis sharply.
+3. **Buffering Perturbation / Viability Breakdown Test:** If shadow enhancers, TAD boundaries, and molecular chaperones genuinely channel variation into viable modular axes, experimentally perturbing those buffers (as in Frankel et al., 2010; Lupiáñez et al., 2015; Osterwalder et al., 2018) should expand phenotypic scatter off functional manifolds into uncoordinated defects—rather than cleanly accelerating adaptive innovation.
+4. **Ecological-Release vs. Background-Mutation Test:** Comparing sister clades of matched divergence time, effective population size ($N\_e$), and geography across ecological-release events tests whether radiation tempo tracks clade-specific regulatory modularity and behavioral/life-stage decoupling more closely than per-base substitution rate ($\mu$). If substitution-rate variation consistently outperforms architectural modularity as a predictor of radiation breadth and tempo, the structural emphasis fails.
 
----
-
-## Chapter 6: Conclusion — Toward an Architecture-First Synthesis
-
-Replacing "beanbag gradualism" with an architecture-first framework does not discard Darwinian natural selection or population genetics; it restores them to their proper causal roles inside a complete biological hierarchy.
-
-Random mutation and natural selection remain indispensable components of evolution—mutation supplies low-level sequence variation and explores local parameter space, while selection acts as both the **Stage-1 internal quality gate** that keeps core body plans fault-tolerant and the **Stage-2 ecological tuning filter** that stabilizes adaptive regulatory thresholds after new niches are colonized. What fails is the mid-twentieth-century illusion that unbuffered mutations and external environmental pressures *author* biological complexity on their own.
-
-When we trace evolution from prebiotic RNA–protein–DNA decoupling through dynamic cells, endosymbiotic energetics, non-coding chromatin operating systems, time-bounded epigenetic memory, and the Two-Stage Quality Gate of multicellular *Baupläne*, the apparent paradoxes of textbook biology dissolve:
-
-* **Non-coding DNA is not mutational garbage**; it is the insulated, fault-tolerant operating system that prevents complex development from collapsing into pleiotropic chaos.
-* **Evolutionary constraints are not mere roadblocks**; tight constraint at the architectural kernel is what guarantees the reliability required for higher-level plasticity to operate safely.
-* **Species are not passive clay carved by external niches**; equipped with stacked spatial, temporal, and neuro-behavioral dials, organisms radiate outward to pioneer new ways of life first, leaving genetic accommodation to lock in their discoveries behind them.
-
-Life accelerates across deep time not because mutations grew luckier, but because life kept preserving reliable foundations and stacking ever more expressive layers of regulatory intelligence on top.
+*Bridge to Chapter 6: pulling together six chapters spanning early RNA chemistry, non-coding chromatin, embryonic filtering, finch genomics, insect host shifts, and fossil rebounds leaves two final tasks—closing the historiographical circle cleanly, and pointing specialists toward the narrower mathematical hypothesis that can move this synthesis from history of biology into formal predictive theory.*
 
 ---
 
-## References and Further Reading
+## Chapter 6: Synthesis — History, Causal Completeness, and a Testable Path Forward
 
-* Abzhanov, A., Protas, M., Grant, B. R., Grant, P. R., & Tabin, C. J. (2004). Bmp4 and morphological variation of beaks in Darwin’s finches. *Science*, 305(5689), 1462–1465.
-* Abzhanov, A., Kuo, W. P., Hartmann, C., Grant, B. R., Grant, P. R., & Tabin, C. J. (2006). The calmodulin pathway and evolution of elongated beak morphology in Darwin’s finches. *Nature*, 442(7102), 563–567.
-* Benton, M. J. (2015). *Vertebrate Palaeontology* (4th ed.). Wiley-Blackwell.
-* Carroll, S. B. (2008). Evo-devo and an expanding evolutionary synthesis: A genetic theory of morphological evolution. *Cell*, 134(1), 25–36.
+### 6.1 Closing the Historiographical Circle
+
+Mid-twentieth-century evolutionary biology did not sideline development out of carelessness or dogmatism alone. Faced with a pre-molecular world lacking DNA sequencing, enhancer-reporter assays, chromatin-conformation capture, or embryonic lineage tracing, Fisher, Haldane, Wright, Dobzhansky, and Mayr made a historically productive strategic choice: they **prioritized population-genetic tractability first**. Treating genotype-to-phenotype mapping as a black box allowed biology to quantify selection, drift, migration, and mutation-selection balance with unprecedented rigor.
+
+The distortion crept in downstream—when popular summaries, secondary syntheses, and introductory textbooks promoted that methodological shortcut into a complete picture of how life builds novelty and splits into species. Re-reading classic puzzles through contemporary genomics and Evo-Devo reveals why those textbook stories leave readers unsatisfied:
+
+* **Non-coding DNA** is neither 100% useless garbage nor 100% optimized regulatory code; it mixes neutral repetitive drift (explained well by Lynch's Mutational Hazard Hypothesis) with specific, validated regulatory and structural buffering mechanisms.
+* **Natural selection** is neither an omnipotent external sculptor building complex anatomy from scratch nor passive bookkeeping; it is a genuine causal force acting *sequentially*—first through internal developmental viability filtering, and then through external ecological competition and assortative mating.
+* **Species divergence** is neither purely random luck nor a predetermined march upward; where richly layered clades thrive, it repeatedly reflects the reuse of **older, sturdier, decoupling toolkits** built at earlier branching nodes—stabilized afterward by selection whenever ecological release and habitat–mating coupling escape the Bogert effect.
+
+### 6.2 Epistemic Humility: What This Working Hypothesis Claims—and Leaves Open
+
+No single synthesis can prove every causal link across four billion years of branching evolution. Bacteria and archaea remain the metabolic masters of Earth without *Hox* clusters or vertebrate endothermy, lineages frequently lose or simplify regulatory layers, and fossil diversification curves reflect genuine sampling limits alongside biological innovation. What this paper offers is a disciplined **historiographical correction and structural working hypothesis**: across evolving branches where complex multicellular diversity emerged, **life repeatedly built robust, decoupling regulatory tools first**—originally resolving immediate survival bottlenecks—creating nested foundations that explain both the conservation of deep body plans and the speed with which derived clades partition new ecological space.
+
+### 6.3 Forward Outlook: From Historical Synthesis to a Falsifiable Operator Model
+
+Keeping Track 1 cleanly scoped as a History and Philosophy of Biology synthesis leaves one sharp theoretical question open for formal evolutionary biology: **can specific, measurable features of a lineage's developmental regulatory architecture quantitatively predict *which* evolutionary route (plasticity-led accommodation vs. standing polygenic variation vs. *de novo* mutation) a population will follow—and how persistently it will speciate?**
+
+To test that narrower question without repeating established Plasticity-Led Evolution prior art (Waddington, 1953; West-Eberhard, 2003; Kirschner & Gerhart, 2005; Levis & Pfennig, 2016), the companion Track 2 research note [`evidence/architectural_propensity_in_ple.md`](./evidence/architectural_propensity_in_ple.md) formalizes the quasi-static core layers of Strata 4–6 as an external developmental operator acting on fast genetic and environmental inputs:
+
+$$
+P = \mathcal{D}[f(G, E)]
+$$
+
+paired with a pre-registered comparative index—*Architectural Accommodation Propensity* ($\mathcal{A}\_D = \alpha\_{\text{mod}} \cdot \beta\_{\text{buf}} \cdot \gamma\_{\text{coup}}$)—six falsification criteria designed to separate $P = \mathcal{D}[f(G, E)]$ from the weaker form $P = f(D, G, E)$, and a minimal numerical benchmark illustrating low-rank variance compression and buffer disruption ([`simulations/operator_d_knockout.md`](./simulations/operator_d_knockout.md) · [`simulations/operator_d_knockout.py`](./simulations/operator_d_knockout.py)). Whether future quantitative tests corroborate, narrow, or refute that operator factorization, shifting the question from isolated textbook traits to **measurable regulatory architecture** puts evolutionary pedagogy back in step with living biology.
+
+---
+
+## References
+
+*(Primary bibliography verified against the project planning document. Additional historical and supporting works cited in prose without full volume/page records here are flagged directly beneath the list for final pre-submission verification.)*
+
+* Abzhanov, A., Protas, M., Grant, B. R., Grant, P. R., & Tabin, C. J. (2004). Bmp4 and morphological variation of beaks in Darwin's finches. *Science*, 305(5689), 1462–1465.
+* Abzhanov, A., Kuo, W. P., Hartmann, C., Grant, B. R., Grant, P. R., & Tabin, C. J. (2006). The calmodulin pathway and evolution of elongated beak morphology in Darwin's finches. *Nature*, 442(7102), 563–567.
+* Baym, M., Lieberman, T. D., Kelsic, E. D., Chait, R., Gross, R., Yelin, I., & Kishony, R. (2016). Spatiotemporal microbial evolution on antibiotic landscapes. *Science*, 353(6304), 1147–1151.
+* Benton, M. J. (2014). *Vertebrate Palaeontology* (4th ed.). Wiley-Blackwell.
+* Bogert, C. M. (1949). Thermoregulation in reptiles, a factor in evolution. *Evolution*, 3(3), 195–211.
+* Carroll, S. B. (2005). *Endless Forms Most Beautiful: The New Science of Evo Devo*. W. W. Norton.
 * Davidson, E. H., & Erwin, D. H. (2006). Gene regulatory networks and the evolution of animal body plans. *Science*, 311(5762), 796–800.
-* Doolittle, W. F., & Sapienza, C. (1980). Selfish genes, the phenotype paradigm and genome evolution. *Nature*, 284(5757), 601–603.
 * Durrett, R., & Schmidt, D. (2008). Waiting for two mutations: With applications to regulatory sequence evolution and the limits of Darwinian evolution. *Genetics*, 180(3), 1501–1509.
-* Eigen, M. (1971). Selforganization of matter and the evolution of biological macromolecules. *Naturwissenschaften*, 58(10), 465–523.
 * Frankel, N., Davis, G. K., Vargas, D., Wang, S., Payre, F., & Stern, D. L. (2010). Phenotypic robustness conferred by apparently redundant transcriptional enhancers. *Nature*, 466(7305), 490–493.
-* Gould, S. J., & Lewontin, R. C. (1979). The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme. *Proceedings of the Royal Society of London B*, 205(1161), 581–598.
-* Grant, P. R., & Grant, B. R. (2006). Evolution of character displacement in Darwin’s finches. *Science*, 313(5784), 224–226.
+* Grant, P. R., & Grant, B. R. (2014). *40 Years of Evolution: Darwin's Finches on Daphne Major Island*. Princeton University Press.
 * Haldane, J. B. S. (1957). The cost of natural selection. *Journal of Genetics*, 55(3), 511–524.
-* Hutchison, C. A., Chuang, R. Y., Noskov, V. N., et al. (2016). Design and synthesis of a minimal bacterial genome. *Science*, 351(6280), aad6253.
-* Janz, N., & Nylin, S. (2008). The oscillation hypothesis of host-plant range and speciation. In *Specialization, Speciation, and Radiation: The Evolutionary Biology of Herbivorous Insects* (pp. 203–215). University of California Press.
-* Kirschner, M. W., & Gerhart, J. C. (2005). *The Plausibility of Life: Resolving Darwin’s Dilemma*. Yale University Press.
-* Lack, D. (1947). *Darwin’s Finches*. Cambridge University Press.
-* Lamichhaney, S., Berglund, J., Almén, M. S., et al. (2015). Evolution of Darwin’s finches and their beaks revealed by genome sequencing. *Nature*, 518(7539), 371–375.
+* Hutchison, C. A., et al. (2016). Design and synthesis of a minimal bacterial genome. *Science*, 351(6280), aad6253.
+* Janz, N., & Nylin, S. (2008). The oscillation hypothesis of host-plant range and speciation. In *Specialization, Speciation, and Radiation* (pp. 203–215). University of California Press.
+* Kirschner, M. W., & Gerhart, J. C. (2005). *The Plausibility of Life: Resolving Darwin's Dilemma*. Yale University Press.
+* Lack, D. (1947). *Darwin's Finches*. Cambridge University Press.
+* Lamichhaney, S., Berglund, J., Almén, M. S., Maqbool, K., Grabherr, M., Martinez-Barrio, A., ... & Andersson, L. (2015). Evolution of Darwin's finches and their beaks revealed by genome sequencing. *Nature*, 518(7539), 371–375.
+* Lane, N., & Martin, W. (2010). The energetics of genome complexity. *Nature*, 467(7318), 929–934.
+* Levis, N. A., & Pfennig, D. W. (2016). Evaluating 'plasticity-first' evolution in nature: Key criteria and empirical approaches. *Trends in Ecology & Evolution*, 31(7), 563–574.
 * Losos, J. B. (2009). *Lizards in an Evolutionary Tree: Ecology and Adaptive Radiation of Anoles*. University of California Press.
-* Lupiáñez, D. G., Kraft, K., Heinrich, V., et al. (2015). Disruptions of topological chromatin domains cause pathogenic rewiring of gene-enhancer interactions. *Cell*, 161(5), 1012–1025.
-* Margulis, L. (1970). *Origin of Eukaryotic Cells*. Yale University Press. (Originally published as Sagan, L., 1967, *Journal of Theoretical Biology*, 14(3), 225–274).
-* Maynard Smith, J., & Szathmáry, E. (1995). *The Major Transitions in Evolution*. W. H. Freeman.
-* Mayr, E. (1959). Where are we? *Cold Spring Harbor Symposia on Quantitative Biology*, 24, 1–14.
-* Ohno, S. (1970). *Evolution by Gene Duplication*. Springer-Verlag.
+* Lupiáñez, D. G., et al. (2015). Disruptions of topological chromatin domains cause pathogenic re-wiring of gene-enhancer interactions. *Cell*, 161(5), 1012–1025.
+* Lynch, M. (2007). *The Origins of Genome Architecture*. Sinauer Associates.
+* Lynch, M., & Marinov, G. K. (2015). The bioenergetic costs of a gene. *Proceedings of the National Academy of Sciences*, 112(51), 15690–15695.
+* Mayr, E. (1963). *Animal Species and Evolution*. Harvard University Press.
 * Ohno, S. (1972). So much "junk" DNA in our genome. *Brookhaven Symposia in Biology*, 23, 366–370.
-* Orgel, L. E., & Crick, F. H. (1980). Selfish DNA: The ultimate parasite. *Nature*, 284(5757), 604–607.
-* Osterwalder, M., Barozzi, I., Tissières, V., et al. (2018). Enhancer redundancy provides phenotypic robustness in mammalian development. *Nature*, 554(7691), 239–243.
-* Pelletier, J. F., Sun, L., Wise, K. S., et al. (2021). Genetic requirements for cell division in a genomically minimal cell. *Cell*, 184(9), 2430–2440.
-* Raup, D. M., & Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science*, 215(4539), 1501–1503.
+* Osterwalder, M., et al. (2018). Enhancer redundancy provides phenotypic robustness in mammalian development. *Nature*, 554(7691), 239–243.
+* Pelletier, J. F., et al. (2021). Genetic requirements for cell division in a genomically minimal cell. *Cell*, 184(9), 2430–2440.
 * Rutherford, S. L., & Lindquist, S. (1998). Hsp90 as a capacitor for morphological evolution. *Nature*, 396(6709), 336–342.
-* Shubin, N., Tabin, C., & Carroll, S. (2009). Deep homology and the origins of evolutionary novelty. *Nature*, 457(7231), 818–823.
-* Ureña, E., Manjón, C., Franch-Marro, X., & Martín, D. (2014). Transcription factor E93 specifies adult metamorphosis in hemimetabolous and holometabolous insects. *Proceedings of the National Academy of Sciences*, 111(19), 7024–7029.
-* Waddington, C. H. (1942). Canalization of development and the inheritance of acquired characters. *Nature*, 150(3811), 563–565.
+* Waddington, C. H. (1953). Genetic assimilation of an acquired character. *Evolution*, 7(2), 118–126.
 * West-Eberhard, M. J. (2003). *Developmental Plasticity and Evolution*. Oxford University Press.
 * Wilkins, A. S., Wrangham, R. W., & Fitch, W. T. (2014). The "domestication syndrome" in mammals: A unified explanation based on neural crest cell behavior and genetics. *Genetics*, 197(3), 795–808.
 * Wimsatt, W. C. (1986). Developmental constraints, generative entrenchment, and the innate-acquired distinction. In *Integrating Scientific Disciplines* (pp. 185–208). Martinus Nijhoff.
+
+**Additional citations referenced in prose (verify full bibliographic metadata before formal submission):** Baldwin (1896), Bush (1969), Carroll (2016, *The Serengeti Rules*), D'Costa et al. (2011), Darwin (1859), Doolittle & Sapienza (1980), Eigen (1971), Gregory ("Onion Test"), Kimura (1968), Lewontin (1983), Margulis (1967), Mayr (1942), Muller (1927), Nóbrega et al. (2004), Odling-Smee/Laland/Feldman (*Niche Construction*), Orgel & Crick (1980), Raup & Sepkoski (equilibrium diversity models), Rubin et al. (2022), Shubin/Tabin/Carroll (deep homology), and Waddington (1942).
