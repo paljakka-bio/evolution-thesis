@@ -243,7 +243,7 @@ Two measurable signatures directly test whether the core–periphery factorizati
 
 ## 7. Model Discrimination Matrix
 
-Rigorous evaluation must distinguish not only against the outdated flat lookup table ($P = f(G, E)$), but across **four competing explanatory tiers**:
+Rigorous evaluation must distinguish not only against the outdated flat lookup table $P = f(G, E)$, but across **four competing explanatory tiers**:
 
 | Empirical Outcome | Unrestricted / Irreducible $\Phi(G, E)$ | Descriptive $P = f(D, G, E)$ Only | Local Core–Periphery Only (Milocco & Uller) | Full Operator + Barrier Coupling ($\mathcal{A}\_D$) |
 | :--- | :--- | :--- | :--- | :--- |
