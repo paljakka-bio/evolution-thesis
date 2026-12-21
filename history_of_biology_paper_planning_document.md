@@ -6,21 +6,42 @@ title: Master Planning Document — Beyond Beanbag Gradualism
 
 # Master Planning Document: Beyond Beanbag Gradualism
 
-**Discipline:** History and Philosophy of Biology (HPS) & Theoretical Evolutionary Developmental Biology  
-**Target Venues:** *Journal of the History of Biology* · *Studies in History and Philosophy of Biological and Biomedical Sciences* · *Biological Theory*  
-**Status:** Synced Working Blueprint (Post-Validation Audit, Strata 1–7 Unified, Track 2 Formalized as $\mathcal{A}\_D$)
+**Discipline:** History and Philosophy of Biology (HPS) and Theoretical Evolutionary Developmental Biology  
+**Target Venues (Track 1 / Future Sequels):** *Journal of the History of Biology* · *Studies in History and Philosophy of Biological and Biomedical Sciences* · *Biological Theory*  
+**Status:** Post-Audit Reset (Track 1 Active Priority · Track 2 v1 Frozen as Audited Pilot · Solo v2 Paused Pending Specialist Review)
 
 ---
 
-## 1. Strategic Repositioning: Separating the Two Tracks
+## Provenance and Verification Boundary
 
-A scientific validation review of the initial draft showed that combining a historical critique of textbook pedagogy with claims of a brand-new evolutionary law created unnecessary vulnerabilities. The repository is organized into **two distinct, mutually reinforcing tracks**:
+To maintain scientific honesty outside traditional peer review, authorship and verification status are separated explicitly by track:
 
-1. **Track 1 — Core History & Philosophy of Biology Critique (Main Manuscript, Refutations, and Evidence):**
+* **Track 1 — Core HPS Thesis, Refutations, and Project Direction (*Human-led, AI-assisted*):** Conceptual direction, framing, editorial decisions, and scope boundaries are human-led. Literature synthesis and prose were drafted and revised iteratively with AI assistance; primary-source citation and figure verification remain active in **Step 6**.
+* **Track 2 — Dynamical ODE Simulation and Formal Analysis (*AI-led, human-assisted*):** The mathematical formulation, RK4 solver, and diagnostic metrics were proposed and executed by AI. The human author does not independently certify the numerical correctness or biological realism of the simulation. Following an external AI technical audit (`review.txt`), **v1 is frozen transparently as an illustrative pilot** for independent specialist inspection rather than expanded solo.
+
+---
+
+## 1. Strategic Repositioning and Current Assessment
+
+Two external reviews—an initial scientific validation review and a subsequent mathematical/code audit of the Track 2 ODE (`review.txt`)—refined the project around a clear division of labor and an honest assessment of what is working versus what has reached a solo limit:
+
+1. **What Works (Track 1 — Core HPS Critique and Science Translation):**
    * **Primary Claim:** Introductory biology textbooks and popular evolutionary narratives remain disproportionately anchored in mid-twentieth-century Modern Synthesis idealizations (1930s–1970s)—often termed "beanbag genetics"—which bracketed embryology and cellular organization for mathematical tractability. Contemporary evolutionary biology (Evo-Devo, regulatory genomics, and Plasticity-Led Evolution) already operates with richer, reciprocal causation.
    * **Working Hypothesis:** Across deep time, life repeatedly stabilized an underlying foundation and layered a decoupling regulatory mechanism on top of it—originally resolving immediate survival or structural bottlenecks, then supplying reusable toolkits across **nested branches of the tree of life** (*life built the tools first, multiple times*).
-2. **Track 2 — Theoretical Extension Note (`evidence/architectural_propensity_in_ple.md` & `simulations/`):**
-   * **Primary Claim:** Situates the project's architecture-first intuition inside established Plasticity-Led Evolution (PLE) literature (Waddington, West-Eberhard, Kirschner & Gerhart, Levis & Pfennig) and isolates one narrower, falsifiable hypothesis: **whether quasi-invariant core regulatory architecture acts as a structured operator $\mathcal{D}$ in $P = \mathcal{D}[f(G, E)]$ that predicts when a lineage diverges via plasticity-led accommodation rather than standing or *de novo* genetic variation.**
+   * **Independent Convergence as Validity:** Discovering that key architectural intuitions already appear in advanced 2020s biology (especially core–periphery G–P map theory) validates the conceptual direction rather than undermining Track 1—turning the project's strongest differentiator into an **accessible science-translation bridge** connecting textbook pedagogy to active 2024–2026 theory.
+2. **What Reached a Limit (Track 2 — Custom Formal Math and Solo ODE Expansion):**
+   * **Extant Math Already Covers the Shorthand:** Writing $P = \mathcal{D}[f(G, E)]$ is mathematically equivalent to the general umbrella schema $P = \Phi(G, E)$ unless strict structural restrictions are imposed—and even then, theoretical biology already deploys mature dynamical frameworks, including tensor expansions (Rice, 2002), structural/neutral-network G–P maps, GRN alignment models, Evo-Devo Dynamics, and **2024–2026 core–periphery two-step decompositions** (Gallo et al., 2024; Milocco & Uller, 2024, 2026; Milocco, 2026).
+   * **Verification Bottleneck (Beyond Timeouts):** Research-environment timeouts slowed iteration, but the deeper constraint is **independent verification**: the AI audit of `core_periphery_grn_ode.py` caught subtle algebraic and wiring errors that looked plausible on a casual read (detailed in Section 6.D). Without direct human mathematical verification or a computational collaborator, running solo AI-led ODE expansions raises error risk faster than insight.
+   * **Honest Scope ("Niche Finding" as Rigor):** Narrowing the remaining open claim to a tight, falsifiable seam in active literature is not a setback—it is the difference between a dismissible manifesto and a question a specialist can actually evaluate.
+
+### Strategic Avenue Comparison
+
+| Avenue | Core Value / Originality | Solo Verification Risk | Remaining Effort | Current Decision |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Finish & Open Up Track 1 (HPS + Visual/Interactive Layer)** | High — bridges mid-century textbook myths and modern Evo-Devo for mixed open-internet readers. | Low — citations and figures check directly against primary papers. | Moderate (Step 6 audit, cleanup queue, Step 7 visuals). | **Active Priority #1** |
+| **2. Science-Translation Bridge on 2020s Core–Periphery Evo-Devo** | High — few accessible syntheses translate 2024–2026 $\boldsymbol{\lambda}$-parameter & two-step decomposition papers alongside *Hox* scaffolding. | Low–moderate — faithfully explaining published papers rather than proving new theorems. | Moderate (sync `architectural_propensity_in_ple.md` & plain-language explainer). | **Active Priority #2** |
+| **3. Track 2 Formal Math / `core_periphery_grn_ode_v2.py` & Route Theorem** | Potentially novel in narrow seams (Priority 5, barrier coupling, route prediction). | **High** — requires verifying dynamical systems, bifurcation analysis, and overlap with Milocco (2026). | High (rebuilt simulations, pop-gen coupling, pilot clade data). | **Freeze v1; pause solo; pitch 2-page ask to specialist** |
+| **4. New Standalone Essays (Behavioral Drive & "Blueprint" Historiography)** | Moderate–high — natural HPS extensions of the layered-architecture thesis. | Low — qualitative HPS and literature synthesis. | Moderate per essay. | **Parked sequel queue (after Track 1 ships)** |
 
 ---
 
@@ -33,7 +54,7 @@ A scientific validation review of the initial draft showed that combining a hist
 
 ---
 
-## 3. Scientific Validation Audit & Remediation Matrix
+## 3. Scientific Validation Audit & Remediation Matrix (Track 1)
 
 | Review Finding | Why It Matters | Mandatory Remediation Across Repository |
 | :--- | :--- | :--- |
@@ -51,84 +72,109 @@ A scientific validation review of the initial draft showed that combining a hist
 
 ## 4. Revised Master Abstract (HPS & Nested Tree-of-Life Framing)
 
-> Introductory biology textbooks frequently portray adaptive evolution as an externalist sequence in which isolated traits change piecemeal under environmental pressure. As a work of history and philosophy of biology, this manuscript argues that this pedagogical caricature preserves a mid-twentieth-century artifact of the early Modern Synthesis—which bracketed cellular architecture and embryology for mathematical tractability—rather than contemporary evolutionary research. Modern biology already incorporates standing variation, polygenic adaptation, cis-regulatory evolution, introgression, and developmental plasticity. As a working hypothesis and synthesis, this paper examines a recurring empirical pattern: the mechanisms enabling rapid adaptation consistently prove older, sturdier, and more reusable than the divergence events they drive. Across deep time, life repeatedly resolved immediate biochemical, structural, or developmental bottlenecks by retaining reliable foundations and layering decoupling mechanisms on top—from RNA-based peptide synthesis and archival DNA, to dynamic cellular scaffolding and organelles, to non-coding regulatory architecture (balanced against neutral drift), conserved *Hox* coordinate systems, and clade-specific life-cycle or physiological controls. Mapped onto nested branches of the tree of life, these sequential layers helped lineages expand into and subdivide ecological space while natural selection causally filtered viability and stabilized adaptive states—with boundary conditions such as the Bogert effect—and point toward a narrower, formally testable operator extension in plasticity-led evolution ($P = \mathcal{D}[f(G, E)]$).
+> Introductory biology textbooks frequently portray adaptive evolution as an externalist sequence in which isolated traits change piecemeal under environmental pressure. As a work of history and philosophy of biology, this manuscript argues that this pedagogical caricature preserves a mid-twentieth-century artifact of the early Modern Synthesis—which bracketed cellular architecture and embryology for mathematical tractability—rather than contemporary evolutionary research. Modern biology already incorporates standing variation, polygenic adaptation, cis-regulatory evolution, introgression, and developmental plasticity. As a working hypothesis and synthesis, this paper examines a recurring empirical pattern: the mechanisms enabling rapid adaptation consistently prove older, sturdier, and more reusable than the divergence events they drive. Across deep time, life repeatedly resolved immediate biochemical, structural, or developmental bottlenecks by retaining reliable foundations and layering decoupling mechanisms on top—from RNA-based peptide synthesis and archival DNA, to dynamic cellular scaffolding and organelles, to non-coding regulatory architecture (balanced against neutral drift), conserved *Hox* coordinate systems, and clade-specific life-cycle or physiological controls. Mapped onto nested branches of the tree of life, these sequential layers helped lineages expand into and subdivide ecological space while natural selection causally filtered viability and stabilized adaptive states—with boundary conditions such as the Bogert effect—and point specialists toward narrower, formally testable open seams inside modern core–periphery G–P map theory.
 
 ---
 
 ## 5. Section-by-Section Blueprint (`beyond_beanbag_gradualism_draft_manuscript.md`)
 
-Anchored to **Core Thesis and Six-Chapter Roadmap** (replacing the earlier "Red Thread" title), following **Strata 1–5** in Chapter 2 and **Strata 6–7** in Chapter 3 to match `evidence/repeating_strata_of_plasticity.md` exactly:
+Anchored to **Core Thesis and Six-Chapter Roadmap**, following **Strata 1–5** in Chapter 2 and **Strata 6–7** in Chapter 3 to match `evidence/repeating_strata_of_plasticity.md` exactly:
 
 * **Chapter 1 — The Causal Illusion:** Contrasts mid-century textbook pedagogy (beanbag genetics, strict allopatry, Lack 1947, early "junk DNA" dismissals) against modern evolutionary theory and frames the puzzles around adaptive mechanisms that consistently predate the divergences they drive.
 * **Chapter 2 — The Architecture of Reliability (*Strata 1–5*):** Climbs through the root of cellular life, pre-eukaryotic (*Asgard*-grade) cells, and the eukaryotic branch:
   1. *Informational Decoupling:* Catalytic RNA $\to$ ribosomal peptides $\to$ archival double-stranded DNA (Eigen's error threshold).
   2. *Dynamic Cellular Architecture:* Dynamic membranes, actin/tubulin cytoskeletons, and ESCRT remodeling (*Asgard* grade).
-  3. *Bioenergetic & Nuclear Compartmentalization:* Mitochondria/plastids and nuclear envelope (Lane & Martin 2010 alongside Lynch & Marinov 2015).
+  3. *Bioenergetic and Nuclear Compartmentalization:* Mitochondria/plastids and nuclear envelope (Lane & Martin 2010 alongside Lynch & Marinov 2015).
   4. *Non-Coding Regulatory Architecture:* Enhancers, shadow enhancers, splicing, and TADs balanced against neutral sequence drift (Lynch 2007) and *Allium* polyploidy.
-  5. *Epigenetic Buffering & Capacitance:* DNA methylation, histone marks, small RNAs, and *Hsp90*—with taxon boundaries for mammalian two-wave erasure and selective-filtering caveats.
+  5. *Epigenetic Buffering and Capacitance:* DNA methylation, histone marks, small RNAs, and *Hsp90*—with taxon boundaries for mammalian two-wave erasure and selective-filtering caveats.
 * **Chapter 3 — Internal Developmental Filtering and Phenotypic Modularity (*Strata 6–7*):** Extends the nested branching sequence into metazoans/bilaterians (Stratum 6 base) and derived clades such as Holometabola and Vertebrata (Stratum 6 derived and Stratum 7), replacing "Two-Stage Quality Gate" with **internal viability selection** followed by **external ecological selection** across spatial (*Hox*, Deep Homology, *BMP4*, *Calmodulin*), temporal (*Kr-h1* $\to$ *E93* metamorphosis), neuro-behavioral (neural crest hypothesis flagged as debated), and somatic/physiological axes (endothermy, V(D)J recombination). Clarifies that "~35 animal phyla" is a taxonomic convention.
 * **Chapter 4 — Pioneering Niches Outward:** Frames plasticity-first / architecture-first divergence as a conditional route bounded by the **Bogert effect**. Integrates the modern Darwin's finches synthesis (`refutations/finches_beaks.md`), *Rhagoletis* and Janz & Nylin's Oscillation Hypothesis, and convergent *Anolis* ecomorph radiations.
 * **Chapter 5 — Macroevolutionary Tempo and Diversification:** Interprets Benton's post-extinction vertebrate curves through **competitive release interacting with clade-specific key innovations**, noting clade heterogeneity and sampling biases (Pull of the Recent), alongside historical and comparative falsifiability tests.
-* **Chapter 6 — Synthesis and Open Research Path:** Reconciles population genetics with developmental architecture in HPS terms and links cleanly to the Track 2 operator hypothesis (`evidence/architectural_propensity_in_ple.md` and `simulations/operator_d_knockout.md`).
+* **Chapter 6 — Synthesis and Open Research Path:** Reconciles population genetics with developmental architecture in HPS terms. Treats $P = \mathcal{D}[f(G, E)]$ strictly as a **pedagogical contrast** against flat textbook cartoons and routes specialists directly to the core–periphery Track 2 framing in `evidence/architectural_propensity_in_ple.md` and the audited v1 pilot in `simulations/`.
 
 ---
 
-## 6. Track 2 Research Avenue: Plasticity-Led Evolution & *Architectural Accommodation Propensity* ($\mathcal{A}\_D$)
+## 6. Track 2: Core–Periphery G–P Map Positioning, $\mathcal{A}\_D$, and v1 Audit
 
-### A. Grounding in Established PLE Prior Art
-Explicitly situated within **Waddington (1942, 1953)** (canalization and genetic assimilation), **West-Eberhard (2003)** (phenotypic and genetic accommodation), **Kirschner & Gerhart (2005)** (facilitated variation), and **Levis & Pfennig (2016)** (four empirical criteria for testing PLE in natural populations).
+### A. Situating the Project Inside Extant Theory (Correcting Earlier Overstatement)
+* **Beyond $G + E + G \times E$:** Standard quantitative-genetic variance partitioning is only the introductory surface. Theoretical biology already models general G–P maps $P = \Phi(G, E)$ through multivariate tensor expansions (Rice, 2002), structural/neutral-network maps (Wagner & Altenberg, 1996; Manrubia et al., 2021), GRN plasticity/alignment simulations (Draghi & Whitlock, 2012; Ng & Kinjo, 2023), recursive Evo-Devo Dynamics (Alberch, 1991; González-Forero, 2023, 2026 preprint), empirical low-rank G–P–F factorization (Kinsler et al., 2020; Petti et al., 2023; Ghosh et al., 2026), and **core–periphery two-step decompositions** (Gallo et al., 2024; Milocco & Uller, 2024, 2026; Milocco, 2026).
+* **Canonical PLE Prior Art:** Waddington (1942, 1953), West-Eberhard (2003), Kirschner & Gerhart (2005), and Levis & Pfennig (2016).
+* **Upgraded Core–Periphery Notation:** Rather than defending $P = \mathcal{D}[f(G, E)]$ as a standalone law (which collapses onto $\Phi(G, E)$ unless constrained), Track 2 adopts the tighter subclass inside $\Phi(G, E)$ aligned with Gallo et al. (2024) and Milocco & Uller (2024, 2026):
 
-### B. Formalizing the Operator Model & $\mathcal{A}\_D$ *(Unified from earlier $\Psi\_A$)*
+$$
+P = \mathcal{D}_{\text{core}}\!\bigl(\mathbf{x}_0,\, \boldsymbol{\lambda}_{\text{periph}}(G_{\text{periph}}, E, \epsilon)\bigr)
+$$
 
-1. **Three Formulations of the Genotype-to-Phenotype Map:**
-   * **$P = f(G, E)$** *(Outdated as causal theory):* Collapses development into an opaque black box; useful for short-term heritability accounting, not for explaining how coordinated novelty arises.
-   * **$P = f(D, G, E)$** *(Structurally under-specified):* Recognizes development ($D$) as a variable, but treats deeply conserved architecture on the same flat footing as fast-fluctuating alleles and cues, leaving causal order unconstrained.
-   * **$P = \mathcal{D}[f(G, E)]$** *(Falsifiable operator hypothesis):* Under timescale separation between fast peripheral inputs ($u = f(G\_{\text{periph}}, E) \in \mathbb{R}^N$) and quasi-invariant core architecture ($\mathcal{D} = \mathcal{D}\_{G\_{\text{core}}}$), $\mathcal{D}$ exhibits **low-rank projection**, **non-trivial null space** ($\ker(\mathcal{D}) \neq \{0\}$), **internal viability restriction** ($\Omega\_{\text{viable}}$), and **piecewise nonlinear thresholds** (categorical plasticity). Stabilizing an induced state then proceeds via **input substitution** ($f(G\_1, E\_0) \approx f(G\_0, E\_1)$) rather than rewriting $\mathcal{D}$.
+  Here peripheral alleles ($G\_{\text{periph}}$), environmental cues ($E$), and developmental noise ($\epsilon$) shift origin-agnostic **developmental parameters** ($\boldsymbol{\lambda}\_{\text{periph}}$) and initial/boundary conditions ($\mathbf{x}\_0$), while the conserved core $\mathcal{D}\_{\text{core}}$ channels perturbations through its Jacobian $\mathbf{A}$—accounting for sensitivity-vector clustering **and** real outlier parameters (e.g., epithelial growth rate in tooth morphogenesis; pigmentation gene *BCO2*) across Milocco's (2026) three timescale coarse-grainings (*short-term quantitative genetics*, *adjacent possible*, and *global possible*).
 
-2. **Defining *Architectural Accommodation Propensity* ($\mathcal{A}\_D$):** A pre-registered, multiplicative comparative index capturing how collapse in any single factor stalls plasticity-led speciation (capturing the Bogert effect when $\gamma\_{\text{coup}} \approx 0$):
+### B. Three Open Seams and Priority 5 (Why Track 2 Remains Narrow but Honest)
+Track 2 focuses strictly on what published core–periphery models do not yet resolve:
+1. **Bifurcation Geometry to Speciation (Barrier Coupling):** Linking multistable folds and $\boldsymbol{\lambda}$-space input substitution to ecological/reproductive feedback ($\gamma\_{\text{repro}}$) to separate Bogert-effect stasis from rapid barrier coupling.
+2. **Factorizability-Breakdown Diagnostics:** Measuring when core–periphery factorization fails under perturbation via paired effective dimensionality ($d\_{\text{eff}}$), sensitivity angle spread ($\bar{\theta}$), off-axis leak ratio ($\lVert \mathbf{r}\_{\perp} \rVert / \lVert \Delta\mathbf{x} \rVert$), and subspace overlap across $\mathrm{col}(J\_G\Phi)$, $\mathrm{col}(J\_E\Phi)$, and $\mathrm{col}(J\_{\epsilon}\Phi)$.
+3. **Pre-Registered Route Prediction ($\mathcal{A}\_D$) and Priority 5:** Operationalizing *Architectural Accommodation Propensity* ($\mathcal{A}\_D = \alpha\_{\text{mod}} \cdot \beta\_{\text{buf}} \cdot \gamma\_{\text{repro}}$; **standardized from earlier $\Psi\_A$ and $\gamma\_{\text{coup}}$**) alongside the sharpest mathematical question surfaced by `review.txt` (**Priority 5**):
 
-   $$
-   \mathcal{A}_D = \alpha_{\text{mod}} \cdot \beta_{\text{buf}} \cdot \gamma_{\text{coup}}
-   $$
+$$
+\frac{\partial \mathbf{z}^*}{\partial \boldsymbol{\lambda}} = -J_{\text{core}}^{-1}\frac{\partial F}{\partial \boldsymbol{\lambda}}
+$$
 
-   * **$\alpha\_{\text{mod}}$ *(Attractor Accessibility / Low-Rank Modularity)*:** Enhancer modularity, TAD insulation, and bistable switch motifs projecting continuous perturbations onto discrete, viable states.
-   * **$\beta\_{\text{buf}}$ *(Cryptic Capacitance)*:** Shadow-enhancer redundancy, *Hsp90* buffering, and standing regulatory variation held inside $\ker(\mathcal{D})$.
-   * **$\gamma\_{\text{coup}}$ *(Ecological-Reproductive Coupling)*:** Pleiotropic or behavioral coupling between the induced phenotype and habitat choice or assortative mating cues (Bogert-effect escape).
+   > *Under what exact conditions does proximity to regulatory instability (one slow eigenmode of $J\_{\text{core}}$) simultaneously increase phenotypic response alignment **and** alter the strength and duration of selection for constitutive genetic accommodation?*
 
-3. **Core Falsifiable Prediction (Barrier Coupling and Speciation Tempo):**
-   > *At matched ecological divergence, effective population size ($N\_e$), divergence time, geography, and standing genetic variation, lineages possessing high pre-registered $\mathcal{A}\_D$ (ancestral categorical reaction norms and modular regulatory switches) will exhibit faster genetic accommodation, stronger reproductive barrier coupling, and more persistent speciation than sister lineages diverging primarily via polygenic standing variation or de novo coding mutations.*
+### C. Six-Test Empirical Protocol (Conceptual Prospectus)
+Retained inside `evidence/architectural_propensity_in_ple.md` as the target empirical roadmap: (1) Pre-registered network topology and sensitivity-angle test; (2) Regulatory-buffer perturbation / knockout test; (3) Ancestral-state proxy reconstruction and input-substitution test; (4) Matched-route experimental evolution; (5) Comparative sister-clade modeling (HiSSE, $F\_{ST}$, $d\_{XY}$); and (6) Competing-model route inference across *de novo*, standing-variation, introgression, PLE, and neutral models. *Tractable systems:* threespine sticklebacks, *Spea* spadefoot toads, African rift-lake cichlids, *Rhagoletis* and nymphalid butterflies, *Saccharomyces* yeast, parallel plant ecotypes, and *Geospiza* finches.
 
-### C. Six-Test Empirical Protocol, Model Discrimination & Benchmark
+### D. Track 2 v1 AI Audit Log and Freeze Policy (`simulations/`)
+The independent AI audit (`review.txt`) of the v1 ODE prototype (`core_periphery_grn_ode.py`) verified core algebra and uncovered six concrete defects beyond our initial limitations list—triggering the decision to **freeze v1 honestly as an audited pilot** and pause solo development of `v2`:
 
-1. **Pre-Registered Network Topology Test:** Measure architectural features of $\mathcal{D}$ (*Hox* ordering, TAD insulation, shadow enhancers, bistable GRN motifs) *before* examining radiation outcomes to predict expected attractors, thresholds, and cis-regulatory loci.
-2. **Architecture-Disablement / Buffer Knockout Test:** Disrupt $\mathcal{D}$ directly (shadow-enhancer deletion, TAD inversion, or *Hsp90* inhibition) and measure whether $\ker(\mathcal{D})$ shrinks and phenotypic variance spikes into unstructured malformations.
-3. **Ancestral-State Proxy Reconstruction:** Verify in ancestral proxy lineages that derived constitutive traits existed as environmentally induced states prior to genetic fixation.
-4. **Matched-Route Experimental Evolution:** Subject populations with matched genetic variation but differing regulatory architecture to identical divergent selection, comparing accommodation tempo and parallelism.
-5. **Comparative Sister-Clade Modeling:** Apply state-dependent diversification models (HiSSE) and genomic scans ($F\_{ST}$ and $d\_{XY}$) across sister clades differing in modularity while controlling for divergence time, $N\_e$, gene flow, and geography.
-6. **Competing-Model Inference:** Fit *de novo* mutation, polygenic standing variation, hybrid introgression, $\mathcal{D}$-mediated plasticity-led accommodation, and neutral models against identical genomic and phenotypic datasets.
+| Audit Item | Exact Finding (`review.txt`, re-verified) | Action for v1 Freeze |
+| :--- | :--- | :--- |
+| **1. Exact linear dependence** | Because $(g\_{\text{bias}}, g\_{\text{rep}})$ add $(1, 0)$ and $(0, 1)$ directly to $(\dot{x}\_0, \dot{x}\_1)$, the chain rule forces $\mathbf{s}\_E = \mathbf{s}\_{g\_{\text{bias}}} - 0.35\mathbf{s}\_{g\_{\text{rep}}}$ and $\mathbf{s}\_{\epsilon} = 0.60\mathbf{s}\_{g\_{\text{bias}}} - 0.30\mathbf{s}\_{g\_{\text{rep}}}$. "8 perturbation directions" collapse to at most 6 independent pathways. | Relabel as **dependent perturbation directions**. |
+| **2. `coop` mislabeling** | `coop` scales feedback amplitude ($a\_{\text{core}} = r\_{\text{core}} = 2.6\alpha\_{\text{buf}}(1 + 0.35 c\_{\text{coop}})$), while the Hill exponent stays fixed at $n = 4$. | Document as `feedback_amplitude_modifier` (not cooperativity). |
+| **3. Unproven bifurcation & invalid separatrix** | Single-start sweep to $T = 14$ shows a *finite-time switch-like response*, not proven bistability or a saddle-node bifurcation. On $x\_0 = x\_1$ (baseline genetics), $\dot{x}\_0 - \dot{x}\_1 = -0.10 + 1.35\lambda\_E$ ($-0.10$ at $\lambda\_E = 0$), so it is not an invariant separatrix. | Downgrade to **finite-time switch-like response**; remove $x\_0 = x\_1$ separatrix claim. |
+| **4. Linear feedforward block & wired outlier** | Downstream $(x\_2, x\_3, x\_4)$ is a purely feedforward linear block with strictly negative eigenvalues ($-0.564, -1.195, -1.241$ at $k = 1.0$; $-0.933, -1.010, -1.057$ at $k = 0.10$). `g_out` enters only $\dot{x}\_5$, guaranteeing sensitivity $(0, 0, 0, 1 - e^{-T})^\top$ by wiring. | Relabel as **structurally isolated outlier**. |
+| **5. Hard-coded Bogert penalty** | Multiplying selection distance by $0.15$ multiplies the Gaussian exponent penalty by $0.15^2 = 0.0225$ (a **97.75% reduction**, widening effective $\sigma\_s$ from $0.90$ to $6.00$). Shielding is imposed exogenously, not generated endogenously. | Relabel as **exogenously attenuated-selection control**. |
+| **6. Prior-art overlap (Milocco 2026)** | Milocco (2026) already couples a two-gene mutual-repression switch, low-dimensional accessibility, core–periphery separation, and simulated population evolution. | Cite explicitly; do not claim novelty for the mutual-repression core itself. |
 
-* **Model Discrimination Criterion:** Evidence must distinguish not merely against $P = f(G, E)$, but *between* $P = f(D, G, E)$ and $P = \mathcal{D}[f(G, E)]$ via shared low-rank variance compression, input-substitution convergence onto identical discrete attractors, and dimensionality collapse upon buffer knockout.
-* **Tractable Model Systems:** Three-spined sticklebacks (*Gasterosteus aculeatus*), spadefoot toads (*Spea*), African rift-lake cichlids, host-shift insects (*Rhagoletis* and nymphalid butterflies), *Saccharomyces* yeast, parallel plant ecotypes, and Galápagos finches (*Geospiza*).
-* **Computational Benchmark:** [`simulations/operator_d_knockout.md`](./simulations/operator_d_knockout.md) and [`simulations/operator_d_knockout.py`](./simulations/operator_d_knockout.py) illustrate low-rank covariance compression ($\mathbf{\Sigma}\_P = \mathbf{D}\mathbf{\Sigma}\_u\mathbf{D}^\top$), null-space buffering, and buffer-knockout breakdown *(hand-coded toy demonstration; mechanistic evolving GRN simulation planned as future Track 2 upgrade)*.
+**Drift and Symbol Collisions to Clear During v1 Freeze:**
+* **Rationale vs. reviewed script drift:** Sync `simulations/core_periphery_grn_ode.md` to exact script values—**70 generations** (cue off 0–9, on 10–44, off 45–69; 35 on) instead of 65 gens (30 on); `sel_sd = 0.90` and Bogert `0.15×` (`0.0225` penalty factor) instead of `0.85` / `0.20×` (`0.04`); note classification metric (*fraction closer to $P\_2$ than $P\_1$*) vs. mean Euclidean error $\lVert P - P\_2 \rVert$; standardize underscore filename `core_periphery_grn_ode.py` (replacing hyphenated `core-periphery_grn_ode.py`).
+* **Symbol collision fix:** Rename `k_coup` $\to$ `k_tissue` (downstream lateral tissue coupling) and $\gamma\_{\text{coup}}$ $\to$ $\gamma\_{\text{repro}}$ (ecological–reproductive coupling inside $\mathcal{A}\_D$).
+* **Legacy toy demo:** Keep `operator_d_knockout.py`/`.md` renamed explicitly to `toy_linear_operator_benchmark.py`/`.md` (hand-coded non-emergent baseline).
+* **Pause rule on `v2`:** Do **not** build `core_periphery_grn_ode_v2.py` solo. Reopen ODE work only with a specialist reviewer or collaborator who can verify equilibria, Jacobian eigenvalues, hysteresis sweeps, true stable manifolds, and an unconfounded $2 \times 2$ evolutionary design (no exogenous Bogert penalty).
 
 ---
 
 ## 7. Repository Synchronization & Execution Checklist
 
-- [x] **Step 0 — Master Planning Document:** Synced `history_of_biology_paper_planning_document.md` with HPS repositioning, validation matrix, Track 2 operator equation $P = \mathcal{D}[f(G, E)]$, standardized symbol $\mathcal{A}\_D$, real filename `finches_beaks.md`, and `simulations/` links.
-- [x] **Step 1 — Standalone Refutations Remediation:**
-  - [x] `refutations/finches_beaks.md` *(Durrett–Schmidt scoped strictly to Lack 1947; ALX1/HMGA2 haplotypes and introgression integrated)*.
-  - [x] `refutations/junk_dna_accumulation_reductio.md` *(three-part taxonomy balanced against neutral drift and Lynch's Mutational Hazard Hypothesis)*.
-  - [x] `refutations/antibiotic_resistance_myth.md` *(resistance, tolerance, persisters, HGT, and stress-induced mutagenesis separated)*.
-  - [x] `refutations/fitness_and_the_two_halves_myth.md` *(causal selection restored; coupled ecological-reproductive traits and selection-rate math integrated)*.
-- [x] **Step 2 — Supporting Evidence Remediation:** `evidence/repeating_strata_of_plasticity.md` aligned to Strata 1–7 with heuristic framing, neutral-drift balance, and taxon caveats.
-- [x] **Step 3 — Main Manuscript Rewrite:** `beyond_beanbag_gradualism_draft_manuscript.md` rewritten across Chapters 1–6 anchored to nested branching decoupling layers on the tree of life.
-- [x] **Step 4 — Track 2 PLE Extension Note & Benchmark:** Drafted `evidence/architectural_propensity_in_ple.md`, `simulations/operator_d_knockout.md`, and `simulations/operator_d_knockout.py`.
-- [x] **Step 5 — Landing Pages Sync:** `index.md` and `README.md` synced to final filenames, Track 1/Track 2 framing, and $\mathcal{A}\_D$.
-- [ ] **Backlog — Minor Refutation Expansion:** Fold spatial-patchiness migration–selection limits and aposematism (warning coloration requiring pre-existing defensive chemistry/gregariousness) into `refutations/fitness_and_the_two_halves_myth.md`.
-- [ ] **Step 6 — Primary-Source & Bibliography Verification Pass:** Verify all incomplete references listed in Section 8.2 plus quoted empirical numbers (mutation rates, haplotype counts, geological dates, fold-changes) against primary papers; verify internal cross-links point to `finches_beaks.md`.
-- [ ] **Step 7 — Visual & Interactive Layer:** Slide deck and diagrams (nested tree-of-life strata map, sequential viability-to-ecological selection, and $P = \mathcal{D}[f(G, E)]$ funnel vs. scatter).
-- [ ] **Step 8 — Track 2 Mechanistic Simulation (Optional):** Build an evolving GRN / Boolean-network benchmark with selection, drift, migration, recombination, and assortative mating comparing all competing evolutionary routes.
+### Completed Baseline (Steps 0–5)
+- [x] **Step 0 — Master Planning Document:** Created and synced HPS repositioning, validation matrix, Strata 1–7, `finches_beaks.md`, and reset roadmap.
+- [x] **Step 1 — Standalone Refutations Remediation:** Updated `refutations/finches_beaks.md`, `junk_dna_accumulation_reductio.md`, `antibiotic_resistance_myth.md`, and `fitness_and_the_two_halves_myth.md`.
+- [x] **Step 2 — Supporting Evidence Remediation:** Aligned `evidence/repeating_strata_of_plasticity.md` to Strata 1–7 with heuristic framing, neutral-drift balance, and taxon caveats.
+- [x] **Step 3 — Main Manuscript Rewrite:** Rewrote `beyond_beanbag_gradualism_draft_manuscript.md` across Chapters 1–6 anchored to nested branching decoupling layers.
+- [x] **Step 4 — Track 2 Note & v1 Pilot Drafts:** Rewrote `evidence/architectural_propensity_in_ple.md` onto 2024–2026 core–periphery framing (patched `\mathrm{col}` fix in Section 6); drafted v1 ODE pilot and separated toy benchmark.
+- [x] **Step 5 — Landing Pages & Reset Sync:** Synced `history_of_biology_paper_planning_document.md` and `README.md` with Provenance Block, post-audit reset, v1 freeze policy, and symbol standardization (`k_tissue`, $\gamma\_{\text{repro}}$).
+
+### Active Priority Queue (Track 1 Ship + Track 2 Honest Freeze)
+- [ ] **Freeze Track 2 v1 Cleanly (Docs Only):**
+  - [ ] Confirm file renames in repo: `operator_d_knockout.*` $\to$ `toy_linear_operator_benchmark.*`, unify `core_periphery_grn_ode.py` (underscore), and commit `review.txt` + `assets/images/track2_synthesis_simulation.png` (if not yet pushed).
+  - [ ] Update `simulations/core_periphery_grn_ode.md` to exact script parameters (`70 gens`, `0.90`, `0.15×`), downgraded terminology table, "v1 AI Audit Summary" linking to `review.txt`, and `k_tissue` / $\gamma\_{\text{repro}}$ notation.
+  - [ ] Sync `index.md` and `evidence/architectural_propensity_in_ple.md` descriptions (`\gamma_{\text{coup}} \to \gamma_{\text{repro}}`, link to frozen v1 pilot + `toy_linear_operator_benchmark.*`, plain-language core–periphery bridge note).
+- [ ] **Step 6 — Primary-Source & Bibliography Verification Pass (Priority #1 for Credibility):**
+  - [ ] Verify all flagged citations and DOIs in Section 8.2 against primary publisher pages and PDFs, plus exact quoted figures (mutation rates, Rubin et al. haplotype count, geological dates, fold-changes).
+- [ ] **Minor Hygiene & Content Cleanup Queue:**
+  - [ ] Add spatial-patchiness migration–selection limits (keeping aposematism parked or folding both) in `refutations/fitness_and_the_two_halves_myth.md`.
+  - [ ] Grep entire repo for stale `darwins_finches_myth.md`, `Psi_A`, `operator_d_knockout`, `gamma_coup`, `k_coup`, and `core-periphery_grn_ode` references.
+  - [ ] Audit live GitHub Pages MathJax rendering (`https://paljakka-bio.github.io/evolution-thesis/`): no `\operatorname`, no raw `&` inside math spans, clean inline subscripts under kramdown.
+- [ ] **Step 7 — Visual & Interactive Layer (After Facts Lock):**
+  - [ ] **Tier A (Static Visual Plates):** Nested tree-of-life 7-stratum map, sequential viability-to-ecological selection diagram, $P = \mathcal{D}[f(G, E)]$ pedagogical funnel vs. flat scatter, and concise visual slide deck.
+  - [ ] **Tier B (Optional Flagship):** Standalone `explorable.html` pairing the accessible Track 1 prose with lightweight illustrative controls (explicitly labeled pedagogical / non-certified if embedding ODE playbacks).
+
+### Outreach, Paused Work & Parked Sequels
+- [ ] **Specialist Outreach (Two Tiny, Separate Asks):**
+  - [ ] *Track 1 (HPS / Evo-Devo scholar or science writer):* Send 2-page summary + flagship essay + provenance note asking *"Is our characterization of 1930s–1970s pedagogy fair, and where do empirical claims slip past the evidence?"*
+  - [ ] *Track 2 (G–P map / PLE theorist):* Send 2-page summary covering the narrow route-prediction / barrier-coupling / Priority 5 seam + frozen v1 audit asking *"Does this collapse onto existing work (e.g., Milocco 2026), or is this seam genuinely open?"*
+- [ ] **Paused Solo — Step 8 (`core_periphery_grn_ode_v2.py`):** On hold unless a specialist confirms Priority 5 is open and collaborates on verification.
+- [ ] **Parked Sequels (After Track 1 Ships):**
+  - [ ] *Sequel Essay A:* Cultural inheritance and learned behavior (Allan Wilson's "behavioral drive" and culture-to-gene canalization).
+  - [ ] *Sequel Essay B:* Historiography of textbook lag and the "blueprint" metaphor (why introductory texts stayed anchored to mid-century mutationism decades after Waddington, Margulis, and Kimura).
 
 ---
 
@@ -170,6 +216,8 @@ Explicitly situated within **Waddington (1942, 1953)** (canalization and genetic
 * Wimsatt, W. C. (1986). Developmental constraints, generative entrenchment, and the innate-acquired distinction. In *Integrating Scientific Disciplines* (pp. 185–208). Martinus Nijhoff.
 
 ### 8.2 Citations Pending Primary-Source Verification (Step 6)
+* **2024–2026 Core–Periphery & Two-Step G–P Map Literature** *(verify exact titles, authors, volumes, pages, and DOIs against publisher pages)*: Gallo et al. (2024, *Cell Systems* 15(9):790–807, DOI `10.1016/j.cels.2024.08.001`); Milocco & Uller (2024, *PNAS*, DOI `10.1073/pnas.2320413121`); Milocco & Uller (2026, *PNAS*, DOI `10.1073/pnas.2529820123`); Milocco (2026, *Evolutionary Journal of the Linnean Society* 5(1):kzag023, DOI `10.1093/evolinnean/kzag023`).
+* **Broader G–P Map & Track 2 Prior-Art Citations:** Alberch (1991); Chevin, Lande & Mace (2010); Draghi & Whitlock (2012); Gardner et al. (2000); Ghosh et al. (2026); González-Forero (2023, 2026 preprint); Kinsler et al. (2020); Manrubia et al. (2021); Muñoz (2022); Ng & Kinjo (2023); Oster & Alberch (1982); Petti et al. (2023); Price et al. (2003); Rice (2002); Wagner & Altenberg (1996).
 * **Antibiotic resistance (`refutations/antibiotic_resistance_myth.md`):** Balaban et al. (2019); D’Costa et al. (2011); Guerin et al. (2009); Levin-Reisman et al. (2017).
 * **Finches (`refutations/finches_beaks.md`):** Rubin et al. (2022) (verify exact haplotype count and journal details).
 * **Non-coding DNA (`refutations/junk_dna_accumulation_reductio.md`):** T. Ryan Gregory's "Onion Test" citation; Dan Graur et al.'s ENCODE critique; volume/page checks on 1951, 1980, 1990, 2004, and 2012 entries.
