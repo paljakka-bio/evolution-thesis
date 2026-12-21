@@ -1,3 +1,5 @@
+This version is considered a development artifact and a toy compared to the main simulation.
+
 ---
 title: Simulation Rationale — Testing the Developmental Operator P = D[f(G, E)]
 ---
