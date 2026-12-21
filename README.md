@@ -6,6 +6,14 @@
 
 ---
 
+On AI use, Provenance & Verification Boundary:
+
+Track 1 (Core HPS Thesis, Refutations & Project Direction): Human-led, AI-assisted. Conceptual direction, framing, editorial decisions, and scope boundaries are human-led; literature synthesis and prose were drafted and revised iteratively with AI assistance.
+
+Track 2 (Dynamical ODE Simulation & Formal Analysis): AI-led, human-assisted. The mathematical formulation, RK4 solver, and diagnostic metrics were proposed and executed by AI. The human author does not independently certify the numerical correctness or biological realism of the simulation; the model specification below is written as a self-contained artifact for independent specialist verification.
+
+---
+
 ## Two Tracks in This Repository
 
 1. **Track 1 — History & Philosophy of Biology (HPS) Synthesis:** Traces the pedagogical lag between mid-century "beanbag genetics" narratives and modern Evo-Devo, regulatory genomics, and population genetics, organized around a **working hypothesis** on nested, tree-of-life regulatory strata.
